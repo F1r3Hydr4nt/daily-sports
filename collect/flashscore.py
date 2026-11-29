@@ -209,6 +209,11 @@ def parse_pick(text: str, home: str, away: str) -> dict:
         if nm:
             side = side_of(nm.group(1))
             return {"market": "Win to nil", "selection": f"{home if side == 'home' else away} win to nil", "covers": [side], "text": s[:400]}
+        h1 = re.search(rf"\b{tn}\s+to\s+win\s+the\s+(?:first|1st)\s+half\b", s, re.I)
+        if h1 and not re.search(r"win\s+both\s+halves|half-?time\s*/\s*full-?time", s, re.I):
+            side = side_of(h1.group(1))
+            nm_ = home if side == "home" else away
+            return {"market": "First-half win", "selection": f"{nm_} to win the first half", "covers": None, "text": s[:400]}
         hm2 = re.search(rf"\b{tn}\s+to\s+lead\s+at\s+(both\s+)?half-?time(\s+and\s+full-?time)?", s, re.I)
         if hm2:
             side = side_of(hm2.group(1))

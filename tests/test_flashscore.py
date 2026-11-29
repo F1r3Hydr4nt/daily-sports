@@ -249,3 +249,8 @@ def test_nov22_more_markets():
     assert p["market"] == "Half-time draw" and p["covers"] is None
     p = P("making the second half to be the highest-scoring half a strong angle.", "Juventus", "Venezia")
     assert p["market"] == "Highest-scoring half: second"
+
+
+def test_first_half_win_is_not_a_full_time_outcome():
+    p = fs.parse_pick("backing Brighton to win the first half stands out as a potential option.", "Brighton & Hove Albion", "Newcastle United")
+    assert p["market"] == "First-half win" and p["covers"] is None

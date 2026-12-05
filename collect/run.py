@@ -7,7 +7,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import covers, espn, flashscore, footballontv, predicd, setprob
+from . import covers, espn, flashscore, footballontv, predicd, setprob, standings
 from .football import align, merge, one_team_match, teams_match
 
 DUB = ZoneInfo("Europe/Dublin")
@@ -229,6 +229,11 @@ def collect(now: datetime) -> dict:
         skipped.append(f"flashscore.com: {len(feed)} football matches in the feed; {stats['matched']} modelled fixtures matched, "
                        f"{stats['previews']} have a written preview, {stats['picks']} name a betting market "
                        f"(synopses are written in the daily run, see prompts/daily-research.md step 3b)")
+
+    # League-table positions for football teams (ESPN standings pages); shown as '(4)' beside team names
+    table = standings.collect_table(lambda u: curl(u, follow=True), skipped)
+    got = standings.attach(fixtures, table)
+    skipped.append(f"league tables: {got} football fixtures carry a table position for at least one team")
 
     for src in ("cricket (ESPN/Cricinfo)", "darts", "snooker", "boxing", "GAA", "horse and greyhound racing", "esports"):
         skipped.append(f"{src}: no collector yet, not covered in this run")

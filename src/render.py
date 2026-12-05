@@ -73,6 +73,10 @@ footer h2{font-size:.95rem;color:var(--fg)}footer p{max-width:80ch}
 .seccontrol label{display:flex;align-items:center;gap:8px;font-weight:700}
 .seccontrol input{width:5.5em;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:inherit}
 td.sc{min-width:9.5em}
+span.pos{color:var(--muted);font-weight:600;font-size:.85em;margin-left:3px;white-space:nowrap}
+.cupfacet{margin-top:6px;padding:6px 10px;border:1px dashed var(--line);border-radius:8px;font-size:.82rem}
+.cupfacet .badge{display:inline-block;padding:1px 8px;border-radius:999px;font-weight:700;font-size:.78rem;border:1px solid var(--line);background:var(--chip)}
+.cupfacet .badge.full{border-color:var(--home)}.cupfacet .badge.rotated{border-color:var(--warn);color:var(--warn)}
 strong.fav{display:inline-block;padding:1px 8px;margin:1px 0;border:2px solid var(--home);border-radius:8px;background:var(--chip);font-weight:700}
 span.star{color:#d99a00;font-size:1.55rem;line-height:1;vertical-align:-2px;margin-right:4px;text-shadow:0 0 1px rgba(0,0,0,.35)}
 .starbadge{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;background:#d99a00;color:#1b1500;font-weight:700;font-size:.8rem}
@@ -133,7 +137,7 @@ CONTROLS = (
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v8 (All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v9 (League-table positions in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
     '(solid box). Other sports are not filtered.</span></div>')
@@ -271,6 +275,26 @@ def _preview_block(f):
     return "".join(out)
 
 
+STRENGTH_LABEL = {"full": "Near full strength", "rotated": "Weaker second string", "unclear": "Squad strength unclear"}
+
+
+def _cup_block(f):
+    """Cup ties only: is each side expected to field a near full-strength team or a weaker second string?
+    Written by Claude from pre-match reporting (collect/cupresearch.py); line-ups are not out at 09:00."""
+    if f.get("sport") != "football" or not is_cup(f.get("competition")):
+        return ""
+    r = f.get("cup_research")
+    if not r:
+        return '<div class="cupfacet muted">No squad-strength research for this cup tie.</div>'
+    rows = "".join(
+        f'<div><span class="badge {escape(r[side]["strength"])}">{escape(STRENGTH_LABEL[r[side]["strength"]])}</span> '
+        f'<strong>{escape(f[side])}</strong>' + (f': {escape(r[side]["note"])}' if r[side].get("note") else "") + "</div>"
+        for side in ("home", "away"))
+    srcs = " ".join(f'<a href="{escape(u)}" rel="noopener">source {i}</a>' for i, u in enumerate(r.get("sources", []), 1))
+    return (f'<div class="cupfacet">{rows}<div class="muted">Researched by Claude from pre-match reporting; line-ups are not '
+            f'announced at 09:00, so this is the expected approach, not the confirmed team. {srcs}</div></div>')
+
+
 def _score_cell(f):
     ps = predicted_score(f)
     if not ps:
@@ -363,12 +387,22 @@ def render(fixtures, now, skipped, errors=(), hidden=0) -> str:
                "Cup games and women&#x27;s fixtures stay in their accordions in the By sport view.</p>"
                '<div class="wrapt"><table><thead><tr><th>Time (IST/GMT)</th><th>Match</th><th>Predicted score</th><th>Model predictions</th></tr></thead>'
                "<tbody></tbody></table></div></section>")
+    def pos_html(f, side):
+        """League-table position in brackets to the right of the team name; cup and continental games name the league."""
+        t = (f.get("table") or {}).get(side)
+        if not t:
+            return ""
+        n = t["pos"]
+        sfx = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+        label = f'{t["short"]} {n}' if t.get("labelled") else str(n)
+        return f' <span class="pos" title="{escape(t["league"])}: {n}{sfx}">({escape(label)})</span>'
+
     def names_html(f):
         """Bold marks the model's favourite only (never merely the first-listed side); no bold when there is none."""
         fav = favourite(f)
         h, a = escape(f["home"]), escape(f["away"])
         b = lambda x: f'<strong class="fav" title="Model favourite">{x}</strong>'
-        return f'{b(h) if fav == "home" else h} v {b(a) if fav == "away" else a}'
+        return f'{b(h) if fav == "home" else h}{pos_html(f, "home")} v {b(a) if fav == "away" else a}{pos_html(f, "away")}'
 
     def row_html(f, s):
         t = to_dublin(f["kickoff"])
@@ -381,7 +415,7 @@ def render(fixtures, now, skipped, errors=(), hidden=0) -> str:
                  + (' class="off"' if hidden_by_default(f, s) else ""))
         return (f'<tr{attrs}><td class="t" data-label="Time">{t:%H:%M}{live}{day}</td><td data-label="Match">'
                 f'{star_html}{names_html(f)}'
-                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_preview_block(f)}</td>'
+                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_cup_block(f)}{_preview_block(f)}</td>'
                 f'<td class="sc" data-label="Predicted score">{_score_cell(f)}</td>'
                 f'<td data-label="Model predictions">{_models_cell(f)}</td></tr>')
 

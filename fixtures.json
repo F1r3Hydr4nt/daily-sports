@@ -1,8 +1,10 @@
 {
- "generated_at": "2026-12-05T09:06:07.778040+00:00",
+ "generated_at": "2026-12-05T09:18:45.148267+00:00",
  "skipped": [
   "setprobability.pages.dev: 18 tennis matches listed (ATP, WTA, Challengers): 3 matched ESPN fixtures, 14 added as SetProb-sourced fixtures (not on ESPN's list), the rest outside the 24 h window",
   "flashscore.com: 2051 football matches in the feed; 138 modelled fixtures matched, 57 have a written preview, 21 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "espn.com soccer standings: 26 of 26 league tables read",
+  "league tables: 89 football fixtures carry a table position for at least one team",
   "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
   "darts: no collector yet, not covered in this run",
   "snooker: no collector yet, not covered in this run",
@@ -40,10 +42,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 43,
-      "draw": 28,
+      "home": 42,
+      "draw": 29,
       "away": 29
      }
     }
@@ -52,7 +54,7 @@
     "source": "flashscore.com",
     "match_id": "Of8V26tJ",
     "url": "https://www.flashscore.com/match/Of8V26tJ/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Konyaspor",
     "away": "Gaziantep",
@@ -60,6 +62,20 @@
     "strengths": {
      "home": "15th on 11 points (10-19), won 2-1 at Alanyaspor; Awaziem doubt, Demirbag out.",
      "away": "17th on 8 points (10-22), lost 1-2 to Amedspor."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Super Lig",
+     "short": "SL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 17,
+     "league": "Super Lig",
+     "short": "SL",
+     "labelled": false
     }
    }
   },
@@ -79,7 +95,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 67,
       "draw": 20,
@@ -104,10 +120,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 48,
-      "draw": 29,
+      "home": 49,
+      "draw": 28,
       "away": 23
      }
     }
@@ -129,7 +145,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 70,
       "draw": 17,
@@ -154,7 +170,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 41,
       "draw": 28,
@@ -166,7 +182,7 @@
     "source": "flashscore.com",
     "match_id": "SYBXsJIi",
     "url": "https://www.flashscore.com/match/SYBXsJIi/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Nurnberg",
     "away": "Bochum",
@@ -174,6 +190,20 @@
     "strengths": {
      "home": "Third on 24 points (28-18), lost 1-3 to Heidenheim; top scorer Zoma and Becker out.",
      "away": "Ninth on 17 points (13-15), won 2-0 vs Darmstadt."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "2. Bundesliga",
+     "short": "BL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 9,
+     "league": "2. Bundesliga",
+     "short": "BL2",
+     "labelled": false
     }
    }
   },
@@ -193,7 +223,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 46,
       "draw": 29,
@@ -205,7 +235,7 @@
     "source": "flashscore.com",
     "match_id": "2eKoKFQp",
     "url": "https://www.flashscore.com/match/2eKoKFQp/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Kaiserslautern",
     "away": "Greuther Furth",
@@ -213,6 +243,20 @@
     "strengths": {
      "home": "Fifth on 22 points (12-12), lost 0-3 to Holstein Kiel; Sahin and Murphy doubts, Robinson out.",
      "away": "13th on 13 points (14-21), 0-0 with Bielefeld; Banse out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "2. Bundesliga",
+     "short": "BL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "2. Bundesliga",
+     "short": "BL2",
+     "labelled": false
     }
    }
   },
@@ -232,10 +276,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 35,
-      "draw": 29,
+      "home": 36,
+      "draw": 28,
       "away": 36
      }
     }
@@ -244,7 +288,7 @@
     "source": "flashscore.com",
     "match_id": "0nAutcm4",
     "url": "https://www.flashscore.com/match/0nAutcm4/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Karlsruher SC",
     "away": "Holstein Kiel",
@@ -252,6 +296,20 @@
     "strengths": {
      "home": "16th on 12 points (15-28), lost 0-4 to Hertha; Tremoulet doubt, Broschinski out.",
      "away": "17th on 11 points (14-17), won 3-0 vs Kaiserslautern; Kapralik, Nekic and Schonlau out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "2. Bundesliga",
+     "short": "BL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 18,
+     "league": "2. Bundesliga",
+     "short": "BL2",
+     "labelled": false
     }
    }
   },
@@ -283,10 +341,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 46,
-      "draw": 28,
+      "home": 45,
+      "draw": 29,
       "away": 26
      }
     }
@@ -308,7 +366,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 37,
       "draw": 29,
@@ -320,7 +378,7 @@
     "source": "flashscore.com",
     "match_id": "pYSKkYZa",
     "url": "https://www.flashscore.com/match/pYSKkYZa/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Bolton",
     "away": "Blackburn",
@@ -328,6 +386,20 @@
     "strengths": {
      "home": "15th on 21 points (26-35), won 4-2 at Birmingham; Erhahon and McAtee out.",
      "away": "Ninth on 28 points (26-25), won 1-0 vs Charlton; McLoughlin suspended, Toth out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -347,7 +419,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 81,
       "draw": 11,
@@ -359,7 +431,7 @@
     "source": "flashscore.com",
     "match_id": "fR4p6gKt",
     "url": "https://www.flashscore.com/match/fR4p6gKt/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Middlesbrough",
     "away": "Derby",
@@ -367,6 +439,20 @@
     "strengths": {
      "home": "Lead the Championship on 35 points (34-22), lost 0-2 at Southampton; Jones out.",
      "away": "24th on 11 points (14-35), 0-0 vs Watford; Meister and Langas out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 24,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -386,7 +472,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 32,
       "draw": 29,
@@ -398,7 +484,7 @@
     "source": "flashscore.com",
     "match_id": "zwSFbTIU",
     "url": "https://www.flashscore.com/match/zwSFbTIU/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Watford",
     "away": "Millwall",
@@ -406,6 +492,20 @@
     "strengths": {
      "home": "20th on 16 points (13-28), 0-0 at Derby; Payero suspended, Bove doubt.",
      "away": "18th on 18 points (24-31), lost 0-1 to Burnley; Leonard, Crama and Marschall out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 20,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 18,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -431,7 +531,21 @@
     "https://www.live-footballontv.com/"
    ],
    "status": "scheduled",
-   "models": []
+   "models": [],
+   "table": {
+    "home": {
+     "pos": 24,
+     "league": "National League",
+     "short": "NL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "National League",
+     "short": "NL",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -449,7 +563,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 31,
       "draw": 27,
@@ -461,7 +575,7 @@
     "source": "flashscore.com",
     "match_id": "YwsJMXZR",
     "url": "https://www.flashscore.com/match/YwsJMXZR/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Peter Stavrinou",
     "home": "Chelsea",
     "away": "Liverpool",
@@ -475,6 +589,20 @@
     "strengths": {
      "home": "Lost all three games in November, then conceded late against Crystal Palace in midweek.",
      "away": "Henderson has scored six of his last seven club goals at home (for his current side)."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
     }
    }
   },
@@ -494,10 +622,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 36,
-      "draw": 28,
+      "home": 35,
+      "draw": 29,
       "away": 36
      }
     }
@@ -506,7 +634,7 @@
     "source": "flashscore.com",
     "match_id": "x4DNJoo3",
     "url": "https://www.flashscore.com/match/x4DNJoo3/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Bristol City",
     "away": "Swansea",
@@ -514,6 +642,20 @@
     "strengths": {
      "home": "17th on 19 points (17-28), lost 1-0 at West Brom; Eissat suspended, McNally out.",
      "away": "Seventh on 30 points (28-22), won 3-0 vs Cardiff; Fulton suspended."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -533,11 +675,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 24,
-      "draw": 27,
-      "away": 49
+      "draw": 26,
+      "away": 50
      }
     }
    ]
@@ -558,7 +700,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 39,
       "draw": 28,
@@ -570,7 +712,7 @@
     "source": "flashscore.com",
     "match_id": "ppVW86sp",
     "url": "https://www.flashscore.com/match/ppVW86sp/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Matt Jones",
     "home": "Racing Santander",
     "away": "Dep. A Coruna",
@@ -584,6 +726,20 @@
     "strengths": {
      "home": "Lost 3-1 to fourth-tier Reus in the Copa del Rey; Pablo Garcia went off injured.",
      "away": "Centre-back Bright Ede unlikely to be available."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "La Liga",
+     "short": "LL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 13,
+     "league": "La Liga",
+     "short": "LL",
+     "labelled": false
     }
    }
   },
@@ -603,11 +759,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 66,
-      "draw": 19,
-      "away": 15
+      "home": 67,
+      "draw": 20,
+      "away": 13
      }
     }
    ]
@@ -628,7 +784,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 38,
       "draw": 28,
@@ -653,10 +809,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 44,
-      "draw": 28,
+      "home": 43,
+      "draw": 29,
       "away": 28
      }
     }
@@ -678,7 +834,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 48,
       "draw": 28,
@@ -703,10 +859,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 40,
-      "draw": 29,
+      "home": 41,
+      "draw": 28,
       "away": 31
      }
     }
@@ -728,7 +884,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 22,
       "draw": 27,
@@ -753,11 +909,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 41,
-      "draw": 29,
-      "away": 30
+      "draw": 28,
+      "away": 31
      }
     }
    ]
@@ -778,11 +934,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 39,
-      "draw": 29,
-      "away": 32
+      "draw": 28,
+      "away": 33
      }
     }
    ]
@@ -803,7 +959,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 24,
       "draw": 26,
@@ -828,7 +984,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 31,
       "draw": 29,
@@ -853,7 +1009,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 46,
       "draw": 28,
@@ -878,7 +1034,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 65,
       "draw": 20,
@@ -903,7 +1059,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 31,
       "draw": 29,
@@ -928,7 +1084,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 37,
       "draw": 28,
@@ -953,14 +1109,22 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 39,
       "draw": 28,
       "away": 33
      }
     }
-   ]
+   ],
+   "table": {
+    "away": {
+     "pos": 8,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -978,7 +1142,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 46,
       "draw": 28,
@@ -1003,7 +1167,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 22,
       "draw": 25,
@@ -1028,7 +1192,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 38,
       "draw": 29,
@@ -1053,7 +1217,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 61,
       "draw": 22,
@@ -1078,11 +1242,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 48,
-      "draw": 29,
-      "away": 23
+      "home": 45,
+      "draw": 28,
+      "away": 27
      }
     }
    ]
@@ -1103,7 +1267,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 28,
       "draw": 28,
@@ -1128,7 +1292,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 31,
       "draw": 29,
@@ -1153,7 +1317,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 43,
       "draw": 28,
@@ -1178,7 +1342,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 35,
       "draw": 28,
@@ -1203,7 +1367,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 67,
       "draw": 20,
@@ -1228,10 +1392,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 48,
-      "draw": 28,
+      "home": 47,
+      "draw": 29,
       "away": 24
      }
     }
@@ -1253,7 +1417,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 43,
       "draw": 28,
@@ -1278,7 +1442,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 44,
       "draw": 28,
@@ -1303,7 +1467,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 21,
       "draw": 26,
@@ -1328,7 +1492,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 41,
       "draw": 28,
@@ -1353,7 +1517,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 44,
       "draw": 29,
@@ -1378,7 +1542,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 22,
       "draw": 25,
@@ -1403,7 +1567,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 12,
       "draw": 20,
@@ -1428,7 +1592,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 25,
       "draw": 27,
@@ -1453,14 +1617,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 35,
       "draw": 29,
       "away": 36
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 20,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 16,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -1478,14 +1656,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 38,
       "draw": 28,
       "away": 34
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Ligue 2",
+     "short": "L2 FR",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "Ligue 2",
+     "short": "L2 FR",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -1503,7 +1695,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 67,
       "draw": 19,
@@ -1515,7 +1707,7 @@
     "source": "flashscore.com",
     "match_id": "841F6lsf",
     "url": "https://www.flashscore.com/match/841F6lsf/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Amedspor",
     "away": "Alanyaspor",
@@ -1523,6 +1715,20 @@
     "strengths": {
      "home": "Fourth on 26 points (30-18), won 2-1 at Gaziantep; Dellova doubt.",
      "away": "14th on 12 points (11-22), lost 1-2 to Konyaspor."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Super Lig",
+     "short": "SL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "Super Lig",
+     "short": "SL",
+     "labelled": false
     }
    }
   },
@@ -1542,11 +1748,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 38,
-      "draw": 28,
-      "away": 34
+      "draw": 29,
+      "away": 33
      }
     }
    ]
@@ -1567,11 +1773,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 57,
+      "home": 54,
       "draw": 25,
-      "away": 18
+      "away": 21
      }
     }
    ]
@@ -1592,7 +1798,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 39,
       "draw": 28,
@@ -1617,11 +1823,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 17,
-      "draw": 24,
-      "away": 59
+      "draw": 25,
+      "away": 58
      }
     }
    ],
@@ -1629,7 +1835,7 @@
     "source": "flashscore.com",
     "match_id": "z10X31OO",
     "url": "https://www.flashscore.com/match/z10X31OO/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Tom Penn",
     "home": "Monza",
     "away": "Como",
@@ -1643,6 +1849,20 @@
     "strengths": {
      "home": "Lost 4-0 at Roma, nine defeats in 13 league games (W3, D1).",
      "away": "No team news in the preview."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Serie A",
+     "short": "SA",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Serie A",
+     "short": "SA",
+     "labelled": false
     }
    }
   },
@@ -1662,14 +1882,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 41,
       "draw": 28,
       "away": 31
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 9,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -1687,14 +1921,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 48,
       "draw": 29,
       "away": 23
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -1712,14 +1960,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 70,
-      "draw": 17,
-      "away": 13
+      "home": 69,
+      "draw": 19,
+      "away": 12
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 16,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -1737,7 +1999,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 28,
       "draw": 28,
@@ -1762,11 +2024,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 31,
-      "draw": 28,
-      "away": 41
+      "home": 30,
+      "draw": 27,
+      "away": 43
      }
     }
    ]
@@ -1787,11 +2049,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 61,
-      "draw": 23,
-      "away": 16
+      "home": 63,
+      "draw": 22,
+      "away": 15
      }
     }
    ]
@@ -1812,11 +2074,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 53,
-      "draw": 27,
-      "away": 20
+      "home": 56,
+      "draw": 25,
+      "away": 19
      }
     }
    ]
@@ -1837,7 +2099,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 38,
       "draw": 28,
@@ -1849,7 +2111,7 @@
     "source": "flashscore.com",
     "match_id": "fi2uPZ9C",
     "url": "https://www.flashscore.com/match/fi2uPZ9C/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Ben Olawumi",
     "home": "Union Berlin",
     "away": "Hamburger SV",
@@ -1865,6 +2127,14 @@
     "strengths": {
      "home": "Sacked manager Lustrinelli after a 2-1 loss at Mainz; five points adrift in the relegation zone.",
      "away": "Bornauw unbeaten in his last three H2Hs (W2, D1)."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
     }
    }
   },
@@ -1884,14 +2154,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 69,
       "draw": 18,
       "away": 13
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 18,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -1909,7 +2193,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 45,
       "draw": 28,
@@ -1921,7 +2205,7 @@
     "source": "flashscore.com",
     "match_id": "nRbXQeu0",
     "url": "https://www.flashscore.com/match/nRbXQeu0/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "John Pennington",
     "home": "Augsburg",
     "away": "FC Koln",
@@ -1935,6 +2219,20 @@
     "strengths": {
      "home": "Back-to-back Bundesliga wins to finish November; no fresh injury worries.",
      "away": "Struggled badly on the road; Kraus injured in the midweek cup defeat, keeper Schwaebe missed it with a back problem."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
     }
    }
   },
@@ -1954,7 +2252,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 60,
       "draw": 22,
@@ -1966,7 +2264,7 @@
     "source": "flashscore.com",
     "match_id": "OGa0CdQ6",
     "url": "https://www.flashscore.com/match/OGa0CdQ6/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Ryan Fisher",
     "home": "RB Leipzig",
     "away": "Mainz",
@@ -1980,6 +2278,20 @@
     "strengths": {
      "home": "Five league games unbeaten (W4, D1), drew 2-2 at Freiburg; Lukeba missed the last two.",
      "away": "Kacper Potulski went off injured last week; Mwene missed that game."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
     }
    }
   },
@@ -1999,7 +2311,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 50,
       "draw": 27,
@@ -2011,7 +2323,7 @@
     "source": "flashscore.com",
     "match_id": "rV9gYwmQ",
     "url": "https://www.flashscore.com/match/rV9gYwmQ/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Chris Wilson",
     "home": "Freiburg",
     "away": "Hoffenheim",
@@ -2027,6 +2339,20 @@
     "strengths": {
      "home": "A point off the top with 23 points from 11 games; Makengo missed the last match.",
      "away": "Rots and Kabak suspended."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
     }
    }
   },
@@ -2046,7 +2372,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 35,
       "draw": 28,
@@ -2071,7 +2397,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 52,
       "draw": 26,
@@ -2096,11 +2422,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 45,
+      "home": 46,
       "draw": 28,
-      "away": 27
+      "away": 26
      }
     }
    ]
@@ -2133,10 +2459,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 66,
-      "draw": 20,
+      "home": 67,
+      "draw": 19,
       "away": 14
      }
     }
@@ -2145,7 +2471,7 @@
     "source": "flashscore.com",
     "match_id": "Qg1JI3Hd",
     "url": "https://www.flashscore.com/match/Qg1JI3Hd/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Chris Wilson",
     "home": "Bournemouth",
     "away": "Hull",
@@ -2159,6 +2485,20 @@
     "strengths": {
      "home": "11-game winning run ended by a 0-0 home draw with Brighton; no fresh concerns.",
      "away": "Without suspended top scorer Oli McBurnie."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
     }
    }
   },
@@ -2178,7 +2518,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 54,
       "draw": 26,
@@ -2190,7 +2530,7 @@
     "source": "flashscore.com",
     "match_id": "fTu3QFz3",
     "url": "https://www.flashscore.com/match/fTu3QFz3/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Aaron Murphy",
     "home": "Aston Villa",
     "away": "Crystal Palace",
@@ -2204,6 +2544,20 @@
     "strengths": {
      "home": "Four draws in a row then beat Everton 2-1 in midweek after trailing at half-time.",
      "away": "Have scored in each of their last four league defeats."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 20,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
     }
    }
   },
@@ -2223,7 +2577,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 63,
       "draw": 22,
@@ -2235,7 +2589,7 @@
     "source": "flashscore.com",
     "match_id": "CnycFkS1",
     "url": "https://www.flashscore.com/match/CnycFkS1/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Matthew Billon",
     "home": "Leeds",
     "away": "Ipswich",
@@ -2251,6 +2605,20 @@
     "strengths": {
      "home": "Three-game winning run ended by a 2-0 defeat to Manchester City.",
      "away": "No team news in the preview."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 17,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
     }
    }
   },
@@ -2270,7 +2638,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 54,
       "draw": 26,
@@ -2282,7 +2650,7 @@
     "source": "flashscore.com",
     "match_id": "4tOrwgK8",
     "url": "https://www.flashscore.com/match/4tOrwgK8/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Ryan Fisher",
     "home": "Manchester Utd",
     "away": "Coventry",
@@ -2296,6 +2664,20 @@
     "strengths": {
      "home": "11th successive winless league game (D5, L6) after a 2-1 defeat at Newcastle; Rashford may return.",
      "away": "No team news in the preview."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 19,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
     }
    }
   },
@@ -2315,7 +2697,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 52,
       "draw": 26,
@@ -2327,7 +2709,7 @@
     "source": "flashscore.com",
     "match_id": "AHBVHPFF",
     "url": "https://www.flashscore.com/match/AHBVHPFF/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Cardiff",
     "away": "Lincoln",
@@ -2335,6 +2717,20 @@
     "strengths": {
      "home": "19th on 18 points (28-36), lost 0-3 at Swansea; Osho out, Ng doubt.",
      "away": "21st on 16 points (15-31), 0-0 vs Wolves; Darikwa out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 19,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 21,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -2354,7 +2750,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 26,
       "draw": 26,
@@ -2366,7 +2762,7 @@
     "source": "flashscore.com",
     "match_id": "QBUznjZO",
     "url": "https://www.flashscore.com/match/QBUznjZO/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Charlton",
     "away": "Birmingham",
@@ -2374,6 +2770,20 @@
     "strengths": {
      "home": "16th on 20 points (18-26), lost 1-0 at Blackburn; Coventry suspended, Ramsay doubt.",
      "away": "Fifth on 32 points (32-19), lost 2-4 to Bolton; Beadle suspended."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -2393,11 +2803,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 51,
+      "home": 50,
       "draw": 27,
-      "away": 22
+      "away": 23
      }
     }
    ],
@@ -2405,7 +2815,7 @@
     "source": "flashscore.com",
     "match_id": "rqPxG3pS",
     "url": "https://www.flashscore.com/match/rqPxG3pS/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Norwich",
     "away": "Wrexham",
@@ -2413,6 +2823,20 @@
     "strengths": {
      "home": "12th on 26 points (36-27), 1-1 at Preston; Toure and Diallo out.",
      "away": "14th on 25 points (21-21), won 1-0 vs Portsmouth; Smith and Windass out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -2432,11 +2856,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 26,
-      "draw": 26,
-      "away": 48
+      "draw": 28,
+      "away": 46
      }
     }
    ],
@@ -2444,7 +2868,7 @@
     "source": "flashscore.com",
     "match_id": "2i8h4Xlg",
     "url": "https://www.flashscore.com/match/2i8h4Xlg/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Portsmouth",
     "away": "West Brom",
@@ -2452,6 +2876,20 @@
     "strengths": {
      "home": "13th on 26 points (22-20), lost 0-1 at Wrexham; Bielica and Meghoma out.",
      "away": "Third on 35 points (29-18), won 1-0 vs Bristol City; Galves and Collyer out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -2471,7 +2909,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 32,
       "draw": 29,
@@ -2483,7 +2921,7 @@
     "source": "flashscore.com",
     "match_id": "rV980klI",
     "url": "https://www.flashscore.com/match/rV980klI/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Stoke",
     "away": "QPR",
@@ -2491,6 +2929,20 @@
     "strengths": {
      "home": "Fourth on 35 points (27-20), lost 0-1 at West Ham; Soumare doubt, Cisse out.",
      "away": "Eighth on 29 points (27-20), 1-1 vs Sheffield Utd; Lloyd and Mbengue out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -2510,11 +2962,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 52,
-      "draw": 27,
-      "away": 21
+      "draw": 26,
+      "away": 22
      }
     }
    ],
@@ -2522,7 +2974,7 @@
     "source": "flashscore.com",
     "match_id": "jk2PIW3n",
     "url": "https://www.flashscore.com/match/jk2PIW3n/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Wolves",
     "away": "Southampton",
@@ -2530,6 +2982,20 @@
     "strengths": {
      "home": "Second on 35 points, level with Middlesbrough; Bellegarde doubt, Downes suspended.",
      "away": "Sixth on 31 points, goal difference +18."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
     }
    }
   },
@@ -2549,7 +3015,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 36,
       "draw": 28,
@@ -2561,7 +3027,7 @@
     "source": "flashscore.com",
     "match_id": "d4A5d8Nt",
     "url": "https://www.flashscore.com/match/d4A5d8Nt/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Peterborough",
     "away": "Oxford Utd",
@@ -2569,6 +3035,20 @@
     "strengths": {
      "home": "23rd on 13 points (15-27), lost 2-1 to Leyton Orient; Feeney suspended.",
      "away": "Third on 33 points (30-17), won 2-1 vs Sheffield Wednesday; Dembele and Kioso doubts."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 23,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
     }
    }
   },
@@ -2588,14 +3068,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 36,
       "draw": 28,
       "away": 36
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -2613,14 +3107,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 55,
       "draw": 25,
       "away": 20
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 24,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -2638,14 +3146,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 59,
-      "draw": 23,
-      "away": 18
+      "draw": 24,
+      "away": 17
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 13,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "League Two (3rd) v League Two (13th): same-tier tie. No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2663,14 +3196,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 29,
+      "home": 28,
       "draw": 27,
-      "away": 44
+      "away": 45
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 21,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 16,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "League Two (21st) v League One (16th): Mansfield are a division higher. No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2688,14 +3246,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 35,
       "draw": 28,
       "away": 37
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 13,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "League Two (11th) v League One (13th): Stevenage are a division higher. No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2713,14 +3296,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 46,
-      "draw": 29,
+      "home": 47,
+      "draw": 28,
       "away": 25
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 22,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "Both League Two (4th v 22nd). No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2738,14 +3346,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 37,
       "draw": 28,
       "away": 35
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "League Two (10th) v League One (8th): Orient are a division higher. No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2763,14 +3396,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 39,
-      "draw": 29,
-      "away": 32
+      "draw": 28,
+      "away": 33
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    },
+    "away": {
+     "pos": 1,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "Both League One (10th v 1st). No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2788,14 +3446,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 38,
       "draw": 28,
       "away": 34
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 14,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "Both League Two (16th v 14th). No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2813,14 +3496,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 34,
       "draw": 28,
       "away": 38
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 23,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 18,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "Both League Two (23rd v 18th). No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2838,14 +3546,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 38,
-      "draw": 28,
-      "away": 34
+      "draw": 29,
+      "away": 33
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 15,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "League Two (17th) v League One (15th): Burton are a division higher. No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2863,14 +3596,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 41,
       "draw": 28,
       "away": 31
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 18,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    },
+    "away": {
+     "pos": 24,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "Both League One (18th v 24th). No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2888,14 +3646,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 45,
-      "draw": 29,
+      "home": 46,
+      "draw": 28,
       "away": 26
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": true
+    },
+    "away": {
+     "pos": 5,
+     "league": "National League",
+     "short": "NL",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "League Two (6th) v National League (5th): York are a division higher. No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -2913,14 +3696,22 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 11,
-      "draw": 21,
-      "away": 68
+      "home": 12,
+      "draw": 22,
+      "away": 66
      }
     }
-   ]
+   ],
+   "table": {
+    "away": {
+     "pos": 2,
+     "league": "Eliteserien",
+     "short": "Elite",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -2938,11 +3729,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 26,
-      "draw": 28,
-      "away": 46
+      "draw": 26,
+      "away": 48
      }
     }
    ]
@@ -2963,10 +3754,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 38,
-      "draw": 28,
+      "home": 37,
+      "draw": 29,
       "away": 34
      }
     }
@@ -2975,7 +3766,7 @@
     "source": "flashscore.com",
     "match_id": "ADmQAG8O",
     "url": "https://www.flashscore.com/match/ADmQAG8O/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Aberdeen",
     "away": "Dundee Utd",
@@ -2983,6 +3774,20 @@
     "strengths": {
      "home": "Eighth on 17 points (21-27), lost 1-4 at Hearts.",
      "away": "Sixth on 20 points (23-27), lost 0-3 at Rangers."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
     }
    }
   },
@@ -3002,7 +3807,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 79,
       "draw": 13,
@@ -3014,7 +3819,7 @@
     "source": "flashscore.com",
     "match_id": "0xTZUJgt",
     "url": "https://www.flashscore.com/match/0xTZUJgt/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Celtic",
     "away": "St Johnstone",
@@ -3022,6 +3827,20 @@
     "strengths": {
      "home": "Second on 37 points (36-15), won 3-1 at Dundee; Nygren and Hogh doubts.",
      "away": "Fifth on 20 points (26-28), lost 1-4 to St. Mirren; Gullan doubt."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
     }
    }
   },
@@ -3041,11 +3860,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 36,
-      "draw": 28,
-      "away": 36
+      "draw": 29,
+      "away": 35
      }
     }
    ],
@@ -3053,7 +3872,7 @@
     "source": "flashscore.com",
     "match_id": "82WsTcOh",
     "url": "https://www.flashscore.com/match/82WsTcOh/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Dundee FC",
     "away": "Falkirk",
@@ -3061,6 +3880,20 @@
     "strengths": {
      "home": "10th on 17 points (20-30), five straight defeats, lost 1-3 to Celtic.",
      "away": "Fourth on 25 points (24-18), 1-1 vs Motherwell."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
     }
    }
   },
@@ -3080,10 +3913,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 44,
-      "draw": 28,
+      "home": 43,
+      "draw": 29,
       "away": 28
      }
     }
@@ -3092,7 +3925,7 @@
     "source": "flashscore.com",
     "match_id": "SWScPFNH",
     "url": "https://www.flashscore.com/match/SWScPFNH/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Motherwell",
     "away": "Kilmarnock",
@@ -3100,6 +3933,20 @@
     "strengths": {
      "home": "Seventh on 17 points (20-24), 1-1 at Falkirk; Hendry suspended, Said out.",
      "away": "12th on 12 points (20-36); Stryjek out with a knee injury."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
     }
    }
   },
@@ -3119,7 +3966,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 50,
       "draw": 28,
@@ -3131,7 +3978,7 @@
     "source": "flashscore.com",
     "match_id": "IBrv7pCd",
     "url": "https://www.flashscore.com/match/IBrv7pCd/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Alex Bowmer",
     "home": "Rayo Vallecano",
     "away": "Levante",
@@ -3147,6 +3994,20 @@
     "strengths": {
      "home": "Lost on penalties to third-tier CE Europa, after a 1-0 win at Betis; Camello suspended.",
      "away": "Rotten recent run; Ratkov missed the last game through injury."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "La Liga",
+     "short": "LL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 18,
+     "league": "La Liga",
+     "short": "LL",
+     "labelled": false
     }
    }
   },
@@ -3166,14 +4027,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 39,
       "draw": 28,
       "away": 33
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -3215,11 +4090,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 12,
+      "home": 11,
       "draw": 19,
-      "away": 69
+      "away": 70
      }
     }
    ],
@@ -3227,7 +4102,7 @@
     "source": "flashscore.com",
     "match_id": "Yoa14pVN",
     "url": "https://www.flashscore.com/match/Yoa14pVN/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Willem II",
     "away": "Feyenoord",
@@ -3235,6 +4110,20 @@
     "strengths": {
      "home": "18th on 4 points (13-43), 1-1 at Groningen; van Aalst and Stam doubts.",
      "away": "Sixth on 26 points (39-21), 1-1 vs Ajax; Juste out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 18,
+     "league": "Eredivisie",
+     "short": "Ered",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Eredivisie",
+     "short": "Ered",
+     "labelled": false
     }
    }
   },
@@ -3254,14 +4143,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 6,
-      "draw": 14,
-      "away": 80
+      "home": 4,
+      "draw": 13,
+      "away": 83
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -3291,11 +4194,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 49,
-      "draw": 28,
-      "away": 23
+      "draw": 29,
+      "away": 22
      }
     }
    ],
@@ -3303,7 +4206,7 @@
     "source": "flashscore.com",
     "match_id": "Yw13T7Mr",
     "url": "https://www.flashscore.com/match/Yw13T7Mr/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Hartberg",
     "away": "Grazer AK",
@@ -3311,6 +4214,20 @@
     "strengths": {
      "home": "Fourth on 21 points (24-21), 0-0 at Ried; Wilfinger and Komposch out.",
      "away": "11th on 10 points (11-35), lost 2-3 to Altach; Owusu and Koch out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Austrian Bundesliga",
+     "short": "ABL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "Austrian Bundesliga",
+     "short": "ABL",
+     "labelled": false
     }
    }
   },
@@ -3330,7 +4247,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 59,
       "draw": 23,
@@ -3342,7 +4259,7 @@
     "source": "flashscore.com",
     "match_id": "GjSENGQ8",
     "url": "https://www.flashscore.com/match/GjSENGQ8/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Aarhus",
     "away": "Randers FC",
@@ -3350,6 +4267,20 @@
     "strengths": {
      "home": "Seventh on 21 points (24-22), won 3-0 at Silkeborg; Serra and Tingager out.",
      "away": "10th on 15 points (15-27), won 1-0 vs Horsens; Hoegh out, Caddy ill."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Danish Superliga",
+     "short": "DSL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "Danish Superliga",
+     "short": "DSL",
+     "labelled": false
     }
    }
   },
@@ -3369,11 +4300,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 23,
+      "home": 24,
       "draw": 26,
-      "away": 51
+      "away": 50
      }
     }
    ],
@@ -3381,7 +4312,7 @@
     "source": "flashscore.com",
     "match_id": "zi378ACs",
     "url": "https://www.flashscore.com/match/zi378ACs/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Basaksehir",
     "away": "Fenerbahce",
@@ -3389,6 +4320,20 @@
     "strengths": {
      "home": "Sixth on 23 points, goal difference +8; Bayram and Fayzullaev out.",
      "away": "Fifth on 23 points, goal difference +22; Asensio and Ake out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Super Lig",
+     "short": "SL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Super Lig",
+     "short": "SL",
+     "labelled": false
     }
    }
   },
@@ -3408,14 +4353,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 37,
       "draw": 28,
       "away": 35
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 19,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -3433,7 +4392,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 67,
       "draw": 19,
@@ -3445,7 +4404,7 @@
     "source": "flashscore.com",
     "match_id": "G8RihGom",
     "url": "https://www.flashscore.com/match/G8RihGom/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Nathan Evans",
     "home": "Lille",
     "away": "Auxerre",
@@ -3461,6 +4420,20 @@
     "strengths": {
      "home": "Lost 2-1 late at newly-promoted Le Mans, first back-to-back league defeats since February; Nianzou out.",
      "away": "Tuanzebe suspended after a red card; Danois injured."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
+    },
+    "away": {
+     "pos": 16,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
     }
    }
   },
@@ -3480,11 +4453,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 70,
-      "draw": 17,
-      "away": 13
+      "draw": 18,
+      "away": 12
      }
     }
    ]
@@ -3505,7 +4478,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 30,
       "draw": 29,
@@ -3566,11 +4539,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 23,
-      "draw": 25,
-      "away": 52
+      "home": 22,
+      "draw": 27,
+      "away": 51
      }
     }
    ],
@@ -3578,7 +4551,7 @@
     "source": "flashscore.com",
     "match_id": "QmIiiOvJ",
     "url": "https://www.flashscore.com/match/QmIiiOvJ/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Sridhar Bhamidi",
     "home": "Frosinone",
     "away": "Inter",
@@ -3592,6 +4565,20 @@
     "strengths": {
      "home": "Won 3-0 vs Parma on a Bobcek hat-trick; Birligea missed the last game, Kvernadze to be assessed.",
      "away": "No team news in the preview."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Serie A",
+     "short": "SA",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Serie A",
+     "short": "SA",
+     "labelled": false
     }
    }
   },
@@ -3611,7 +4598,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 23,
       "draw": 25,
@@ -3636,10 +4623,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 56,
-      "draw": 25,
+      "home": 58,
+      "draw": 23,
       "away": 19
      }
     }
@@ -3661,14 +4648,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 23,
+      "home": 24,
       "draw": 27,
-      "away": 50
+      "away": 49
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Eliteserien",
+     "short": "Elite",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "Eliteserien",
+     "short": "Elite",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -3686,7 +4687,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 36,
       "draw": 28,
@@ -3698,7 +4699,7 @@
     "source": "flashscore.com",
     "match_id": "lUavoT0T",
     "url": "https://www.flashscore.com/match/lUavoT0T/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Thun",
     "away": "Luzern",
@@ -3725,7 +4726,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 22,
       "draw": 25,
@@ -3737,7 +4738,7 @@
     "source": "flashscore.com",
     "match_id": "QqtL9ReK",
     "url": "https://www.flashscore.com/match/QqtL9ReK/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Vaduz",
     "away": "Young Boys",
@@ -3824,14 +4825,33 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 11,
+      "home": 10,
       "draw": 20,
-      "away": 69
+      "away": 70
      }
     }
-   ]
+   ],
+   "table": {
+    "away": {
+     "pos": 9,
+     "league": "League One",
+     "short": "L1",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "Southern League Premier Division side (first time in the second round, after a 2-0 win over League Two Crawley) v League One Leicester (9th). No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -3849,7 +4869,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 41,
       "draw": 28,
@@ -3861,7 +4881,7 @@
     "source": "flashscore.com",
     "match_id": "v1ePSHAm",
     "url": "https://www.flashscore.com/match/v1ePSHAm/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Aaron Murphy",
     "home": "Eintracht Frankfurt",
     "away": "Werder Bremen",
@@ -3875,6 +4895,20 @@
     "strengths": {
      "home": "Undefeated November (W2, D2), seventh, won 5-2 against Dortmund.",
      "away": "No team news in the preview."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Bundesliga",
+     "short": "BL",
+     "labelled": false
     }
    }
   },
@@ -3906,11 +4940,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 45,
+      "home": 46,
       "draw": 28,
-      "away": 27
+      "away": 26
      }
     }
    ],
@@ -3918,7 +4952,7 @@
     "source": "flashscore.com",
     "match_id": "IVYXSRYF",
     "url": "https://www.flashscore.com/match/IVYXSRYF/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Matt Jones",
     "home": "Villarreal",
     "away": "Real Sociedad",
@@ -3932,6 +4966,20 @@
     "strengths": {
      "home": "Beat Celta 2-1 after a 3-2 loss to Barcelona; Veiga may be out.",
      "away": "Orri Oskarsson missed the game against Madrid."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "La Liga",
+     "short": "LL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "La Liga",
+     "short": "LL",
+     "labelled": false
     }
    }
   },
@@ -3951,7 +4999,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 35,
       "draw": 28,
@@ -3963,7 +5011,7 @@
     "source": "flashscore.com",
     "match_id": "r73NIOYg",
     "url": "https://www.flashscore.com/match/r73NIOYg/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "John Pennington",
     "home": "Nottingham",
     "away": "Brighton",
@@ -3977,6 +5025,20 @@
     "strengths": {
      "home": "Lost just one of last four league games, 1-1 vs Hull; Delap suspended, McAtee and Milenkovic missed midweek.",
      "away": "Recent struggles."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
     }
    }
   },
@@ -3996,7 +5058,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 22,
       "draw": 25,
@@ -4008,7 +5070,7 @@
     "source": "flashscore.com",
     "match_id": "zcW5NghU",
     "url": "https://www.flashscore.com/match/zcW5NghU/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "St. Mirren",
     "away": "Hearts",
@@ -4016,6 +5078,20 @@
     "strengths": {
      "home": "11th on 17 points (18-31), won 4-1 at St Johnstone; Agrafiotis out.",
      "away": "Third on 29 points (41-24), won 4-1 vs Aberdeen; Miller and Renaud out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Scottish Premiership",
+     "short": "SPL",
+     "labelled": false
     }
    }
   },
@@ -4035,14 +5111,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 42,
+      "home": 43,
       "draw": 28,
-      "away": 30
+      "away": 29
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 21,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -4060,11 +5150,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 36,
-      "draw": 28,
-      "away": 36
+      "draw": 29,
+      "away": 35
      }
     }
    ],
@@ -4072,7 +5162,7 @@
     "source": "flashscore.com",
     "match_id": "EH2o8SVb",
     "url": "https://www.flashscore.com/match/EH2o8SVb/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Sparta Rotterdam",
     "away": "Nijmegen",
@@ -4080,6 +5170,20 @@
     "strengths": {
      "home": "15th on 13 points (24-36), 2-2 away; Brouwer out.",
      "away": "14th on 14 points (21-26); Linssen suspended, Schuurs out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Eredivisie",
+     "short": "Ered",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "Eredivisie",
+     "short": "Ered",
+     "labelled": false
     }
    }
   },
@@ -4111,14 +5215,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 44,
       "draw": 28,
       "away": 28
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Greek Super League",
+     "short": "GSL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Greek Super League",
+     "short": "GSL",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -4136,14 +5254,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 15,
-      "draw": 23,
+      "home": 16,
+      "draw": 22,
       "away": 62
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -4161,11 +5293,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 25,
-      "draw": 28,
-      "away": 47
+      "home": 26,
+      "draw": 26,
+      "away": 48
      }
     }
    ]
@@ -4186,14 +5318,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 31,
       "draw": 29,
       "away": 40
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 18,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -4211,7 +5357,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 48,
       "draw": 29,
@@ -4223,7 +5369,7 @@
     "source": "flashscore.com",
     "match_id": "UsCPzjU8",
     "url": "https://www.flashscore.com/match/UsCPzjU8/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "SK Rapid",
     "away": "LASK",
@@ -4231,6 +5377,20 @@
     "strengths": {
      "home": "Lead the Bundesliga on 39 points (45-11), won 3-2 at Lustenau; Andrade out, Mbuyamba suspended.",
      "away": "Third on 29 points (33-17), 1-1 at Salzburg."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Austrian Bundesliga",
+     "short": "ABL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Austrian Bundesliga",
+     "short": "ABL",
+     "labelled": false
     }
    }
   },
@@ -4250,7 +5410,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 28,
       "draw": 28,
@@ -4262,7 +5422,7 @@
     "source": "flashscore.com",
     "match_id": "j73EgTG5",
     "url": "https://www.flashscore.com/match/j73EgTG5/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "AZ Alkmaar",
     "away": "PSV",
@@ -4270,6 +5430,20 @@
     "strengths": {
      "home": "Fourth on 27 points (30-18), 1-1 at Zwolle; Hornkamp and Patati out.",
      "away": "Lead the Eredivisie on 32 points (48-16), won 4-0 vs G.A. Eagles; Plea out after surgery."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Eredivisie",
+     "short": "Ered",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Eredivisie",
+     "short": "Ered",
+     "labelled": false
     }
    }
   },
@@ -4289,7 +5463,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 36,
       "draw": 28,
@@ -4314,7 +5488,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 32,
       "draw": 28,
@@ -4326,7 +5500,7 @@
     "source": "flashscore.com",
     "match_id": "baV7RcYA",
     "url": "https://www.flashscore.com/match/baV7RcYA/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Hannover",
     "away": "Hertha Berlin",
@@ -4334,6 +5508,20 @@
     "strengths": {
      "home": "Eighth on 18 points (15-19), won 1-0 at Osnabruck; Etcibasi, Sahiti and Pichler out.",
      "away": "Lead the table on 37 points (33-9), won 4-0 vs Karlsruher; five straight wins."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "2. Bundesliga",
+     "short": "BL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "2. Bundesliga",
+     "short": "BL2",
+     "labelled": false
     }
    }
   },
@@ -4353,7 +5541,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 31,
       "draw": 29,
@@ -4365,7 +5553,7 @@
     "source": "flashscore.com",
     "match_id": "p0oAu7Oj",
     "url": "https://www.flashscore.com/match/p0oAu7Oj/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Zurich",
     "away": "Lugano",
@@ -4392,7 +5580,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 76,
       "draw": 14,
@@ -4404,7 +5592,7 @@
     "source": "flashscore.com",
     "match_id": "dnT7lYpC",
     "url": "https://www.flashscore.com/match/dnT7lYpC/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Chris Wilson",
     "home": "Monaco",
     "away": "Angers",
@@ -4420,6 +5608,20 @@
     "strengths": {
      "home": "Won 3-1 at Lyon after a six-match winless run; Golovin and Idumbo late calls.",
      "away": "Easily beaten on the road; Diatta out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
+    },
+    "away": {
+     "pos": 17,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
     }
    }
   },
@@ -4439,7 +5641,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 62,
       "draw": 22,
@@ -4451,7 +5653,7 @@
     "source": "flashscore.com",
     "match_id": "4CWFnCFO",
     "url": "https://www.flashscore.com/match/4CWFnCFO/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Sridhar Bhamidi",
     "home": "Paris FC",
     "away": "Le Mans",
@@ -4465,6 +5667,20 @@
     "strengths": {
      "home": "Lost 1-0 at Brest, six points behind PSG; no fresh injury concerns.",
      "away": "No team news in the preview."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
+    },
+    "away": {
+     "pos": 13,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
     }
    }
   },
@@ -4484,7 +5700,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 67,
       "draw": 19,
@@ -4496,7 +5712,7 @@
     "source": "flashscore.com",
     "match_id": "WI4KAO1E",
     "url": "https://www.flashscore.com/match/WI4KAO1E/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Ryan Fisher",
     "home": "Lens",
     "away": "Le Havre",
@@ -4512,6 +5728,20 @@
     "strengths": {
      "home": "First win under Digard, 5-2 vs Angers; Mesloub went off injured.",
      "away": "Horrendous form; Nakamura has opened the scoring in each of his four goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
+    },
+    "away": {
+     "pos": 18,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
     }
    }
   },
@@ -4531,7 +5761,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 42,
       "draw": 28,
@@ -4543,7 +5773,7 @@
     "source": "flashscore.com",
     "match_id": "QL9X4gVh",
     "url": "https://www.flashscore.com/match/QL9X4gVh/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Nathan Evans",
     "home": "Strasbourg",
     "away": "Lorient",
@@ -4559,6 +5789,20 @@
     "strengths": {
      "home": "Beat bottom side Le Havre 3-1 under new manager Matos; missing up to five first-teamers.",
      "away": "Strong on the road; Toure out injured."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Ligue 1",
+     "short": "L1 FR",
+     "labelled": false
     }
    }
   },
@@ -4578,10 +5822,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 66,
-      "draw": 19,
+      "home": 64,
+      "draw": 21,
       "away": 15
      }
     }
@@ -4590,7 +5834,7 @@
     "source": "flashscore.com",
     "match_id": "QPusO49t",
     "url": "https://www.flashscore.com/match/QPusO49t/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Tom\u00e1\u0161 Vlas\u00e1k",
     "home": "Napoli",
     "away": "Lecce",
@@ -4606,6 +5850,20 @@
     "strengths": {
      "home": "Unbeaten in three (W1, D2), back-to-back clean sheets after 0-0 with Sassuolo; De Bruyne missed that game.",
      "away": "Lost Fatah, Kaba and Gabriel to injury and Veiga to suspension."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Serie A",
+     "short": "SA",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "Serie A",
+     "short": "SA",
+     "labelled": false
     }
    }
   },
@@ -4625,14 +5883,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 50,
       "draw": 28,
       "away": 22
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Ligue 2",
+     "short": "L2 FR",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "Ligue 2",
+     "short": "L2 FR",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -4662,14 +5934,39 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
-      "home": 42,
+      "home": 43,
       "draw": 28,
-      "away": 30
+      "away": 29
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "National League",
+     "short": "NL",
+     "labelled": true
+    },
+    "away": {
+     "pos": 14,
+     "league": "National League",
+     "short": "NL",
+     "labelled": true
+    }
+   },
+   "cup_research": {
+    "home": {
+     "strength": "unclear",
+     "note": "Both National League (6th v 14th). No team news or predicted XI published when searched at 09:00; line-ups come about an hour before kick-off."
+    },
+    "away": {
+     "strength": "unclear",
+     "note": "Same search found nothing for this side either."
+    },
+    "sources": []
+   }
   },
   {
    "sport": "football",
@@ -4687,7 +5984,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 85,
       "draw": 9,
@@ -4699,7 +5996,7 @@
     "source": "flashscore.com",
     "match_id": "YNxoIAKc",
     "url": "https://www.flashscore.com/match/YNxoIAKc/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Sridhar Bhamidi",
     "home": "Barcelona",
     "away": "Celta Vigo",
@@ -4715,6 +6012,20 @@
     "strengths": {
      "home": "Beat Atletico 2-1, six-point lead, five league wins in a row.",
      "away": "Jutgla scored Celta's goal in the 2-1 defeat to Villarreal."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "La Liga",
+     "short": "LL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "La Liga",
+     "short": "LL",
+     "labelled": false
     }
    }
   },
@@ -4734,7 +6045,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 32,
       "draw": 28,
@@ -4746,7 +6057,7 @@
     "source": "flashscore.com",
     "match_id": "0QrBOg5F",
     "url": "https://www.flashscore.com/match/0QrBOg5F/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "Nathan Evans",
     "home": "Brentford",
     "away": "Manchester City",
@@ -4762,6 +6073,20 @@
     "strengths": {
      "home": "Drew 1-1 with Arsenal; Thiago back from suspension, Wilson out injured.",
      "away": "Formidable record in London but a leaky defence."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
     }
    }
   },
@@ -4781,14 +6106,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 45,
-      "draw": 28,
-      "away": 27
+      "draw": 29,
+      "away": 26
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -4806,7 +6145,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 34,
       "draw": 28,
@@ -4818,7 +6157,7 @@
     "source": "flashscore.com",
     "match_id": "rFLLi7oI",
     "url": "https://www.flashscore.com/match/rFLLi7oI/",
-    "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+    "fetched_at": "2026-12-05T09:18:45.148267+00:00",
     "author": "",
     "home": "Sittard",
     "away": "Zwolle",
@@ -4826,6 +6165,20 @@
     "strengths": {
      "home": "Seventh on 23 points (22-22), lost 1-2 to Heerenveen; de Groot suspended, Michut out.",
      "away": "12th on 16 points (17-26), 1-1 with AZ; six unbeaten."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Eredivisie",
+     "short": "Ered",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Eredivisie",
+     "short": "Ered",
+     "labelled": false
     }
    }
   },
@@ -4845,14 +6198,28 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 59,
       "draw": 23,
       "away": 18
      }
     }
-   ]
+   ],
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    }
+   }
   },
   {
    "sport": "football",
@@ -4930,7 +6297,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 3.37,
       "away": 2.56
@@ -4954,7 +6321,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 2.95,
       "away": 2.96
@@ -4978,7 +6345,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 3.24,
       "away": 2.93
@@ -5002,7 +6369,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 3.03,
       "away": 3.4
@@ -5026,7 +6393,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 2.88,
       "away": 3.41
@@ -5050,7 +6417,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 3.16,
       "away": 2.81
@@ -5074,7 +6441,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 2.93,
       "away": 3.39
@@ -5098,7 +6465,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 4.06,
       "away": 2.29
@@ -5122,7 +6489,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 3.45,
       "away": 2.99
@@ -5146,7 +6513,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 3.63,
       "away": 2.59
@@ -5170,7 +6537,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 3.18,
       "away": 3.19
@@ -5194,7 +6561,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "score": {
       "home": 2.48,
       "away": 3.75
@@ -7546,7 +8913,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 58,
       "away": 42
@@ -7578,7 +8945,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 53,
       "away": 47
@@ -7610,7 +8977,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 55,
       "away": 45
@@ -7858,7 +9225,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 33,
       "away": 67
@@ -7890,7 +9257,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 76,
       "away": 24
@@ -7922,7 +9289,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 62,
       "away": 38
@@ -7954,7 +9321,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 64,
       "away": 36
@@ -7986,7 +9353,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 42,
       "away": 58
@@ -8018,7 +9385,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 42,
       "away": 58
@@ -8050,7 +9417,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 66,
       "away": 34
@@ -8082,7 +9449,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 61,
       "away": 39
@@ -8114,7 +9481,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 65,
       "away": 35
@@ -8146,7 +9513,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 46,
       "away": 54
@@ -8178,7 +9545,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 48,
       "away": 52
@@ -8210,7 +9577,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 64,
       "away": 36
@@ -8242,7 +9609,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 55,
       "away": 45
@@ -8274,7 +9641,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-05T09:06:07.778040+00:00",
+     "fetched_at": "2026-12-05T09:18:45.148267+00:00",
      "probs": {
       "home": 55,
       "away": 45

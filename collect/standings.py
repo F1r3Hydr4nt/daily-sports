@@ -1,105 +1,79 @@
-"""Domestic league-table positions for football teams, read from ESPN's standings pages (they embed the table as JSON
-in window['__espnfitt__'], the same way the other ESPN pages do).  Used to show '(4)' beside a team name; for cup and
-continental games the number is labelled with its league ('PL 4') because the game itself is not in that table."""
-import json
+"""League-table places for football teams, taken from Predicd's own page (it prints the league place beside each team
+name, e.g. 'Arsenal FC (1.)', so no extra requests are needed).  Shown as '(4)' beside the team name.
+League games use Predicd's number for their own league.  Predicd prints none for cup games, so a cup (or continental)
+tie borrows each club's place from that club's league game elsewhere on the same page, labelled with its league
+('L1 18') unless both clubs are in the same league, when the bare numbers are enough."""
 import re
 
-from collect.football import same_team, norm, _sim, _tokens
+from collect.football import same_team, _tokens
 from src.cups import is_cup
 from src.gender import is_female
 
-URL = "https://www.espn.com/soccer/standings/_/league/{code}"
-FITT = re.compile(r"window\['__espnfitt__'\]\s*=\s*(\{.*?\});</script>", re.S)
-# ESPN league code -> (name, short label shown on cup/continental rows). Only leagues whose table ESPN keeps current.
-LEAGUES = {
-    "eng.1": ("Premier League", "PL"), "eng.2": ("Championship", "Champ"), "eng.3": ("League One", "L1"),
-    "eng.4": ("League Two", "L2"), "eng.5": ("National League", "NL"), "sco.1": ("Scottish Premiership", "SPL"),
-    "sco.2": ("Scottish Championship", "SChamp"), "ger.1": ("Bundesliga", "BL"), "ger.2": ("2. Bundesliga", "BL2"),
-    "esp.1": ("La Liga", "LL"), "esp.2": ("La Liga 2", "LL2"), "ita.1": ("Serie A", "SA"), "ita.2": ("Serie B", "SB"),
-    "fra.1": ("Ligue 1", "L1 FR"), "fra.2": ("Ligue 2", "L2 FR"), "ned.1": ("Eredivisie", "Ered"),
-    "ned.2": ("Keuken Kampioen Divisie", "KKD"), "por.1": ("Primeira Liga", "PL PT"), "bel.1": ("Belgian Pro League", "BPL"),
-    "tur.1": ("Super Lig", "SL"), "aut.1": ("Austrian Bundesliga", "ABL"), "gre.1": ("Greek Super League", "GSL"),
-    "den.1": ("Danish Superliga", "DSL"), "swe.1": ("Allsvenskan", "Alls"), "nor.1": ("Eliteserien", "Elite"),
-    "rus.1": ("Russian Premier League", "RPL"),
-}
-# Games between national teams: team names are countries, so a club table must never be consulted.
+# Games between national teams: team names are countries, so no club place applies.
 _INTERNATIONAL = ("nations league", "world cup", "euro", "friendl", "africa cup", "asian cup", "gold cup", "copa america",
                   "international", "qualif")
-# Games that are not in the team's own domestic table: the number is shown with its league label.
+# Not the club's own league table: the place is looked up from its league game instead.
 _NOT_LEAGUE = ("champions league", "europa", "conference league", "libertadores", "sudamericana", "club world")
-
-
-# Club names the other sources spell differently from ESPN (keys are collect.football.norm() of the other source's name).
-ESPN_NAME = {"1 fc koln": "FC Cologne", "1 koln": "FC Cologne", "fc koln": "FC Cologne", "koln": "FC Cologne", "hearts": "Heart of Midlothian",
-             "aarhus gf": "AGF", "inter": "Internazionale", "deportivo la coruna": "Deportivo",
-             "real sociedad b": "Real Sociedad II", "paris saintgermain": "Paris Saint-Germain", "psg": "Paris Saint-Germain"}
-
-
-def parse(page: str) -> list:
-    """[(team name, position)] in table order, over every group on the page (split leagues give one list per group)."""
-    m = FITT.search(page or "")
-    if not m:
-        return []
-    try:
-        groups = json.loads(m.group(1))["page"]["content"]["standings"]["groups"]["groups"]
-    except (KeyError, TypeError, ValueError):
-        return []
-    return [(row["team"]["displayName"], i) for g in groups for i, row in enumerate(g.get("standings", []), 1)]
-
-
-def collect_table(fetch, skipped: list) -> list:
-    """Fetch every league in LEAGUES; a page that fails is noted under skipped and that league simply has no numbers."""
-    from concurrent.futures import ThreadPoolExecutor
-    with ThreadPoolExecutor(6) as ex:
-        pages = list(ex.map(lambda c: fetch(URL.format(code=c)), LEAGUES))
-    table, failed = [], []
-    for code, (code_, body) in zip(LEAGUES, pages):
-        name, short = LEAGUES[code]
-        rows = parse(body) if code_ == 200 and body else []
-        if not rows:
-            failed.append(code)
-        table += [{"team": t, "pos": p, "league": name, "short": short} for t, p in rows]
-    skipped.append(f"espn.com soccer standings: {len(LEAGUES) - len(failed)} of {len(LEAGUES)} league tables read"
-                   + (f"; no table for {', '.join(failed)}" if failed else ""))
-    return table
-
-
+SHORT = {"premier league": "PL", "efl championship": "Champ", "championship": "Champ", "league one": "L1", "league two": "L2",
+         "national league": "NL", "premiership": "SPL", "1. bundesliga": "BL", "2. bundesliga": "BL2", "primera division": "LL",
+         "segunda division": "LL2", "serie a": "SA", "serie b": "SB", "ligue 1": "L1 FR", "ligue 2": "L2 FR",
+         "eredivisie": "Ered", "primeira liga": "PL PT", "jupiler pro league": "BPL", "super lig": "SL", "bundesliga": "BL"}
 # Words shared by many unrelated clubs: sharing only one of these ("Dover Athletic" / "Athletic Club") is not a match.
 _GENERIC = {"athletic", "united", "city", "town", "county", "rovers", "wanderers", "albion", "real", "sporting", "dynamo",
             "rangers", "royal", "olympic", "racing", "st", "saint", "borussia", "eintracht", "sport", "union"}
 
 
+def _plain(s: str) -> str:
+    return (s or "").lower().replace("é", "e").replace("ü", "u").replace("ö", "o").replace("ä", "a").replace("\xa0", " ")
+
+
+def short_label(comp: str) -> str:
+    c = _plain(comp)
+    return SHORT.get(c) or (comp if len(comp) <= 8 else "".join(w[0] for w in re.findall(r"[A-Za-z0-9]+", comp)).upper())
+
+
 def _same(a: str, b: str) -> bool:
     if not same_team(a, b):
         return False
-    common = _tokens(a) & _tokens(b)
-    return bool(common - _GENERIC) or _tokens(a) == _tokens(b)
+    return bool((_tokens(a) & _tokens(b)) - _GENERIC) or _tokens(a) == _tokens(b)
 
 
-def lookup(table: list, name: str):
-    """The table entry for a club, or None when it is in no table we hold or the name is ambiguous."""
-    name = ESPN_NAME.get(norm(name), name)
-    hits = [e for e in table if _same(e["team"], name)]
-    if len(hits) > 1:
-        best = max(_sim(e["team"], name) for e in hits)
-        hits = [e for e in hits if _sim(e["team"], name) == best]
-    return hits[0] if len(hits) == 1 else None
+def _kind(f) -> str:
+    comp = _plain(f.get("competition"))
+    if f.get("sport") != "football" or is_female(f) or any(w in comp for w in _INTERNATIONAL):
+        return "skip"
+    return "other" if is_cup(comp) or any(w in comp for w in _NOT_LEAGUE) else "league"
 
 
-def attach(fixtures: list, table: list) -> int:
-    """Set fixture['table'] = {'home': {...}, 'away': {...}} for football games of clubs found in a table.
-    Returns the number of fixtures that got at least one number."""
+def attach(fixtures: list) -> int:
+    """Set fixture['table'] = {'home': {pos, league, short, labelled}, 'away': {...}}; returns fixtures that got one."""
+    known = []                      # (team, pos, league) from league games with a Predicd place
+    for f in fixtures:
+        if _kind(f) == "league" and f.get("positions"):
+            for side in ("home", "away"):
+                if f["positions"].get(side):
+                    known.append((f[side], f["positions"][side], f["competition"]))
+
+    def find(name):
+        hits = [k for k in known if _same(k[0], name)]
+        return hits[0] if len(hits) == 1 or (hits and len({(h[1], h[2]) for h in hits}) == 1) else None
+
     n = 0
     for f in fixtures:
-        comp = (f.get("competition") or "").lower()
-        if f.get("sport") != "football" or is_female(f) or any(w in comp for w in _INTERNATIONAL):
-            continue
-        labelled = is_cup(comp) or any(w in comp for w in _NOT_LEAGUE)
+        kind = _kind(f)
         found = {}
-        for side in ("home", "away"):
-            e = lookup(table, f[side])
-            if e:
-                found[side] = {"pos": e["pos"], "league": e["league"], "short": e["short"], "labelled": labelled}
+        if kind == "league" and f.get("positions"):
+            for side, pos in f["positions"].items():
+                if pos:
+                    found[side] = {"pos": pos, "league": f["competition"], "short": short_label(f["competition"]), "labelled": False}
+        elif kind == "other":
+            for side in ("home", "away"):
+                k = find(f[side])
+                if k:
+                    found[side] = {"pos": k[1], "league": k[2], "short": short_label(k[2]), "labelled": True}
+            if len(found) == 2 and found["home"]["league"] == found["away"]["league"]:
+                for v in found.values():
+                    v["labelled"] = False      # both clubs share the league: the bare numbers are enough
         if found:
             f["table"] = found
             n += 1

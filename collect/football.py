@@ -121,12 +121,15 @@ def merge(listings: list, preds: list, now, fetched_at=None) -> list:
                     (dt <= SAME_KICKOFF and one_team_match(p["home"], p["away"], f["home"], f["away"])):
                 used.add(i)
                 models.append(_model(p, fetched_at))
+                if p.get("home_pos") or p.get("away_pos"):
+                    f = {**f, "positions": {"home": p.get("home_pos"), "away": p.get("away_pos")}}
         out.append({**f, "status": status, "models": models})
     for i, p in enumerate(preds):
         if i not in used and now <= p["kickoff"] < end:
             out.append({"sport": "football", "competition": p["competition"], "home": p["home"], "away": p["away"],
                         "kickoff": p["kickoff"], "status": "scheduled", "sources": [_model(p)["url"]],
-                        "models": [_model(p, fetched_at)]})
+                        "models": [_model(p, fetched_at)],
+                        **({"positions": {"home": p["home_pos"], "away": p["away_pos"]}} if p.get("home_pos") or p.get("away_pos") else {})})
     return sorted(out, key=lambda x: x["kickoff"])
 
 

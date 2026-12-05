@@ -1,55 +1,63 @@
-import json
+from collect import predicd, standings
+from collect.football import merge
+from datetime import datetime, timedelta
+from zoneinfo import ZoneInfo
 
-from collect import standings
-
-PAGE = ("<script>window['__espnfitt__']=" + json.dumps({"page": {"content": {"standings": {"groups": {"groups": [
-    {"name": "2026-27 English Premier League", "standings": [
-        {"team": {"displayName": "Arsenal"}}, {"team": {"displayName": "Manchester City"}},
-        {"team": {"displayName": "Brighton & Hove Albion"}}]}]}}}}}) + ";</script>")
-
-
-def test_parse_reads_positions_in_table_order():
-    assert standings.parse(PAGE) == [("Arsenal", 1), ("Manchester City", 2), ("Brighton & Hove Albion", 3)]
+TXT = ("|01.01. 12:30|-->|Arsenal FC|-->|Fulham|-|Match Info|Competition:|Premier League|Win Probability:|60%|20%|20%|"
+       "Goal Probability:|18%|0-1|Arsenal FC (1.)|Form:|No matches yet|Expected Goals:|Fulham (14.)|Form:|No matches yet|"
+       "|01.01. 15:00|-->|Chesterfield FC|-->|Cheltenham Town|-|Match Info|Competition:|FA Cup|Win Probability:|50%|25%|25%|"
+       "Goal Probability:|18%|0-1|Expected Goals:|")
 
 
-def test_parse_of_garbage_is_empty():
-    assert standings.parse("<html></html>") == []
+def test_predicd_page_carries_the_league_place_beside_each_team():
+    got = predicd.parse_text(TXT, 2026)
+    assert (got[0]["home_pos"], got[0]["away_pos"]) == (1, 14)
+    assert (got[1]["home_pos"], got[1]["away_pos"]) == (None, None)       # Predicd shows no place for cup games
 
 
-def _table():
-    return [{"team": "Arsenal", "pos": 1, "league": "Premier League", "short": "PL"},
-            {"team": "Stockport County", "pos": 2, "league": "League One", "short": "L1"},
-            {"team": "Stockport Town", "pos": 9, "league": "National League", "short": "NL"}]
+def test_merge_keeps_the_positions_on_the_fixture():
+    now = datetime(2026, 1, 1, 9, 0, tzinfo=ZoneInfo("Europe/Dublin"))
+    p = predicd.parse_text(TXT, 2026)
+    out = merge([], p, now)
+    assert out[0]["positions"] == {"home": 1, "away": 14} and "positions" not in out[1]
 
 
-def test_lookup_matches_spelling_variants_and_returns_none_when_unknown():
-    t = _table()
-    assert standings.lookup(t, "Arsenal FC")["pos"] == 1
-    assert standings.lookup(t, "Stockport County FC")["short"] == "L1"
-    assert standings.lookup(t, "Dover Athletic") is None
+def _fx(comp, home, away, pos=None, sport="football"):
+    f = {"sport": sport, "competition": comp, "home": home, "away": away, "models": []}
+    if pos:
+        f["positions"] = {"home": pos[0], "away": pos[1]}
+    return f
 
 
-def test_attach_labels_league_games_plainly_and_cup_games_with_league():
-    fx = [{"sport": "football", "competition": "Premier League", "home": "Arsenal", "away": "Unknown FC", "models": []},
-          {"sport": "football", "competition": "FA Cup", "home": "Stockport County FC", "away": "Arsenal", "models": []},
-          {"sport": "football", "competition": "UEFA Champions League", "home": "Arsenal", "away": "Nobody", "models": []},
-          {"sport": "tennis", "competition": "ATP", "home": "A", "away": "B", "models": []}]
-    n = standings.attach(fx, _table())
-    assert fx[0]["table"] == {"home": {"pos": 1, "league": "Premier League", "short": "PL", "labelled": False}}
-    assert fx[1]["table"]["home"]["labelled"] and fx[1]["table"]["away"]["short"] == "PL"
-    assert fx[2]["table"]["home"]["labelled"]          # continental game: say which league the number is for
-    assert "table" not in fx[3] and n == 3
+def test_league_game_shows_plain_numbers():
+    fx = [_fx("Premier League", "Arsenal", "Fulham", (1, 14))]
+    assert standings.attach(fx) == 1
+    assert fx[0]["table"] == {"home": {"pos": 1, "league": "Premier League", "short": "PL", "labelled": False},
+                              "away": {"pos": 14, "league": "Premier League", "short": "PL", "labelled": False}}
 
 
-def test_attach_skips_women_and_national_teams():
-    fx = [{"sport": "football", "competition": "Women's Super League", "home": "Arsenal Women", "away": "Arsenal", "models": []},
-          {"sport": "football", "competition": "UEFA Nations League", "home": "Arsenal", "away": "Arsenal", "models": []}]
-    standings.attach(fx, _table())
-    assert "table" not in fx[0] and "table" not in fx[1]
+def test_cup_tie_borrows_places_from_the_clubs_league_games_and_labels_them():
+    fx = [_fx("League One", "Wigan Athletic", "Bolton", (18, 5)), _fx("Premier League", "Arsenal", "Fulham", (1, 14)),
+          _fx("FA Cup", "Wigan Athletic FC", "Arsenal"), _fx("FA Cup", "Unknown Town", "Nobody")]
+    standings.attach(fx)
+    t = fx[2]["table"]
+    assert t["home"]["pos"] == 18 and t["home"]["short"] == "L1" and t["home"]["labelled"]
+    assert t["away"]["pos"] == 1 and t["away"]["labelled"]
+    assert "table" not in fx[3]
 
 
-def test_a_shared_generic_word_is_not_a_match():
-    t = _table() + [{"team": "Athletic Club", "pos": 9, "league": "La Liga", "short": "LL"},
-                    {"team": "FC Cologne", "pos": 12, "league": "Bundesliga", "short": "BL"}]
-    assert standings.lookup(t, "Dover Athletic") is None
-    assert standings.lookup(t, "1. FC Köln")["pos"] == 12     # ESPN spells it 'FC Cologne'
+def test_cup_tie_between_clubs_of_one_league_shows_only_the_numbers():
+    fx = [_fx("League Two", "Chesterfield FC", "Cheltenham Town", (3, 13)), _fx("FA Cup", "Chesterfield", "Cheltenham")]
+    standings.attach(fx)
+    t = fx[1]["table"]
+    assert t["home"]["pos"] == 3 and t["away"]["pos"] == 13
+    assert not t["home"]["labelled"] and not t["away"]["labelled"]
+
+
+def test_generic_shared_word_is_not_a_match_and_women_and_internationals_are_skipped():
+    fx = [_fx("La Liga", "Athletic Club", "Getafe", (9, 7)), _fx("FA Cup", "Dover Athletic", "Getafe"),
+          _fx("Women's Super League", "Arsenal Women", "Fulham Women", (1, 2)),
+          _fx("UEFA Nations League", "Wales", "Norway", (1, 2))]
+    standings.attach(fx)
+    assert "home" not in fx[1]["table"] and fx[1]["table"]["away"]["pos"] == 7
+    assert "table" not in fx[2] and "table" not in fx[3]

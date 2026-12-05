@@ -5,6 +5,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from . import runs as run_log
 from .dedupe import dedupe
 from .render import render
 from .schema import parse_fixture
@@ -23,7 +24,7 @@ def _load(raw: dict) -> dict:
     return parse_fixture(f)
 
 
-def build(src: str, dest: str, now: datetime, models_only: bool = True) -> dict:
+def build(src: str, dest: str, now: datetime, models_only: bool = True, runs: dict = None) -> dict:
     data = json.loads(Path(src).read_text())
     fixtures = dedupe([_load(f) for f in data["fixtures"]])
     window = Window.from_now(now)
@@ -33,7 +34,7 @@ def build(src: str, dest: str, now: datetime, models_only: bool = True) -> dict:
         shown = filter_modelled(fixtures)
         hidden, fixtures = len(fixtures) - len(shown), shown
     report = check(fixtures, window)
-    html = render(fixtures, now=now, skipped=data.get("skipped", []), errors=report["errors"], hidden=hidden)
+    html = render(fixtures, now=now, skipped=data.get("skipped", []), errors=report["errors"], hidden=hidden, runs=runs)
     page_errors = check_page(html, {f["sport"] for f in fixtures})
     if page_errors:
         report = {"ok": False, "errors": report["errors"] + page_errors}
@@ -44,6 +45,7 @@ def build(src: str, dest: str, now: datetime, models_only: bool = True) -> dict:
 
 
 if __name__ == "__main__":
-    r = build(sys.argv[1], sys.argv[2], datetime.now(ZoneInfo("Europe/Dublin")))
+    n = datetime.now(ZoneInfo("Europe/Dublin"))
+    r = build(sys.argv[1], sys.argv[2], n, runs=run_log.load(n))
     print(json.dumps(r))
     sys.exit(0 if r["ok"] else 1)

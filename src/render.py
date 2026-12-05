@@ -4,6 +4,7 @@ from zoneinfo import ZoneInfo
 
 from .normalise import flags, normalise
 from .country import competition_codes, competition_html, flag_css
+from . import runs as run_log
 from .cups import is_cup
 from .gender import is_female
 from .preview import predicd_top, star
@@ -73,6 +74,7 @@ footer h2{font-size:.95rem;color:var(--fg)}footer p{max-width:80ch}
 .seccontrol label{display:flex;align-items:center;gap:8px;font-weight:700}
 .seccontrol input{width:5.5em;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:inherit}
 td.sc{min-width:9.5em}
+p.runs .overdue{color:var(--warn);font-weight:700}p.runs .done{color:var(--fg)}
 span.pos{color:var(--muted);font-weight:600;font-size:.85em;margin-left:3px;white-space:nowrap}
 .cupfacet{margin-top:6px;padding:6px 10px;border:1px dashed var(--line);border-radius:8px;font-size:.82rem}
 .cupfacet .badge{display:inline-block;padding:1px 8px;border-radius:999px;font-weight:700;font-size:.78rem;border:1px solid var(--line);background:var(--chip)}
@@ -137,7 +139,7 @@ CONTROLS = (
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v9 (League-table positions in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v10 (Scheduled-runs status line, League-table positions in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
     '(solid box). Other sports are not filtered.</span></div>')
@@ -331,7 +333,17 @@ def _legend(rows):
     return f'<div class="legend">{"".join(items)}</div>'
 
 
-def render(fixtures, now, skipped, errors=(), hidden=0) -> str:
+def runs_html(runs, now):
+    icon = {"done": "&#10003;", "pending": "&#9203;", "overdue": "&#9888;"}
+    bits = []
+    for r in run_log.status(runs or {}, now):
+        txt = {"done": f"done {r['done_at']}", "pending": f"not run yet, due {r['due']}",
+               "overdue": f"overdue, due {r['due']} and not run"}[r["state"]]
+        bits.append(f'<span class="run {r["state"]}">{icon[r["state"]]} <strong>{escape(r["label"])}</strong> {txt}</span>')
+    return '<p class="sub runs" role="status">Scheduled runs today: ' + " &middot; ".join(bits) + "</p>"
+
+
+def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
     now = to_dublin(now)
     by_sport = {}
     for f in fixtures:
@@ -345,6 +357,7 @@ def render(fixtures, now, skipped, errors=(), hidden=0) -> str:
            f'<h1>Daily sports research</h1><p class="sub">Next 24 hours from {now:%a %d %b %Y %H:%M} '
            f'(Europe/Dublin): {len(fixtures)} fixtures across {len(order)} sports. Free model predictions only, '
            f'no bookmaker odds. All times are Irish time.</p>']
+    out.append(runs_html(runs, now))
     if hidden:
         out.append(f'<p class="sub">Only fixtures with a model prediction are shown: {hidden} '
                    f'{"fixture" if hidden == 1 else "fixtures"} without a model prediction '

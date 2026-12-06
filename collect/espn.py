@@ -45,9 +45,9 @@ def team_events(content: dict, sport: str, label: str, url: str, window) -> list
 def tennis(content: dict, url: str, window) -> list:
     now, end = window
     sb = content["scoreboard"]
-    where = {cid: (t["name"], g["name"]) for t in sb["tournaments"] for g in t["groupings"] for cid in g["competitionIds"]}
+    where = {cid: (t["name"], g["name"]) for t in (sb.get("tournaments") or []) for g in t["groupings"] for cid in g["competitionIds"]}
     out = []
-    for cid, c in sb["competitions"].items():
+    for cid, c in (sb.get("competitions") or {}).items():
         t = _t(c["date"])
         state = c["status"]["state"]
         names = [x.get("nm") for x in c["competitors"]]

@@ -1,0 +1,3796 @@
+{
+ "generated_at": "2026-12-09T09:06:14.777400+00:00",
+ "skipped": [
+  "setprobability.pages.dev: 32 tennis matches listed (ATP, WTA, Challengers): 0 matched ESPN fixtures, 32 added as SetProb-sourced fixtures (not on ESPN's list), the rest outside the 24 h window",
+  "flashscore.com: 388 football matches in the feed; 25 modelled fixtures matched, 13 have a written preview, 9 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "league tables: 16 football fixtures carry a Predicd league place for at least one team",
+  "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
+  "darts: no collector yet, not covered in this run",
+  "snooker: no collector yet, not covered in this run",
+  "boxing: no collector yet, not covered in this run",
+  "GAA: no collector yet, not covered in this run",
+  "horse and greyhound racing: no collector yet, not covered in this run",
+  "esports: no collector yet, not covered in this run"
+ ],
+ "fixtures": [
+  {
+   "sport": "football",
+   "competition": "K League 1",
+   "home": "Seoul E-Land FC",
+   "away": "Gwangju FC",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 36,
+      "draw": 29,
+      "away": 35
+     }
+    }
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "Premjer-Liha",
+   "home": "FC Kolos Kovalivka",
+   "away": "FC Polissya Zhytomyr",
+   "kickoff": "2026-12-09T11:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 16,
+      "draw": 24,
+      "away": 60
+     }
+    }
+   ],
+   "positions": {
+    "home": 9,
+    "away": 1
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Premjer-Liha",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Premjer-Liha",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premjer-Liha",
+   "home": "FC Metalist Kharkiv",
+   "away": "FC Karpaty Lviv",
+   "kickoff": "2026-12-09T11:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 47,
+      "draw": 28,
+      "away": 25
+     }
+    }
+   ],
+   "positions": {
+    "home": 5,
+    "away": 4
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Premjer-Liha",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "Premjer-Liha",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premjer-Liha",
+   "home": "FC Obolon Kyiv",
+   "away": "FC Kryvbas Kryvyi Rih",
+   "kickoff": "2026-12-09T11:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 42,
+      "draw": 28,
+      "away": 30
+     }
+    }
+   ],
+   "positions": {
+    "home": 16,
+    "away": 15
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Premjer-Liha",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "Premjer-Liha",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Youth League\u00a0League Phase",
+   "home": "Arsenal U19",
+   "away": "Real Madrid U19",
+   "kickoff": "2026-12-09T13:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "AFC Champions League Two\u00a0League Phase",
+   "home": "Arkadag",
+   "away": "Al Jazira",
+   "kickoff": "2026-12-09T13:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "AFC Champions League Two\u00a0League Phase",
+   "home": "Gol Gohar",
+   "away": "Muharraq",
+   "kickoff": "2026-12-09T13:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Youth League\u00a0League Phase",
+   "home": "Liverpool U19",
+   "away": "FC Porto U19",
+   "kickoff": "2026-12-09T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Youth League\u00a0League Phase",
+   "home": "PSV Eindhoven U19",
+   "away": "Atl\u00e9tico Madrid U19",
+   "kickoff": "2026-12-09T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "AFC Champions League Two\u00a0League Phase",
+   "home": "Al Rayyan",
+   "away": "Al-Taawoun",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "AFC Champions League Two\u00a0League Phase",
+   "home": "Al Wahda",
+   "away": "Nasaf",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "AFC Champions League Two\u00a0League Phase",
+   "home": "Al-Nahda",
+   "away": "Al-Faisaly",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "AFC Champions League Two\u00a0League Phase",
+   "home": "Khalidiya",
+   "away": "Kuwait",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "FIFA Intercontinental Cup",
+   "home": "Palmeiras",
+   "away": "Toluca",
+   "kickoff": "2026-12-09T17:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "Real Betis",
+   "away": "Como",
+   "kickoff": "2026-12-09T17:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 42,
+      "draw": 28,
+      "away": 30
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "KGUbPqH6",
+    "url": "https://www.flashscore.com/match/KGUbPqH6/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "Chris Wilson",
+    "home": "Betis",
+    "away": "Como",
+    "pick": {
+     "market": "Match result",
+     "selection": "Draw",
+     "covers": [
+      "draw"
+     ],
+     "text": "Betis\u2019 UCL home games are often tight, and with little to separate these sides, this match could well end in a draw."
+    },
+    "synopsis": "Writer picks a draw; Betis arrive in strong league form.",
+    "strengths": {
+     "home": "Beat Atletico Madrid 6-5 away on Sunday; Abde Ezzalzouli scored a 99th-minute winner."
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "Slovan Bratislava",
+   "away": "Shakhtar Donetsk",
+   "kickoff": "2026-12-09T17:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 22,
+      "draw": 25,
+      "away": 53
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "08D0y5Si",
+    "url": "https://www.flashscore.com/match/08D0y5Si/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "Tom Penn",
+    "home": "Slovan Bratislava",
+    "away": "Shakhtar Donetsk",
+    "pick": {
+     "market": "Under 1.5 goals",
+     "selection": "",
+     "covers": null,
+     "text": "Given how goal shy these sides have proven to be, backing under 1.5 goals looks like a logical market for this game."
+    },
+    "synopsis": "Writer preview with no result pick; Slovan's league-phase form is poor against Shakhtar.",
+    "strengths": {
+     "home": "Unbeaten in 12 domestic games (W7, D5) but lost all five league-phase games; Maros has scored in two straight."
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Hellas Verona",
+   "away": "US Avellino 1912",
+   "kickoff": "2026-12-09T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 50,
+      "draw": 28,
+      "away": 22
+     }
+    }
+   ],
+   "positions": {
+    "home": 14,
+    "away": 6
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "EFL Trophy\u00a0Second Round",
+   "home": "Plymouth Argyle",
+   "away": "Peterborough United",
+   "kickoff": "2026-12-09T19:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "La Liga",
+   "home": "Rayo Vallecano",
+   "away": "Athletic Bilbao",
+   "kickoff": "2026-12-09T19:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 13,
+    "away": 8
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 36,
+      "draw": 29,
+      "away": 35
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "zsIUF5yo",
+    "url": "https://www.flashscore.com/match/zsIUF5yo/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "John Pennington",
+    "home": "Rayo Vallecano",
+    "away": "Ath Bilbao",
+    "pick": {
+     "market": "Match result",
+     "selection": "Draw",
+     "covers": [
+      "draw"
+     ],
+     "text": "Rayo Vallecano\u2019s strong form at home could well cancel out Ath Bilbao\u2019s superb record in this fixture, so backing the draw looks worth considering."
+    },
+    "synopsis": "Writer picks a draw in a high-scoring-team matchup.",
+    "strengths": {
+     "home": "27 goals in seven league games (16 conceded) under new coach San Jose; Pathe Ciss booked in three straight.",
+     "away": "Oihan Sancet has one league goal."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "La Liga",
+     "short": "La Liga",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "La Liga",
+     "short": "La Liga",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Palermo",
+   "away": "Cremonese",
+   "kickoff": "2026-12-09T19:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 1,
+    "away": 12
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 49,
+      "draw": 29,
+      "away": 22
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Arezzo",
+   "away": "Cesena FC",
+   "kickoff": "2026-12-09T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 33,
+      "draw": 29,
+      "away": 38
+     }
+    }
+   ],
+   "positions": {
+    "home": 17,
+    "away": 9
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 9,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "FC Empoli",
+   "away": "F.C. S\u00fcdtirol",
+   "kickoff": "2026-12-09T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 43,
+      "draw": 28,
+      "away": 29
+     }
+    }
+   ],
+   "positions": {
+    "home": 20,
+    "away": 13
+   },
+   "table": {
+    "home": {
+     "pos": 20,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 13,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "US Catanzaro 1929",
+   "away": "Virtus Entella",
+   "kickoff": "2026-12-09T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 45,
+      "draw": 29,
+      "away": 26
+     }
+    }
+   ],
+   "positions": {
+    "home": 16,
+    "away": 18
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 18,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Derby County",
+   "away": "Bristol City",
+   "kickoff": "2026-12-09T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 24,
+    "away": 19
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 38,
+      "draw": 28,
+      "away": 34
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "jFVADdq4",
+    "url": "https://www.flashscore.com/match/jFVADdq4/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "",
+    "home": "Derby",
+    "away": "Bristol City",
+    "synopsis": "A bottom-end meeting where neither side is in form. AI stats preview, no writer's pick.",
+    "strengths": {
+     "home": "24th with 12 points (15-36), drew 1-1 at Middlesbrough; Brewster's goals all came in the last five games.",
+     "away": "19th on 19 points (19-32), lost 4-2 to Swansea."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 24,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 19,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Lincoln City",
+   "away": "Stoke City",
+   "kickoff": "2026-12-09T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 21,
+    "away": 4
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 28,
+      "draw": 28,
+      "away": 44
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "buZIBzEG",
+    "url": "https://www.flashscore.com/match/buZIBzEG/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "",
+    "home": "Lincoln",
+    "away": "Stoke",
+    "synopsis": "Stoke are far stronger on paper. AI stats preview, no writer's pick.",
+    "strengths": {
+     "home": "21st on 16 points (17-34), lost 3-2 to Cardiff; Hackett-Fairchild scored twice last time.",
+     "away": "3rd on 38 points, 12 wins, beat QPR 1-0."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 21,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Preston North End",
+   "away": "Portsmouth",
+   "kickoff": "2026-12-09T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 23,
+    "away": 15
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 32,
+      "draw": 29,
+      "away": 39
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "2B0jgSck",
+    "url": "https://www.flashscore.com/match/2B0jgSck/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "",
+    "home": "Preston",
+    "away": "Portsmouth",
+    "synopsis": "Portsmouth are better placed. AI stats preview, no writer's pick.",
+    "strengths": {
+     "home": "23rd on 14 points (20-33), drew 1-1 at Burnley; Devine has two in five.",
+     "away": "13th on 26 points (22-22), lost 2-0 to West Brom."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 23,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Barrow AFC",
+   "away": "Tamworth",
+   "kickoff": "2026-12-09T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Gateshead",
+   "away": "FC Halifax Town",
+   "kickoff": "2026-12-09T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Scunthorpe United",
+   "away": "AFC Fylde",
+   "kickoff": "2026-12-09T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Yeovil Town",
+   "away": "Wealdstone",
+   "kickoff": "2026-12-09T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Southampton",
+   "away": "Burnley",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 5,
+    "away": 22
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 52,
+      "draw": 26,
+      "away": 22
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "zPbbi6S1",
+    "url": "https://www.flashscore.com/match/zPbbi6S1/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "",
+    "home": "Southampton",
+    "away": "Burnley",
+    "synopsis": "Southampton are much better placed. AI stats preview, no writer's pick.",
+    "strengths": {
+     "home": "7th on 31 points (35-20), lost 4-1 to Wolves; Azaz has five goals and six assists.",
+     "away": "22nd on 15 points (26-36), drew 1-1 with Preston."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 22,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "La Liga 2",
+   "home": "Castell\u00f3n",
+   "away": "Eibar",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 2,
+    "away": 7
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 56,
+      "draw": 25,
+      "away": 19
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "La Liga 2",
+     "short": "LL2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "Arsenal",
+   "away": "Real Madrid",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 41,
+      "draw": 28,
+      "away": 31
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "2BEZlZ4D",
+    "url": "https://www.flashscore.com/match/2BEZlZ4D/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "Ryan Fisher",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "pick": {
+     "market": "Double chance",
+     "selection": "Arsenal/Draw",
+     "covers": [
+      "home",
+      "draw"
+     ],
+     "text": "The Gunners may not be in good form but very seldom slip up at home, so Arsenal/Draw double chance might be the safest route to take."
+    },
+    "synopsis": "Writer's pick is Arsenal/Draw (double chance), reflecting Arsenal's flat form.",
+    "strengths": {
+     "home": "Rescued a 1-1 draw in the north London derby but fifth draw in a row; Rice scored twice at home against Madrid before.",
+     "away": "Mbappe could become only the second Madrid player to reach a scoring mark in the competition."
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "Borussia Dortmund",
+   "away": "Inter Milan",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 39,
+      "draw": 28,
+      "away": 33
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "ADHdWrB7",
+    "url": "https://www.flashscore.com/match/ADHdWrB7/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "Sridhar Bhamidi",
+    "home": "Dortmund",
+    "away": "Inter",
+    "pick": {
+     "market": "Over 2.5 goals",
+     "selection": "",
+     "covers": null,
+     "text": "The high-scoring nature of these teams means that both teams to score and over 2.5 goals could be a worthwhile play here."
+    },
+    "synopsis": "Writer preview with no result pick.",
+    "strengths": {
+     "home": "Beat Schalke 1-0 to stay top of the Bundesliga, unbeaten in three UCL games; Guirassy scored the winner.",
+     "away": "Esposito averages 3.6 shots per 90 in this competition."
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "LASK",
+   "away": "Fenerbahce",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 33,
+      "draw": 28,
+      "away": 39
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "zkKTRiee",
+    "url": "https://www.flashscore.com/match/zkKTRiee/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "Ryan Fisher",
+    "home": "LASK",
+    "away": "Fenerbahce",
+    "pick": {
+     "market": "Over 3.5 goals",
+     "selection": "",
+     "covers": null,
+     "text": "Goals tend to follow LASK in Europe, which brings a punt on over 3.5 goals into consideration here."
+    },
+    "synopsis": "Writer preview with no result pick; LASK are in good form at home.",
+    "strengths": {
+     "home": "Austrian champions with six wins in eight games, losing only 1-0 to Bodo/Glimt; Adeniran in a five-game goal drought.",
+     "away": "Vedat Muriqi aims to score in a third straight UCL game."
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "Liverpool",
+   "away": "FC Porto",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 63,
+      "draw": 22,
+      "away": 15
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "dpzlSWEc",
+    "url": "https://www.flashscore.com/match/dpzlSWEc/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "Peter Stavrinou",
+    "home": "Liverpool",
+    "away": "FC Porto",
+    "pick": {
+     "market": "Match result",
+     "selection": "Draw",
+     "covers": [
+      "draw"
+     ],
+     "text": "Given a draw is seemingly off the table and the goalscoring habits of both teams, a Liverpool win with both teams scoring seems a wise choice."
+    },
+    "synopsis": "Writer picks a draw after Liverpool's heavy weekend defeat.",
+    "strengths": {
+     "home": "Hammered 3-0 at Chelsea after four wins in five; Barcola sent off.",
+     "away": "Gabri Veiga a threat if needed."
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "PSV Eindhoven",
+   "away": "Atl\u00e9tico Madrid",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 31,
+      "draw": 28,
+      "away": 41
+     }
+    }
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "RC Lens",
+   "away": "Bodo/Glimt",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 40,
+      "draw": 29,
+      "away": 31
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "hrpdDht2",
+    "url": "https://www.flashscore.com/match/hrpdDht2/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "Chris Wilson",
+    "home": "Lens",
+    "away": "Bodo/Glimt",
+    "pick": {
+     "market": "Match result",
+     "selection": "Lens to win",
+     "covers": [
+      "home"
+     ],
+     "text": "Lens may be on a rotten losing run in the UCL, but Bod\u00f8/Glimt\u2019s ongoing away struggles in this competition hint that a home win may not be a bad selection here."
+    },
+    "synopsis": "Writer backs Lens to win at home despite poor form.",
+    "strengths": {
+     "home": "Lost 1-0 at home to Le Havre and four of five UCL games; Sima usually scores late.",
+     "away": "Patrick Berg has played all 17 of their UCL matches."
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "UEFA Champions League\u00a0League Phase",
+   "home": "VfB Stuttgart",
+   "away": "Lille",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 48,
+      "draw": 29,
+      "away": 23
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GIbYfjPs",
+    "url": "https://www.flashscore.com/match/GIbYfjPs/",
+    "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+    "author": "Matthew Billon",
+    "home": "Stuttgart",
+    "away": "Lille",
+    "pick": {
+     "market": "Both teams to score",
+     "selection": "",
+     "covers": null,
+     "text": "With both sides seeing plenty of goalmouth action of late, backing both teams to score could prove to be a sensible play."
+    },
+    "synopsis": "Writer preview with no result pick; Stuttgart come in shaky.",
+    "strengths": {
+     "home": "Reached the DFB-Pokal quarter-finals but lost 5-2 to Elversberg; Demirovic has a club-record four UCL goals.",
+     "away": "Ayase Ueda has scored four in recent games."
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Segunda Divisi\u00f3n",
+   "home": "FC Andorra",
+   "away": "RCD Mallorca",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 36,
+      "draw": 28,
+      "away": 36
+     }
+    }
+   ],
+   "positions": {
+    "home": 21,
+    "away": 8
+   },
+   "table": {
+    "home": {
+     "pos": 21,
+     "league": "Segunda Divisi\u00f3n",
+     "short": "SDN",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "Segunda Divisi\u00f3n",
+     "short": "SDN",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Segunda Divisi\u00f3n",
+   "home": "Granada CF",
+   "away": "CD Tenerife",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 48,
+      "draw": 29,
+      "away": 23
+     }
+    }
+   ],
+   "positions": {
+    "home": 3,
+    "away": 15
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Segunda Divisi\u00f3n",
+     "short": "SDN",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "Segunda Divisi\u00f3n",
+     "short": "SDN",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "New Jersey Devils",
+   "away": "Detroit Red Wings",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261209"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "score": {
+      "home": 3.58,
+      "away": 2.65
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Dallas Stars",
+   "away": "Toronto Maple Leafs",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261209"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "score": {
+      "home": 3.42,
+      "away": 2.7
+     }
+    }
+   ]
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Los Angeles Kings",
+   "away": "San Jose Sharks",
+   "kickoff": "2026-12-10T02:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Sacred Heart Pioneers",
+   "away": "UMass Lowell River Hawks",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Weber State Wildcats",
+   "away": "Washington State Cougars",
+   "kickoff": "2026-12-09T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Denver Pioneers",
+   "away": "Sam Houston Bearkats",
+   "kickoff": "2026-12-09T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Tulane Green Wave",
+   "away": "Dillard Blue Devils",
+   "kickoff": "2026-12-09T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Pittsburgh Panthers",
+   "away": "West Virginia Mountaineers",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Wofford Terriers",
+   "away": "Georgia Southern Eagles",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Brown Bears",
+   "away": "Wheaton (MA) WHEATON (MA)",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Temple Owls",
+   "away": "Cheyney (PA) Wolves",
+   "kickoff": "2026-12-09T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Rutgers Scarlet Knights",
+   "away": "Michigan Wolverines",
+   "kickoff": "2026-12-09T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Kansas City Roos",
+   "away": "Eastern Illinois Panthers",
+   "kickoff": "2026-12-09T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Georgetown Hoyas",
+   "away": "Rider Broncs",
+   "kickoff": "2026-12-09T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Cornell Big Red",
+   "away": "Bryant & Stratton-Syracuse Bobcats",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Charleston Cougars",
+   "away": "Voorhees Tigers",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Wright State Raiders",
+   "away": "Cornerstone CORNERSTNE",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Georgia State Panthers",
+   "away": "Kennesaw State Owls",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "SIU Edwardsville Cougars",
+   "away": "North Dakota Fighting Hawks",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Norfolk State Spartans",
+   "away": "Apprentice School Builders",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Yale Bulldogs",
+   "away": "Rhode Island College Anchormen",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Florida Atlantic Owls",
+   "away": "Barry Buccaneers",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "North Carolina A&T Aggies",
+   "away": "James Madison Dukes",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "New Haven Chargers",
+   "away": "NJIT Highlanders",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Georgia Tech Yellow Jackets",
+   "away": "The Citadel Bulldogs",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "South Florida Bulls",
+   "away": "Jacksonville Dolphins",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "East Carolina Pirates",
+   "away": "Coastal Carolina Chanticleers",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Siena Saints",
+   "away": "St. Bonaventure Bonnies",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "George Washington Revolutionaries",
+   "away": "American University Eagles",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Central Michigan Chippewas",
+   "away": "Kent State Golden Flashes",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Toledo Rockets",
+   "away": "Eastern Michigan Eagles",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Massachusetts Minutemen",
+   "away": "Western Michigan Broncos",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Xavier Musketeers",
+   "away": "Purdue Fort Wayne Mastodons",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Louisiana Tech Bulldogs",
+   "away": "Arkansas Baptist Buffaloes",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "North Alabama Lions",
+   "away": "UT Martin Skyhawks",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Stephen F. Austin Lumberjacks",
+   "away": "UT Arlington Mavericks",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Davidson Wildcats",
+   "away": "Campbell Fighting Camels",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Marquette Golden Eagles",
+   "away": "New Hampshire Wildcats",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Grambling Tigers",
+   "away": "Jarvis Christian Bulldogs",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Murray State Racers",
+   "away": "Arkansas-Pine Bluff Golden Lions",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Southern Illinois Salukis",
+   "away": "Southeast Missouri State Redhawks",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Tennessee State Tigers",
+   "away": "Oakwood Ambassadors",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Abilene Christian Wildcats",
+   "away": "Hardin Simmons Cowboys",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Baylor Bears",
+   "away": "Queens University Royals",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Maryland Terrapins",
+   "away": "Michigan State Spartans",
+   "kickoff": "2026-12-10T01:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Robert Morris Colonials",
+   "away": "Duquesne Dukes",
+   "kickoff": "2026-12-10T01:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Oregon Ducks",
+   "away": "Western Oregon Wolves",
+   "kickoff": "2026-12-10T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Gonzaga Bulldogs",
+   "away": "Incarnate Word Cardinals",
+   "kickoff": "2026-12-10T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Utah Utes",
+   "away": "California Baptist Lancers",
+   "kickoff": "2026-12-10T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Fresno State Bulldogs",
+   "away": "Cal State Northridge Matadors",
+   "kickoff": "2026-12-10T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Boston College Eagles",
+   "away": "Northeastern Huskies",
+   "kickoff": "2026-12-10T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Pepperdine Waves",
+   "away": "Prairie View A&M Panthers",
+   "kickoff": "2026-12-10T02:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "BYU Cougars",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Sacramento State Hornets",
+   "away": "Bethesda Flames",
+   "kickoff": "2026-12-10T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Saint Mary's Gaels",
+   "away": "New Mexico State Aggies",
+   "kickoff": "2026-12-10T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Nevada Wolf Pack",
+   "away": "Loyola Marymount Lions",
+   "kickoff": "2026-12-10T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Hawai'i Rainbow Warriors",
+   "away": "Hawai\u02bbi Hilo Vulcans",
+   "kickoff": "2026-12-10T04:59:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Kent State Golden Flashes",
+   "away": "Hiram Terriers",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Ball State Cardinals",
+   "away": "IU Indianapolis Jaguars",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Saint Joseph's Hawks",
+   "away": "Columbia Lions",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "North Carolina Tar Heels",
+   "away": "Winthrop Eagles",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Baylor Bears",
+   "away": "Texas Southern Tigers",
+   "kickoff": "2026-12-09T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Arizona Wildcats",
+   "away": "Southeast Missouri State Redhawks",
+   "kickoff": "2026-12-09T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Southern Illinois Salukis",
+   "away": "Little Rock Trojans",
+   "kickoff": "2026-12-09T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "BYU Cougars",
+   "away": "Southern Utah Thunderbirds",
+   "kickoff": "2026-12-09T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Yale Bulldogs",
+   "away": "Saint Peter's Peacocks",
+   "kickoff": "2026-12-09T21:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Davidson Wildcats",
+   "away": "Vanderbilt Commodores",
+   "kickoff": "2026-12-09T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Saint Mary's Gaels",
+   "away": "San Diego State Aztecs",
+   "kickoff": "2026-12-09T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Virginia Tech Hokies",
+   "away": "App State Mountaineers",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Hofstra Pride",
+   "away": "Wilmington (DE) Wildcats",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Presbyterian Blue Hose",
+   "away": "Southern Wesleyan Warriors",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Boston University Terriers",
+   "away": "New Haven Chargers",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Virginia Cavaliers",
+   "away": "American University Eagles",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Duquesne Dukes",
+   "away": "Eastern Michigan Eagles",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "UMass Lowell River Hawks",
+   "away": "Dartmouth Big Green",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Maine Black Bears",
+   "away": "Fairfield Stags",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "New Hampshire Wildcats",
+   "away": "Brown Bears",
+   "kickoff": "2026-12-09T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Ohio State Buckeyes",
+   "away": "Grand Valley State Lakers",
+   "kickoff": "2026-12-09T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Michigan State Spartans",
+   "away": "Milwaukee Panthers",
+   "kickoff": "2026-12-09T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Bellarmine Knights",
+   "away": "Austin Peay Governors",
+   "kickoff": "2026-12-09T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Notre Dame Fighting Irish",
+   "away": "UConn Huskies",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Oklahoma Sooners",
+   "away": "SIU Edwardsville Cougars",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "UNC Greensboro Spartans",
+   "away": "Virginia Lynchburg Dragons",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Indiana Hoosiers",
+   "away": "Northern Kentucky Norse",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Eastern Illinois Panthers",
+   "away": "Indiana State Sycamores",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Long Island University Sharks",
+   "away": "Coppin State Eagles",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Fairleigh Dickinson Knights",
+   "away": "NJIT Highlanders",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "NC State Wolfpack",
+   "away": "Jacksonville Dolphins",
+   "kickoff": "2026-12-10T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Green Bay Phoenix",
+   "away": "Wisconsin Stout Blue Devils",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "McNeese Cowgirls",
+   "away": "Louisiana Ragin' Cajuns",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Tulsa Golden Hurricane",
+   "away": "SMU Mustangs",
+   "kickoff": "2026-12-10T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Iowa Hawkeyes",
+   "away": "Iowa State Cyclones",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Minnesota Golden Gophers",
+   "away": "Northern Iowa Panthers",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "South Dakota State Jackrabbits",
+   "away": "Dakota State Trojans",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Utah Valley Wolverines",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Denver Pioneers",
+   "away": "Nevada Wolf Pack",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Tulane Green Wave",
+   "away": "SE Louisiana Lady Lions",
+   "kickoff": "2026-12-10T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Colorado State Rams",
+   "away": "South Carolina State Lady Bulldogs",
+   "kickoff": "2026-12-10T01:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Air Force Falcons",
+   "away": "Kansas City Roos",
+   "kickoff": "2026-12-10T01:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Kentucky Wildcats",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-10T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Long Beach State Beach",
+   "away": "Idaho Vandals",
+   "kickoff": "2026-12-10T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "California Baptist Lancers",
+   "away": "Pepperdine Waves",
+   "kickoff": "2026-12-10T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage - Centre Court",
+   "home": "Martin Landaluce",
+   "away": "Joel Josef Schwaerzler",
+   "kickoff": "2026-12-09T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage - Centre Court",
+   "home": "Federico Cina",
+   "away": "Darwin Blanch",
+   "kickoff": "2026-12-09T18:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage - Centre Court",
+   "home": "Moise Kouame",
+   "away": "Pierluigi Basile",
+   "kickoff": "2026-12-09T13:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage - Centre Court",
+   "home": "Rei Sakamoto",
+   "away": "Jan Kumstat",
+   "kickoff": "2026-12-09T14:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261209"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage",
+   "home": "Martin Landaluce",
+   "away": "Federico Cina",
+   "kickoff": "2026-12-10T05:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261210"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage",
+   "home": "Martin Landaluce",
+   "away": "Darwin Blanch",
+   "kickoff": "2026-12-10T05:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261210"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage",
+   "home": "Federico Cina",
+   "away": "Joel Josef Schwaerzler",
+   "kickoff": "2026-12-10T05:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261210"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage",
+   "home": "Darwin Blanch",
+   "away": "Joel Josef Schwaerzler",
+   "kickoff": "2026-12-10T05:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261210"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage",
+   "home": "Moise Kouame",
+   "away": "Rei Sakamoto",
+   "kickoff": "2026-12-10T05:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261210"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage",
+   "home": "Moise Kouame",
+   "away": "Jan Kumstat",
+   "kickoff": "2026-12-10T05:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261210"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage",
+   "home": "Rei Sakamoto",
+   "away": "Pierluigi Basile",
+   "kickoff": "2026-12-10T05:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261210"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "Next Gen ATP Finals - Men's Singles Group Stage",
+   "home": "Jan Kumstat",
+   "away": "Pierluigi Basile",
+   "kickoff": "2026-12-10T05:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20261210"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Monastir 3",
+   "home": "Gilles Arnaud Bailly",
+   "away": "Florian Broska",
+   "kickoff": "2026-12-09T09:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 56,
+      "away": 44
+     },
+     "factors": {
+      "elo": 56,
+      "h2h": 67,
+      "last10": 52,
+      "h2hSurf": 50,
+      "surface": 52,
+      "last10surf": 48
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Aidan McHugh",
+   "away": "Lorenzo Rottoli",
+   "kickoff": "2026-12-09T09:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 46,
+      "away": 54
+     },
+     "factors": {
+      "elo": 47,
+      "h2h": 50,
+      "last10": 48,
+      "h2hSurf": 50,
+      "surface": 48,
+      "last10surf": 50
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Monastir 3",
+   "home": "Duje Ajdukovic",
+   "away": "Aziz Ouakaa",
+   "kickoff": "2026-12-09T09:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 57,
+      "away": 43
+     },
+     "factors": {
+      "elo": 54,
+      "h2h": 50,
+      "last10": 52,
+      "h2hSurf": 50,
+      "surface": 51,
+      "last10surf": 49
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Monastir 3",
+   "home": "Juan Cruz Martin Manzano",
+   "away": "Roberto Carballes Baena",
+   "kickoff": "2026-12-09T09:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 41,
+      "away": 59
+     },
+     "factors": {
+      "elo": 45,
+      "h2h": 50,
+      "last10": 54,
+      "h2hSurf": 50,
+      "surface": 46,
+      "last10surf": 46
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Copenhagen",
+   "home": "Leonardo Rossi",
+   "away": "Daniel Rincon",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 34,
+      "away": 66
+     },
+     "factors": {
+      "elo": 43,
+      "h2h": 33,
+      "last10": 50,
+      "h2hSurf": 25,
+      "surface": 48,
+      "last10surf": 50
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Monastir 3",
+   "home": "Jacopo Berrettini",
+   "away": "Pavel Lagutin",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 20,
+      "away": 80
+     },
+     "factors": {
+      "elo": 37,
+      "h2h": 50,
+      "last10": 44,
+      "h2hSurf": 50,
+      "surface": 43,
+      "last10surf": 44
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Monastir 3",
+   "home": "Robin Bertrand",
+   "away": "Tiago Pereira",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 51,
+      "away": 49
+     },
+     "factors": {
+      "elo": 49,
+      "h2h": 50,
+      "last10": 51,
+      "h2hSurf": 50,
+      "surface": 51,
+      "last10surf": 49
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Monastir 3",
+   "home": "Semen Pankin",
+   "away": "Sergi Perez Contri",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 54,
+      "away": 46
+     },
+     "factors": {
+      "elo": 54,
+      "h2h": 50,
+      "last10": 52,
+      "h2hSurf": 50,
+      "surface": 47,
+      "last10surf": 48
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Nikolai Barsukov",
+   "away": "Calvin Hemery",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 33,
+      "away": 67
+     },
+     "factors": {
+      "elo": 41,
+      "h2h": 50,
+      "last10": 43,
+      "h2hSurf": 50,
+      "surface": 48,
+      "last10surf": 48
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Dusan Obradovic",
+   "away": "Martin Borisiouk",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 55,
+      "away": 45
+     },
+     "factors": {
+      "elo": 53,
+      "h2h": 50,
+      "last10": 51,
+      "h2hSurf": 50,
+      "surface": 46,
+      "last10surf": 43
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Max Wiskandt",
+   "away": "Vadym Ursu",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 45,
+      "away": 55
+     },
+     "factors": {
+      "elo": 46,
+      "h2h": 50,
+      "last10": 52,
+      "h2hSurf": 50,
+      "surface": 43,
+      "last10surf": 46
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Copenhagen",
+   "home": "Alec Deckers",
+   "away": "Adrian Oetzbach",
+   "kickoff": "2026-12-09T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 57,
+      "away": 43
+     },
+     "factors": {
+      "elo": 58,
+      "h2h": 50,
+      "last10": 54,
+      "h2hSurf": 50,
+      "surface": 55,
+      "last10surf": 51
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Daniel Siniakov",
+   "away": "Oskari Paldanius",
+   "kickoff": "2026-12-09T11:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 58,
+      "away": 42
+     },
+     "factors": {
+      "elo": 56,
+      "h2h": 50,
+      "last10": 48,
+      "h2hSurf": 50,
+      "surface": 58,
+      "last10surf": 52
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Milos Karol",
+   "away": "Antoine Ghibaudo",
+   "kickoff": "2026-12-09T11:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 50,
+      "away": 50
+     },
+     "factors": {
+      "elo": 49,
+      "h2h": 50,
+      "last10": 50,
+      "h2hSurf": 50,
+      "surface": 55,
+      "last10surf": 52
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Monastir 3",
+   "home": "Felix Balshaw",
+   "away": "Fausto Tabacco",
+   "kickoff": "2026-12-09T11:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 66,
+      "away": 34
+     },
+     "factors": {
+      "elo": 58,
+      "h2h": 50,
+      "last10": 49,
+      "h2hSurf": 50,
+      "surface": 53,
+      "last10surf": 53
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Copenhagen",
+   "home": "Buvaysar Gadamauri",
+   "away": "William Rejchtman Vinciguerra",
+   "kickoff": "2026-12-09T11:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 75,
+      "away": 25
+     },
+     "factors": {
+      "elo": 73,
+      "h2h": 50,
+      "last10": 57,
+      "h2hSurf": 50,
+      "surface": 64,
+      "last10surf": 60
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Lui Maxted",
+   "away": "Tomas Talajka",
+   "kickoff": "2026-12-09T11:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 88,
+      "away": 12
+     },
+     "factors": {
+      "elo": 87,
+      "h2h": 50,
+      "last10": 65,
+      "h2hSurf": 50,
+      "surface": 61,
+      "last10surf": 58
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Copenhagen",
+   "home": "Georgii Kravchenko",
+   "away": "Oliver Okonkwo",
+   "kickoff": "2026-12-09T11:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 67,
+      "away": 33
+     },
+     "factors": {
+      "elo": 59,
+      "h2h": 50,
+      "last10": 49,
+      "h2hSurf": 50,
+      "surface": 56,
+      "last10surf": 53
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Rio de Janeiro",
+   "home": "Federico Aguilar Cardozo",
+   "away": "Santiago Rodriguez Taverna",
+   "kickoff": "2026-12-09T13:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 34,
+      "away": 66
+     },
+     "factors": {
+      "elo": 38,
+      "h2h": 50,
+      "last10": 47,
+      "h2hSurf": 50,
+      "surface": 49,
+      "last10surf": 51
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Copenhagen",
+   "home": "Daniel De Jonge",
+   "away": "Carl Emil Overbeck",
+   "kickoff": "2026-12-09T13:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 38,
+      "away": 62
+     },
+     "factors": {
+      "elo": 42,
+      "h2h": 50,
+      "last10": 47,
+      "h2hSurf": 50,
+      "surface": 47,
+      "last10surf": 49
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Rio de Janeiro",
+   "home": "Wilson Leite",
+   "away": "Gonzalo Villanueva",
+   "kickoff": "2026-12-09T13:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 31,
+      "away": 69
+     },
+     "factors": {
+      "elo": 37,
+      "h2h": 50,
+      "last10": 48,
+      "h2hSurf": 50,
+      "surface": 44,
+      "last10surf": 47
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Petr Brunclik",
+   "away": "Michal Krajci",
+   "kickoff": "2026-12-09T13:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 56,
+      "away": 44
+     },
+     "factors": {
+      "elo": 51,
+      "h2h": 50,
+      "last10": 47,
+      "h2hSurf": 50,
+      "surface": 54,
+      "last10surf": 50
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Trnava 2",
+   "home": "Ivan Ivanov",
+   "away": "Peter Makk",
+   "kickoff": "2026-12-09T13:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 53,
+      "away": 47
+     },
+     "factors": {
+      "elo": 50,
+      "h2h": 50,
+      "last10": 51,
+      "h2hSurf": 50,
+      "surface": 51,
+      "last10surf": 49
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Rio de Janeiro",
+   "home": "Lorenzo Joaquin Rodriguez",
+   "away": "Eduardo Ribeiro",
+   "kickoff": "2026-12-09T14:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 36,
+      "away": 64
+     },
+     "factors": {
+      "elo": 40,
+      "h2h": 33,
+      "last10": 42,
+      "h2hSurf": 25,
+      "surface": 48,
+      "last10surf": 48
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - La Paz",
+   "home": "Keshav Chopra",
+   "away": "Luciano Emanuel Ambrogi",
+   "kickoff": "2026-12-09T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 39,
+      "away": 61
+     },
+     "factors": {
+      "elo": 44,
+      "h2h": 50,
+      "last10": 53,
+      "h2hSurf": 50,
+      "surface": 50,
+      "last10surf": 48
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - La Paz",
+   "home": "Valerio Aboian",
+   "away": "Bruno Fernandez",
+   "kickoff": "2026-12-09T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 72,
+      "away": 28
+     },
+     "factors": {
+      "elo": 77,
+      "h2h": 17,
+      "last10": 62,
+      "h2hSurf": 0,
+      "surface": 56,
+      "last10surf": 58
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - La Paz",
+   "home": "Juan Sebastian Osorio",
+   "away": "Franco Agamenone",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 41,
+      "away": 59
+     },
+     "factors": {
+      "elo": 45,
+      "h2h": 50,
+      "last10": 53,
+      "h2hSurf": 50,
+      "surface": 52,
+      "last10surf": 51
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Copenhagen",
+   "home": "Elmer Moller",
+   "away": "Olle Wallin",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 61,
+      "away": 39
+     },
+     "factors": {
+      "elo": 53,
+      "h2h": 50,
+      "last10": 54,
+      "h2hSurf": 50,
+      "surface": 45,
+      "last10surf": 49
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - La Paz",
+   "home": "Lucas Andrade Da Silva",
+   "away": "Matteo Covato",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 73,
+      "away": 27
+     },
+     "factors": {
+      "elo": 73,
+      "h2h": 50,
+      "last10": 53,
+      "h2hSurf": 50,
+      "surface": 67,
+      "last10surf": 62
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - La Paz",
+   "home": "Juan Pablo Ficovich",
+   "away": "Victor Bini",
+   "kickoff": "2026-12-09T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 76,
+      "away": 24
+     },
+     "factors": {
+      "elo": 61,
+      "h2h": 50,
+      "last10": 51,
+      "h2hSurf": 50,
+      "surface": 56,
+      "last10surf": 48
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - La Paz",
+   "home": "Luis Carlos Alvarez Valdes",
+   "away": "Adhithya Ganesan",
+   "kickoff": "2026-12-09T17:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 63,
+      "away": 37
+     },
+     "factors": {
+      "elo": 54,
+      "h2h": 50,
+      "last10": 56,
+      "h2hSurf": 50,
+      "surface": 38,
+      "last10surf": 49
+     }
+    }
+   ]
+  },
+  {
+   "sport": "tennis",
+   "competition": "ATP Challenger - Rio de Janeiro",
+   "home": "Leonardo Storck Franca",
+   "away": "Nicolas Zanellato",
+   "kickoff": "2026-12-09T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://setprobability.pages.dev/"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2026-12-09T09:06:14.777400+00:00",
+     "probs": {
+      "home": 27,
+      "away": 73
+     },
+     "factors": {
+      "elo": 45,
+      "h2h": 50,
+      "last10": 46,
+      "h2hSurf": 50,
+      "surface": 56,
+      "last10surf": 53
+     }
+    }
+   ]
+  }
+ ]
+}

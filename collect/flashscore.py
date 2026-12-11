@@ -97,6 +97,9 @@ def parse_pick(text: str, home: str, away: str) -> dict:
             rest = re.escape(" ".join(parts[1:]))
             tail = r"\w*" if len(first) >= 4 else r"[a-z]{3,}"
             text = re.sub(rf"\b{re.escape(first)}{tail}\b(?!\s+{rest})(?![-&])", full, text)
+            for n in range(max(5, len(first) - 3), len(first)):  # 'Hamburg' for 'Hamburger SV'
+                if other.lower()[:3] != first[:n].lower()[:3]:
+                    text = re.sub(rf"\b{re.escape(first[:n])}\b(?!\s+{rest})(?![-&])", full, text)
         last = parts[-1] if parts else ""
         if len(parts) >= 2 and len(last) >= 4 and last.lower() not in other.lower().split():
             text = re.sub(rf"(?<!{re.escape(' '.join(parts[:-1]))} )\b{re.escape(last)}\b", full, text)

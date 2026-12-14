@@ -172,7 +172,7 @@ def collect(now: datetime) -> dict:
         content = espn.extract(page) if page else None
         if content:
             us += espn.team_events(content, sport, label, url, window)
-    for lg in ("nhl", "nfl", "nba", "mlb"):  # playoff seeds from ESPN's standings pages
+    for lg in ("nhl", "nfl", "nba", "mlb", "wnba"):  # playoff seeds from ESPN's standings pages
         page = get(f"{ESPN}/{lg}/standings", skipped)
         content = espn.extract(page) if page else None
         if content:

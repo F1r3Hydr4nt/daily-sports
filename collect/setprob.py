@@ -30,6 +30,20 @@ def surname(name: str) -> str:
     return parts[-1] if parts else ""
 
 
+def _rank(v):
+    return v if isinstance(v, int) and not isinstance(v, bool) and v > 0 else None
+
+
+def rank_table(rank_home, rank_away, existing=None) -> dict:
+    """fixture['table'] entries: world ranking from SetProb (a tournament seed already on the fixture is kept in the tooltip)."""
+    t = dict(existing or {})
+    for side, n in (("home", rank_home), ("away", rank_away)):
+        if n:
+            seed = (t.get(side) or {}).get("pos") if (t.get(side) or {}).get("short") == "seed" else None
+            t[side] = {"pos": n, "league": "World ranking" + (f", tournament seed {seed}" if seed else ""), "short": "WR", "labelled": True}
+    return t
+
+
 def parse_api(rows) -> list:
     """Rows from /api/fixtures. Only the predicted winner and its probability are read: the feed also carries
     betting-market odds fields, which this project never collects."""
@@ -47,7 +61,8 @@ def parse_api(rows) -> list:
             t = datetime.fromisoformat(r["match_time"])
         except (KeyError, TypeError, ValueError):
             t = None
-        out.append({"tournament": r.get("tournament") or "", "a": a, "b": b, "winner": w, "prob": int(p), "tour": r.get("tour") or "", "factors": r.get("prob_factors") or {}, "time": t})
+        out.append({"tournament": r.get("tournament") or "", "a": a, "b": b, "winner": w, "prob": int(p), "tour": r.get("tour") or "", "factors": r.get("prob_factors") or {}, "time": t,
+                    "rank_a": _rank(r.get("p1_rank")), "rank_b": _rank(r.get("p2_rank"))})
     return out
 
 

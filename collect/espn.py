@@ -54,9 +54,51 @@ def tennis(content: dict, url: str, window) -> list:
         if state == "post" or len(names) < 2 or None in names or not (now - timedelta(hours=3) <= t < end):
             continue
         tour, grp = where.get(cid, ("Tennis", ""))
-        out.append({"sport": "tennis", "competition": f"{tour} - {grp} {c.get('note', '')}".strip(" -"),
-                    "home": names[0], "away": names[1], "kickoff": t, "status": _status(state, t, now), "sources": [url], "models": []})
+        fx = {"sport": "tennis", "competition": f"{tour} - {grp} {c.get('note', '')}".strip(" -"),
+              "home": names[0], "away": names[1], "kickoff": t, "status": _status(state, t, now), "sources": [url], "models": []}
+        table = {}
+        for side, comp in zip(("home", "away"), c["competitors"]):  # ESPN's 'rnk' is the player's tournament seed
+            n = comp.get("rnk")
+            if isinstance(n, int) and n > 0:
+                table[side] = {"pos": n, "league": "Tournament seed", "short": "seed", "labelled": True}
+        if table:
+            fx["table"] = table
+        out.append(fx)
     return out
+
+
+def playoff_seeds(content: dict) -> dict:
+    """{team displayName: {pos, league, short, labelled}} from an ESPN NHL/NFL standings page (conference playoff seed)."""
+    st = (content or {}).get("standings") or {}
+    groups = st.get("groups") or {}
+    idx = ((groups.get("headers") or {}).get("playoffseed") or {}).get("i")
+    out = {}
+    if idx is None:
+        return out
+    for conf in groups.get("groups") or []:
+        for div in conf.get("children") or [conf]:
+            for row in div.get("standings") or []:
+                stats = row.get("stats") or []
+                try:
+                    n = int(stats[idx])
+                except (IndexError, ValueError, TypeError):
+                    continue
+                out[row["team"]["displayName"]] = {"pos": n, "league": f"{conf.get('name', '').strip()} playoff seed",
+                                                    "short": "seed", "labelled": True}
+    return out
+
+
+def attach_seeds(fixtures: list, seeds: dict, sport: str) -> int:
+    """Set fixture['table'] for the given sport from {team: seed}; returns fixtures that got one."""
+    n = 0
+    for f in fixtures:
+        if f.get("sport") != sport:
+            continue
+        t = {side: seeds[f[side]] for side in ("home", "away") if f.get(side) in seeds}
+        if t:
+            f["table"] = t
+            n += 1
+    return n
 
 
 def rugby(content: dict, url: str, window) -> list:

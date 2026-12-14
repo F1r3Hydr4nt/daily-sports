@@ -78,6 +78,9 @@ def attach_setprob(games: list, picks: list, fetched_at) -> int:
                                 "probs": {"home": home_p, "away": 100 - home_p},
                                 **({"factors": hf} if (hf := setprob.home_factors(p.get("factors"), h_is_a)) else {})})
             p["used"] = True
+            ra, rb = (p.get("rank_a"), p.get("rank_b")) if h_is_a else (p.get("rank_b"), p.get("rank_a"))
+            if ra or rb:
+                g["table"] = setprob.rank_table(ra, rb, g.get("table"))
             n += 1
             break
     return n
@@ -104,7 +107,8 @@ def setprob_only_fixtures(picks: list, existing: list, window, fetched_at) -> li
                                 "url": setprob.URL, "fetched_at": fetched_at,
                                 "probs": {"home": p["prob"] if p["winner"] == p["a"] else 100 - p["prob"],
                                           "away": 100 - p["prob"] if p["winner"] == p["a"] else p["prob"]},
-                                **({"factors": hf} if (hf := setprob.home_factors(p.get("factors"), True)) else {})}]})
+                                **({"factors": hf} if (hf := setprob.home_factors(p.get("factors"), True)) else {})}],
+                    **({"table": tb} if (tb := setprob.rank_table(p.get("rank_a"), p.get("rank_b"))) else {})})
     return out
 
 
@@ -168,6 +172,11 @@ def collect(now: datetime) -> dict:
         content = espn.extract(page) if page else None
         if content:
             us += espn.team_events(content, sport, label, url, window)
+    for lg in ("nhl", "nfl"):  # playoff seeds from ESPN's standings pages
+        page = get(f"{ESPN}/{lg}/standings", skipped)
+        content = espn.extract(page) if page else None
+        if content:
+            espn.attach_seeds(us, espn.playoff_seeds(content), lg)
     picks = {}
     for league in ("nfl", "mlb", "nhl", "wnba"):
         page = get(f"https://www.covers.com/picks/{league}", skipped)

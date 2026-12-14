@@ -71,7 +71,7 @@ def test_parse_api_reads_rows_and_never_carries_odds():
     out = setprob.parse_api([ROW])
     assert out == [{"tournament": "Finals - Indian Wells", "a": "Elina Svitolina", "b": "Karolina Muchova",
                     "winner": "Elina Svitolina", "prob": 57, "tour": "wta", "factors": {},
-                    "time": datetime(2026, 11, 11, 20, 0, tzinfo=timezone.utc)}]
+                    "time": datetime(2026, 11, 11, 20, 0, tzinfo=timezone.utc), "rank_a": None, "rank_b": None}]
     assert not any("odds" in k for k in out[0])
 
 

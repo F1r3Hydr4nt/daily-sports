@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-15T09:06:06.465395+00:00",
+ "generated_at": "2026-12-15T13:33:40.848541+00:00",
  "skipped": [
-  "setprobability.pages.dev: 44 tennis matches listed (ATP, WTA, Challengers): 6 matched ESPN fixtures, 38 added as SetProb-sourced fixtures (not on ESPN's list), the rest outside the 24 h window",
-  "flashscore.com: 311 football matches in the feed; 11 modelled fixtures matched, 4 have a written preview, 1 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
-  "league tables: 4 football fixtures carry a Predicd league place for at least one team",
+  "setprobability.pages.dev: 44 tennis matches listed (ATP, WTA, Challengers): 4 matched ESPN fixtures, 33 added as SetProb-sourced fixtures (not on ESPN's list), the rest outside the 24 h window",
+  "flashscore.com: 317 football matches in the feed; 13 modelled fixtures matched, 4 have a written preview, 1 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "league tables: 6 football fixtures carry a Predicd league place for at least one team",
   "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
   "darts: no collector yet, not covered in this run",
   "snooker: no collector yet, not covered in this run",
@@ -13,18 +13,6 @@
   "esports: no collector yet, not covered in this run"
  ],
  "fixtures": [
-  {
-   "sport": "football",
-   "competition": "A-League Men",
-   "home": "Adelaide United",
-   "away": "Brisbane Roar",
-   "kickoff": "2026-12-15T08:30:00+00:00",
-   "sources": [
-    "https://www.live-footballontv.com/"
-   ],
-   "status": "live",
-   "models": []
-  },
   {
    "sport": "football",
    "competition": "Copa del Rey\u00a0Round of 32",
@@ -41,11 +29,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 17,
-      "draw": 24,
-      "away": 59
+      "draw": 23,
+      "away": 60
      }
     }
    ],
@@ -79,7 +67,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 30,
       "draw": 29,
@@ -133,10 +121,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
-      "home": 37,
-      "draw": 29,
+      "home": 38,
+      "draw": 28,
       "away": 34
      }
     }
@@ -145,7 +133,7 @@
     "source": "flashscore.com",
     "match_id": "QDNbz9me",
     "url": "https://www.flashscore.com/match/QDNbz9me/",
-    "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+    "fetched_at": "2026-12-15T13:33:40.848541+00:00",
     "author": "",
     "home": "Barnsley",
     "away": "MK Dons",
@@ -190,7 +178,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 35,
       "draw": 28,
@@ -202,7 +190,7 @@
     "source": "flashscore.com",
     "match_id": "zmL6T0zB",
     "url": "https://www.flashscore.com/match/zmL6T0zB/",
-    "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+    "fetched_at": "2026-12-15T13:33:40.848541+00:00",
     "author": "",
     "home": "Doncaster",
     "away": "Oxford Utd",
@@ -247,7 +235,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 42,
       "draw": 28,
@@ -259,7 +247,7 @@
     "source": "flashscore.com",
     "match_id": "xSBX8TgK",
     "url": "https://www.flashscore.com/match/xSBX8TgK/",
-    "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+    "fetched_at": "2026-12-15T13:33:40.848541+00:00",
     "author": "",
     "home": "Peterborough",
     "away": "Notts County",
@@ -304,11 +292,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 28,
-      "draw": 28,
-      "away": 44
+      "draw": 27,
+      "away": 45
      }
     }
    ],
@@ -403,7 +391,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 85,
       "draw": 10,
@@ -415,7 +403,7 @@
     "source": "flashscore.com",
     "match_id": "Cb9sC84T",
     "url": "https://www.flashscore.com/match/Cb9sC84T/",
-    "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+    "fetched_at": "2026-12-15T13:33:40.848541+00:00",
     "author": "Chris Wilson",
     "home": "Manchester City",
     "away": "Bradford City",
@@ -434,7 +422,7 @@
    "cup_research": {
     "home": {
      "strength": "rotated",
-     "note": "Flashscore's writer preview mentions Foden possibly recalled 'amid expected rotation'; City were held 3-3 by Chelsea on Saturday. No announced XI yet."
+     "note": "Flashscore's writer preview mentions Foden possibly recalled 'amid expected rotation'; City were held 3-3 by Chelsea on Saturday. No announced XI yet. Still no confirmed XI at 13:35."
     },
     "away": {
      "strength": "unclear",
@@ -462,7 +450,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 22,
       "draw": 25,
@@ -500,11 +488,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
-      "home": 5,
-      "draw": 15,
-      "away": 80
+      "home": 4,
+      "draw": 13,
+      "away": 83
      }
     }
    ],
@@ -515,10 +503,10 @@
     },
     "away": {
      "strength": "unclear",
-     "note": "No team news or announced XI found by 09:00."
+     "note": "Flick reportedly treating the tie seriously rather than resting players (Yardbarker/Goal); Barca play Malaga on Saturday. No squad list or XI announced by 13:35."
     },
     "sources": [
-     "https://es.soccerway.com/noticias/futbol-copa-del-rey-directo-dieciseisavos-final/OnmJy3Cd"
+     "https://www.livescore.com/en/news/football/more/flick-defies-expectations-ahead-of-real-zaragoza-clash-goal/"
     ]
    }
   },
@@ -538,10 +526,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
-      "home": 57,
-      "draw": 24,
+      "home": 58,
+      "draw": 23,
       "away": 19
      }
     }
@@ -576,11 +564,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
-      "home": 16,
-      "draw": 24,
-      "away": 60
+      "home": 14,
+      "draw": 23,
+      "away": 63
      }
     }
    ],
@@ -599,6 +587,92 @@
    }
   },
   {
+   "sport": "football",
+   "competition": "J1 League",
+   "home": "Gamba Osaka",
+   "away": "Kashiwa Reysol",
+   "kickoff": "2026-12-16T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
+     "probs": {
+      "home": 28,
+      "draw": 28,
+      "away": 44
+     }
+    }
+   ],
+   "positions": {
+    "home": 16,
+    "away": 2
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "J1 League",
+     "short": "JL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "J1 League",
+     "short": "JL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "J1 League",
+   "home": "Kashima Antlers",
+   "away": "FC Machida Zelvia",
+   "kickoff": "2026-12-16T10:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
+     "probs": {
+      "home": 37,
+      "draw": 28,
+      "away": 35
+     }
+    }
+   ],
+   "positions": {
+    "home": 9,
+    "away": 3
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "J1 League",
+     "short": "JL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "J1 League",
+     "short": "JL",
+     "labelled": false
+    }
+   }
+  },
+  {
    "sport": "nhl",
    "competition": "NHL",
    "home": "Boston Bruins",
@@ -614,7 +688,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.16,
       "away": 3.17
@@ -652,7 +726,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.37,
       "away": 2.88
@@ -690,7 +764,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.67,
       "away": 2.66
@@ -728,7 +802,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.06,
       "away": 3.17
@@ -766,7 +840,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 2.55,
       "away": 3.71
@@ -804,7 +878,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 2.96,
       "away": 3.0
@@ -842,7 +916,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.22,
       "away": 3.12
@@ -880,7 +954,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.71,
       "away": 2.67
@@ -918,7 +992,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.53,
       "away": 2.73
@@ -956,7 +1030,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.36,
       "away": 2.87
@@ -994,7 +1068,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "score": {
       "home": 3.21,
       "away": 3.03
@@ -2019,101 +2093,9 @@
   {
    "sport": "tennis",
    "competition": "Open BLS de Limoges - Women's Singles Round 1 - Centre",
-   "home": "Samira De Stefano",
-   "away": "Ekaterine Gorgodze",
-   "kickoff": "2026-12-15T10:30:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://www.espn.com/tennis/scoreboard/_/date/20261215"
-   ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
-     "probs": {
-      "home": 54,
-      "away": 46
-     },
-     "factors": {
-      "elo": 50,
-      "h2h": 50,
-      "last10": 55,
-      "h2hSurf": 50,
-      "surface": 52,
-      "last10surf": 53
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 206,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 190,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
-  },
-  {
-   "sport": "tennis",
-   "competition": "Open BLS de Limoges - Women's Singles Round 1 - Centre",
-   "home": "Mia Ristic",
-   "away": "Polina Iatcenko",
-   "kickoff": "2026-12-15T09:05:00+00:00",
-   "status": "live",
-   "sources": [
-    "https://www.espn.com/tennis/scoreboard/_/date/20261215"
-   ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
-     "probs": {
-      "home": 38,
-      "away": 62
-     },
-     "factors": {
-      "elo": 38,
-      "h2h": 50,
-      "last10": 50,
-      "h2hSurf": 50,
-      "surface": 39,
-      "last10surf": 45
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 180,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 176,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
-  },
-  {
-   "sport": "tennis",
-   "competition": "Open BLS de Limoges - Women's Singles Round 1 - Centre",
    "home": "Ekaterina Alexandrova",
    "away": "Weronika Falkowska",
-   "kickoff": "2026-12-15T14:30:00+00:00",
+   "kickoff": "2026-12-15T16:10:00+00:00",
    "status": "scheduled",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20261215"
@@ -2124,7 +2106,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 84,
       "away": 16
@@ -2159,7 +2141,7 @@
    "competition": "Open BLS de Limoges - Women's Singles Round 1 - Centre",
    "home": "Anna-Lena Friedsam",
    "away": "Tamara Korpatsch",
-   "kickoff": "2026-12-15T16:00:00+00:00",
+   "kickoff": "2026-12-15T17:40:00+00:00",
    "status": "scheduled",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20261215"
@@ -2170,7 +2152,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 18,
       "away": 82
@@ -2205,7 +2187,7 @@
    "competition": "Open BLS de Limoges - Women's Singles Round 1 - Centre",
    "home": "Greet Minnen",
    "away": "Gina Feistel",
-   "kickoff": "2026-12-15T17:30:00+00:00",
+   "kickoff": "2026-12-15T19:10:00+00:00",
    "status": "scheduled",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20261215"
@@ -2216,7 +2198,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 63,
       "away": 37
@@ -2251,8 +2233,8 @@
    "competition": "Open BLS de Limoges - Women's Singles Round 1 - Centre",
    "home": "Alice Tubello",
    "away": "Jil Teichmann",
-   "kickoff": "2026-12-15T11:30:00+00:00",
-   "status": "scheduled",
+   "kickoff": "2026-12-15T13:10:00+00:00",
+   "status": "live",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20261215"
    ],
@@ -2262,7 +2244,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 38,
       "away": 62
@@ -2384,7 +2366,7 @@
    "sport": "tennis",
    "competition": "Open BLS de Limoges - Women's Singles Round 2",
    "home": "Joanna Garland",
-   "away": "TBD",
+   "away": "Ekaterine Gorgodze",
    "kickoff": "2026-12-16T05:00:00+00:00",
    "status": "scheduled",
    "sources": [
@@ -2444,7 +2426,7 @@
    "sport": "tennis",
    "competition": "Open BLS de Limoges - Women's Singles Round 2",
    "home": "TBD",
-   "away": "TBD",
+   "away": "Mia Ristic",
    "kickoff": "2026-12-16T05:00:00+00:00",
    "status": "scheduled",
    "sources": [
@@ -2475,236 +2457,6 @@
     "https://www.espn.com/tennis/scoreboard/_/date/20261216"
    ],
    "models": []
-  },
-  {
-   "sport": "tennis",
-   "competition": "ATP Challenger - Nonthaburi 4",
-   "home": "Billy Harris",
-   "away": "Josip Simundza",
-   "kickoff": "2026-12-15T09:00:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://setprobability.pages.dev/"
-   ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
-     "probs": {
-      "home": 74,
-      "away": 26
-     },
-     "factors": {
-      "elo": 65,
-      "h2h": 50,
-      "last10": 54,
-      "h2hSurf": 50,
-      "surface": 54,
-      "last10surf": 54
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 167,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 686,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
-  },
-  {
-   "sport": "tennis",
-   "competition": "ATP Challenger - Guanzate",
-   "home": "Georgii Kravchenko",
-   "away": "Loann Massard",
-   "kickoff": "2026-12-15T09:00:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://setprobability.pages.dev/"
-   ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
-     "probs": {
-      "home": 61,
-      "away": 39
-     },
-     "factors": {
-      "elo": 54,
-      "h2h": 50,
-      "last10": 46,
-      "h2hSurf": 50,
-      "surface": 54,
-      "last10surf": 49
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 303,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 805,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
-  },
-  {
-   "sport": "tennis",
-   "competition": "ATP Challenger - Guanzate",
-   "home": "Ivan Marrero Curbelo",
-   "away": "Buvaysar Gadamauri",
-   "kickoff": "2026-12-15T09:00:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://setprobability.pages.dev/"
-   ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
-     "probs": {
-      "home": 34,
-      "away": 66
-     },
-     "factors": {
-      "elo": 38,
-      "h2h": 50,
-      "last10": 43,
-      "h2hSurf": 50,
-      "surface": 46,
-      "last10surf": 47
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 437,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 281,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
-  },
-  {
-   "sport": "tennis",
-   "competition": "ATP Challenger - Guanzate",
-   "home": "Yanaki Milev",
-   "away": "Gabriel Debru",
-   "kickoff": "2026-12-15T10:30:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://setprobability.pages.dev/"
-   ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
-     "probs": {
-      "home": 35,
-      "away": 65
-     },
-     "factors": {
-      "elo": 38,
-      "h2h": 50,
-      "last10": 45,
-      "h2hSurf": 50,
-      "surface": 36,
-      "last10surf": 39
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 524,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 472,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
-  },
-  {
-   "sport": "tennis",
-   "competition": "ATP Challenger - Guanzate",
-   "home": "Peter Makk",
-   "away": "Giulio Perego",
-   "kickoff": "2026-12-15T10:30:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://setprobability.pages.dev/"
-   ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
-     "probs": {
-      "home": 57,
-      "away": 43
-     },
-     "factors": {
-      "elo": 58,
-      "h2h": 33,
-      "last10": 52,
-      "h2hSurf": 25,
-      "surface": 54,
-      "last10surf": 53
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 470,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 687,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
   },
   {
    "sport": "tennis",
@@ -2722,7 +2474,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 31,
       "away": 69
@@ -2768,7 +2520,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 40,
       "away": 60
@@ -2814,7 +2566,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 67,
       "away": 33
@@ -2860,7 +2612,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 20,
       "away": 80
@@ -2906,7 +2658,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 68,
       "away": 32
@@ -2952,7 +2704,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 47,
       "away": 53
@@ -2998,7 +2750,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 55,
       "away": 45
@@ -3044,7 +2796,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 24,
       "away": 76
@@ -3090,7 +2842,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 37,
       "away": 63
@@ -3136,7 +2888,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 40,
       "away": 60
@@ -3182,7 +2934,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 16,
       "away": 84
@@ -3228,7 +2980,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 50,
       "away": 50
@@ -3274,7 +3026,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 21,
       "away": 79
@@ -3320,7 +3072,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 44,
       "away": 56
@@ -3366,7 +3118,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 78,
       "away": 22
@@ -3412,7 +3164,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 23,
       "away": 77
@@ -3458,7 +3210,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 37,
       "away": 63
@@ -3504,7 +3256,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 67,
       "away": 33
@@ -3550,7 +3302,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 30,
       "away": 70
@@ -3596,7 +3348,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 15,
       "away": 85
@@ -3642,7 +3394,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 24,
       "away": 76
@@ -3688,7 +3440,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 44,
       "away": 56
@@ -3734,7 +3486,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 67,
       "away": 33
@@ -3780,7 +3532,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 49,
       "away": 51
@@ -3826,7 +3578,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 79,
       "away": 21
@@ -3872,7 +3624,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 80,
       "away": 20
@@ -3918,7 +3670,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 58,
       "away": 42
@@ -3964,7 +3716,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 52,
       "away": 48
@@ -4010,7 +3762,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 80,
       "away": 20
@@ -4056,7 +3808,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 44,
       "away": 56
@@ -4102,7 +3854,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 55,
       "away": 45
@@ -4148,7 +3900,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 22,
       "away": 78
@@ -4194,7 +3946,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-15T09:06:06.465395+00:00",
+     "fetched_at": "2026-12-15T13:33:40.848541+00:00",
      "probs": {
       "home": 21,
       "away": 79

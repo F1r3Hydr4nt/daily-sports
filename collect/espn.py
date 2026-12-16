@@ -28,7 +28,7 @@ def _status(state: str, start: datetime, now: datetime) -> str:
 def team_events(content: dict, sport: str, label: str, url: str, window) -> list:
     now, end = window
     out, seen = [], set()
-    for events in content.get("events", {}).values():
+    for events in (_events(content) or {}).values():
         for e in events:
             t = _t(e["date"])
             state = (e.get("status") or {}).get("state", "")
@@ -117,10 +117,18 @@ def rugby(content: dict, url: str, window) -> list:
     return out
 
 
+def _events(content: dict):
+    """ESPN moved the schedule pages' events under content['schedule'] (Dec 2026); accept both shapes."""
+    ev = content.get("events")
+    if ev is None:
+        ev = (content.get("schedule") or {}).get("events")
+    return ev  # None when the page has neither shape (callers say so rather than silently returning nothing)
+
+
 def mma(content: dict, url: str, window) -> list:
     now, end = window
     out = []
-    for events in content["events"].values():
+    for events in (_events(content) or {}).values():
         for e in events:
             t = _t(e["date"])
             if e["status"]["state"] != "post" and now <= t < end:
@@ -132,7 +140,7 @@ def mma(content: dict, url: str, window) -> list:
 def golf(content: dict, url: str, window) -> list:
     now, end = window
     out = []
-    for e in content["events"]:
+    for e in (_events(content) or []):
         if e["status"] == "in" and e["startDate"] <= end.strftime("%Y-%m-%dT%H:%MZ") and e["endDate"] >= now.strftime("%Y-%m-%dT%H:%MZ"):
             venue = e["locations"][0]["venue"]["fullName"] if e.get("locations") else ""
             out.append({"sport": "golf", "competition": f"Tournament in progress, {e['date']}, {venue}".strip(", "),

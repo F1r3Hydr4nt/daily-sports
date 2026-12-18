@@ -25,6 +25,18 @@ def _status(state: str, start: datetime, now: datetime) -> str:
     return "live" if state == "in" or start < now else "scheduled"
 
 
+def venue_info(e: dict, country: bool = True):
+    """ESPN's own venue for an event: {name, city, country} (empty parts left out), or None. Rugby pages call it 'vnue' and
+    their address 'state' is not a reliable country, so rugby passes country=False."""
+    v = e.get("venue") or e.get("vnue")
+    if not isinstance(v, dict):
+        return None
+    addr = v.get("address") if isinstance(v.get("address"), dict) else {}
+    info = {"name": v.get("fullName"), "city": addr.get("city"), "country": addr.get("country") if country else None}
+    info = {k: x for k, x in info.items() if isinstance(x, str) and x.strip()}
+    return info or None
+
+
 def team_events(content: dict, sport: str, label: str, url: str, window) -> list:
     now, end = window
     out, seen = [], set()
@@ -37,8 +49,14 @@ def team_events(content: dict, sport: str, label: str, url: str, window) -> list
             home = next(c for c in e["competitors"] if c.get("isHome"))
             away = next(c for c in e["competitors"] if not c.get("isHome"))
             seen.add(e["id"])
-            out.append({"sport": sport, "competition": label, "home": home["displayName"], "away": away["displayName"],
-                        "kickoff": t, "status": _status(state, t, now), "sources": [url], "models": []})
+            fx = {"sport": sport, "competition": label, "home": home["displayName"], "away": away["displayName"],
+                  "kickoff": t, "status": _status(state, t, now), "sources": [url], "models": []}
+            ven = venue_info(e)
+            if ven:
+                fx["venue"] = ven
+            if e.get("neutralSite") is True:  # ESPN's own flag: not played at either team's home ground
+                fx["neutral"] = True
+            out.append(fx)
     return out
 
 
@@ -112,8 +130,12 @@ def rugby(content: dict, url: str, window) -> list:
                 continue
             home = next(c for c in e["competitors"] if c.get("isHome"))
             away = next(c for c in e["competitors"] if not c.get("isHome"))
-            out.append({"sport": "rugby", "competition": lg["league"]["name"], "home": home["displayName"],
-                        "away": away["displayName"], "kickoff": t, "status": _status(state, t, now), "sources": [url], "models": []})
+            fx = {"sport": "rugby", "competition": lg["league"]["name"], "home": home["displayName"],
+                  "away": away["displayName"], "kickoff": t, "status": _status(state, t, now), "sources": [url], "models": []}
+            ven = venue_info(e, country=False)
+            if ven:
+                fx["venue"] = ven
+            out.append(fx)
     return out
 
 

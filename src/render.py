@@ -9,6 +9,7 @@ from .cups import is_cup
 from .gender import is_female
 from .preview import predicd_top, star
 from .score import favourite, predicted_score, win_gap
+from .venue import special as special_venue
 from .window import to_dublin
 
 SPORT_ORDER = ["football", "mlb", "nba", "wnba", "nfl", "ncaa", "nhl", "tennis", "cricket", "golf",
@@ -76,6 +77,8 @@ footer h2{font-size:.95rem;color:var(--fg)}footer p{max-width:80ch}
 td.sc{min-width:9.5em}
 p.runs .overdue{color:var(--warn);font-weight:700}p.runs .done{color:var(--fg)}
 span.pos{color:var(--muted);font-weight:600;font-size:.85em;margin-left:3px;white-space:nowrap}
+.venuebadge{margin-top:6px;padding:4px 10px;border:2px solid var(--warn);border-radius:8px;font-size:.84rem;background:var(--chip)}
+.venuebadge .badge{display:inline-block;padding:1px 8px;margin-right:4px;border-radius:999px;font-weight:800;font-size:.78rem;background:var(--warn);color:var(--bg)}
 .cupfacet{margin-top:6px;padding:6px 10px;border:1px dashed var(--line);border-radius:8px;font-size:.82rem}
 .cupfacet .badge{display:inline-block;padding:1px 8px;border-radius:999px;font-weight:700;font-size:.78rem;border:1px solid var(--line);background:var(--chip)}
 .cupfacet .badge.full{border-color:var(--home)}.cupfacet .badge.rotated{border-color:var(--warn);color:var(--warn)}
@@ -139,7 +142,7 @@ CONTROLS = (
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v11 (Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v12 (special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
     '(solid box). Other sports are not filtered.</span></div>')
@@ -278,6 +281,25 @@ def _preview_block(f):
 
 
 STRENGTH_LABEL = {"full": "Near full strength", "rotated": "Weaker second string", "unclear": "Squad strength unclear"}
+
+
+VENUE_HOW = {"researched": "Researched by Claude from web search", "abroad": "From ESPN's venue data", "neutral": "From ESPN's neutral-site flag",
+             "label": "Inferred from the competition name"}
+
+
+def _venue_block(f):
+    """Games that are not at the home side's normal ground get a loud badge (src/venue.py says why)."""
+    s = special_venue(f)
+    if not s:
+        return ""
+    srcs = " ".join(f'<a href="{escape(u)}" rel="noopener">source {i}</a>' for i, u in enumerate(s["sources"], 1))
+    how = VENUE_HOW[s["kind"]]
+    if s["kind"] == "label":
+        text = f'{escape(s["label"])}: {escape(s["detail"])}'
+    else:
+        text = f'{escape(s["label"])}: {escape(s["detail"])}' if s["detail"] else escape(s["label"])
+    return (f'<div class="venuebadge" title="{escape(how)}"><span class="badge">Special venue</span> {text} '
+            f'<span class="muted">({escape(how)}) {srcs}</span></div>')
 
 
 def _cup_block(f):
@@ -428,7 +450,7 @@ def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
                  + (' class="off"' if hidden_by_default(f, s) else ""))
         return (f'<tr{attrs}><td class="t" data-label="Time">{t:%H:%M}{live}{day}</td><td data-label="Match">'
                 f'{star_html}{names_html(f)}'
-                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_cup_block(f)}{_preview_block(f)}</td>'
+                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_venue_block(f)}{_cup_block(f)}{_preview_block(f)}</td>'
                 f'<td class="sc" data-label="Predicted score">{_score_cell(f)}</td>'
                 f'<td data-label="Model predictions">{_models_cell(f)}</td></tr>')
 

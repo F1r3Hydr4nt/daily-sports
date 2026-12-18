@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-18T09:06:19.176891+00:00",
+ "generated_at": "2026-12-18T13:33:49.987087+00:00",
  "skipped": [
-  "setprobability.pages.dev: 16 tennis matches listed (ATP, WTA, Challengers): 3 matched ESPN fixtures, 12 added as SetProb-sourced fixtures (not on ESPN's list), the rest outside the 24 h window",
-  "flashscore.com: 1063 football matches in the feed; 34 modelled fixtures matched, 11 have a written preview, 2 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "setprobability.pages.dev: 16 tennis matches listed (ATP, WTA, Challengers): 2 matched ESPN fixtures, 9 added as SetProb-sourced fixtures (not on ESPN's list), the rest outside the 24 h window",
+  "flashscore.com: 1064 football matches in the feed; 34 modelled fixtures matched, 11 have a written preview, 2 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
   "league tables: 24 football fixtures carry a Predicd league place for at least one team",
   "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
   "darts: no collector yet, not covered in this run",
@@ -13,18 +13,6 @@
   "esports: no collector yet, not covered in this run"
  ],
  "fixtures": [
-  {
-   "sport": "football",
-   "competition": "A-League Men",
-   "home": "Sydney FC",
-   "away": "Perth Glory",
-   "kickoff": "2026-12-18T08:40:00+00:00",
-   "sources": [
-    "https://www.live-footballontv.com/"
-   ],
-   "status": "live",
-   "models": []
-  },
   {
    "sport": "football",
    "competition": "Liga 1",
@@ -41,7 +29,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 43,
       "draw": 28,
@@ -84,11 +72,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 39,
+      "home": 38,
       "draw": 28,
-      "away": 33
+      "away": 34
      }
     }
    ],
@@ -120,11 +108,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 41,
+      "home": 42,
       "draw": 28,
-      "away": 31
+      "away": 30
      }
     }
    ],
@@ -156,11 +144,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 58,
-      "draw": 23,
-      "away": 19
+      "home": 57,
+      "draw": 25,
+      "away": 18
      }
     }
    ],
@@ -192,7 +180,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 45,
       "draw": 28,
@@ -235,7 +223,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 41,
       "draw": 26,
@@ -251,7 +239,7 @@
     "source": "flashscore.com",
     "match_id": "AqhtnH03",
     "url": "https://www.flashscore.com/match/AqhtnH03/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "",
     "home": "Amedspor",
     "away": "Goztepe",
@@ -292,7 +280,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 20,
       "draw": 24,
@@ -308,7 +296,7 @@
     "source": "flashscore.com",
     "match_id": "QsmmQZwp",
     "url": "https://www.flashscore.com/match/QsmmQZwp/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "",
     "home": "Kasimpasa",
     "away": "Fenerbahce",
@@ -353,11 +341,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 24,
-      "draw": 27,
-      "away": 49
+      "home": 23,
+      "draw": 25,
+      "away": 52
      }
     }
    ],
@@ -365,7 +353,7 @@
     "source": "flashscore.com",
     "match_id": "fPuoEsam",
     "url": "https://www.flashscore.com/match/fPuoEsam/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "",
     "home": "Cottbus",
     "away": "Holstein Kiel",
@@ -410,7 +398,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 50,
       "draw": 28,
@@ -422,7 +410,7 @@
     "source": "flashscore.com",
     "match_id": "OMbLcME6",
     "url": "https://www.flashscore.com/match/OMbLcME6/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "",
     "home": "Nurnberg",
     "away": "VfL Osnabruck",
@@ -467,11 +455,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 67,
-      "draw": 19,
-      "away": 14
+      "home": 65,
+      "draw": 20,
+      "away": 15
      }
     }
    ]
@@ -496,11 +484,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 31,
+      "home": 30,
       "draw": 29,
-      "away": 40
+      "away": 41
      }
     }
    ],
@@ -508,7 +496,7 @@
     "source": "flashscore.com",
     "match_id": "pErcP8j2",
     "url": "https://www.flashscore.com/match/pErcP8j2/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "John Pennington",
     "home": "Frosinone",
     "away": "Lazio",
@@ -555,7 +543,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 58,
       "draw": 23,
@@ -598,7 +586,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 52,
       "draw": 26,
@@ -677,10 +665,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 49,
-      "draw": 28,
+      "home": 50,
+      "draw": 27,
       "away": 23
      }
     }
@@ -693,7 +681,7 @@
     "source": "flashscore.com",
     "match_id": "E1AlQL8s",
     "url": "https://www.flashscore.com/match/E1AlQL8s/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "",
     "home": "Telstar",
     "away": "Willem II",
@@ -734,11 +722,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 25,
+      "home": 24,
       "draw": 27,
-      "away": 48
+      "away": 49
      }
     }
    ],
@@ -777,10 +765,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 34,
-      "draw": 28,
+      "home": 33,
+      "draw": 29,
       "away": 38
      }
     }
@@ -820,11 +808,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 44,
+      "home": 45,
       "draw": 28,
-      "away": 28
+      "away": 27
      }
     }
    ],
@@ -863,7 +851,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 39,
       "draw": 28,
@@ -906,7 +894,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 43,
       "draw": 28,
@@ -949,7 +937,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 37,
       "draw": 28,
@@ -992,7 +980,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 56,
       "draw": 24,
@@ -1035,11 +1023,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 52,
-      "draw": 27,
-      "away": 21
+      "draw": 26,
+      "away": 22
      }
     }
    ],
@@ -1082,11 +1070,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 66,
-      "draw": 19,
-      "away": 15
+      "home": 65,
+      "draw": 21,
+      "away": 14
      }
     }
    ],
@@ -1094,7 +1082,7 @@
     "source": "flashscore.com",
     "match_id": "S4nVFjld",
     "url": "https://www.flashscore.com/match/S4nVFjld/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "Alex Bowmer",
     "home": "Bayern Munich",
     "away": "Werder Bremen",
@@ -1157,11 +1145,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 44,
-      "draw": 28,
-      "away": 28
+      "home": 45,
+      "draw": 29,
+      "away": 26
      }
     }
    ],
@@ -1308,11 +1296,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 13,
+      "home": 12,
       "draw": 22,
-      "away": 65
+      "away": 66
      }
     }
    ],
@@ -1320,7 +1308,7 @@
     "source": "flashscore.com",
     "match_id": "4ShjojDL",
     "url": "https://www.flashscore.com/match/4ShjojDL/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "Sridhar Bhamidi",
     "home": "Lecce",
     "away": "Inter",
@@ -1369,7 +1357,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 41,
       "draw": 28,
@@ -1385,7 +1373,7 @@
     "source": "flashscore.com",
     "match_id": "d4lyjbtC",
     "url": "https://www.flashscore.com/match/d4lyjbtC/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "",
     "home": "Cambridge Utd",
     "away": "Stevenage",
@@ -1426,11 +1414,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 20,
-      "draw": 24,
-      "away": 56
+      "home": 22,
+      "draw": 25,
+      "away": 53
      }
     }
    ],
@@ -1462,11 +1450,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 35,
-      "draw": 28,
-      "away": 37
+      "home": 33,
+      "draw": 29,
+      "away": 38
      }
     }
    ],
@@ -1498,7 +1486,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 10,
       "draw": 16,
@@ -1534,11 +1522,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 5,
-      "draw": 15,
-      "away": 80
+      "home": 8,
+      "draw": 16,
+      "away": 76
      }
     }
    ],
@@ -1570,11 +1558,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 32,
-      "draw": 29,
-      "away": 39
+      "home": 35,
+      "draw": 28,
+      "away": 37
      }
     }
    ],
@@ -1606,7 +1594,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 38,
       "draw": 28,
@@ -1622,7 +1610,7 @@
     "source": "flashscore.com",
     "match_id": "U1lyfhgD",
     "url": "https://www.flashscore.com/match/U1lyfhgD/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "",
     "home": "Antwerp",
     "away": "Leuven",
@@ -1667,7 +1655,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 43,
       "draw": 28,
@@ -1679,7 +1667,7 @@
     "source": "flashscore.com",
     "match_id": "2mENqLPa",
     "url": "https://www.flashscore.com/match/2mENqLPa/",
-    "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+    "fetched_at": "2026-12-18T13:33:49.987087+00:00",
     "author": "",
     "home": "West Brom",
     "away": "Sheffield Utd",
@@ -1720,11 +1708,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
-      "home": 12,
+      "home": 13,
       "draw": 20,
-      "away": 68
+      "away": 67
      }
     }
    ],
@@ -1837,6 +1825,294 @@
    "models": []
   },
   {
+   "sport": "football",
+   "competition": "A-League Women",
+   "home": "Perth Glory Women",
+   "away": "Western Sydney Wanderers Women",
+   "kickoff": "2026-12-19T11:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Frauen Bundesliga",
+   "home": "FC K\u00f6ln Women",
+   "away": "VfB Stuttgart Women",
+   "kickoff": "2026-12-19T11:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "U18 Premier League",
+   "home": "Reading U18",
+   "away": "AFC Bournemouth U18",
+   "kickoff": "2026-12-19T11:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "U18 Premier League",
+   "home": "Tottenham Hotspur U18",
+   "away": "Chelsea U18",
+   "kickoff": "2026-12-19T11:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Bundesliga 2",
+   "home": "Karlsruher",
+   "away": "Dynamo Dresden",
+   "kickoff": "2026-12-19T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Bundesliga 2",
+   "home": "St Pauli",
+   "away": "Hertha Berlin",
+   "kickoff": "2026-12-19T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Bundesliga 2",
+   "home": "Wolfsburg",
+   "away": "Arminia Bielefeld",
+   "kickoff": "2026-12-19T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "U18 Premier League",
+   "home": "Manchester United U18",
+   "away": "Leicester City U18",
+   "kickoff": "2026-12-19T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "U18 Premier League",
+   "home": "Wolves U18",
+   "away": "Manchester City U18",
+   "kickoff": "2026-12-19T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Birmingham City",
+   "away": "West Ham United",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Swansea City",
+   "away": "Preston North End",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Watford",
+   "away": "Bolton Wanderers",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Barnsley",
+   "away": "Huddersfield Town",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Sheffield Wednesday",
+   "away": "Luton Town",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Northampton Town",
+   "away": "Exeter City",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Boston United",
+   "away": "Yeovil Town",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Hornchurch",
+   "away": "Harrogate Town",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Sutton United",
+   "away": "Kidderminster Harriers",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Woking",
+   "away": "Eastleigh",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Brentford",
+   "away": "Newcastle United",
+   "kickoff": "2026-12-19T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Cambrian United",
+   "away": "Haverfordwest County",
+   "kickoff": "2026-12-19T12:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Women's Super League",
+   "home": "Aston Villa Women",
+   "away": "London City Lionesses",
+   "kickoff": "2026-12-19T12:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Women's Super League",
+   "home": "Brighton & Hove Albion Women",
+   "away": "Chelsea Women",
+   "kickoff": "2026-12-19T12:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "La Liga",
+   "home": "Sevilla",
+   "away": "Racing Santander",
+   "kickoff": "2026-12-19T13:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
    "sport": "nhl",
    "competition": "NHL",
    "home": "Ottawa Senators",
@@ -1852,7 +2128,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "score": {
       "home": 3.85,
       "away": 1.9
@@ -1890,7 +2166,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "score": {
       "home": 3.12,
       "away": 3.28
@@ -1928,7 +2204,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "score": {
       "home": 3.32,
       "away": 2.66
@@ -1966,7 +2242,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "score": {
       "home": 3.71,
       "away": 2.76
@@ -2004,7 +2280,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "score": {
       "home": 3.02,
       "away": 3.29
@@ -2042,7 +2318,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "score": {
       "home": 3.63,
       "away": 2.89
@@ -2080,7 +2356,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "score": {
       "home": 3.03,
       "away": 3.2
@@ -2118,7 +2394,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "score": {
       "home": 3.48,
       "away": 2.75
@@ -3331,56 +3607,10 @@
   {
    "sport": "tennis",
    "competition": "Open BLS de Limoges - Women's Singles Quarterfinal - Centre",
-   "home": "Lisa Pigato",
-   "away": "Greet Minnen",
-   "kickoff": "2026-12-18T10:30:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://www.espn.com/tennis/scoreboard/_/date/20261218"
-   ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
-     "probs": {
-      "home": 59,
-      "away": 41
-     },
-     "factors": {
-      "elo": 53,
-      "h2h": 50,
-      "last10": 48,
-      "h2hSurf": 50,
-      "surface": 53,
-      "last10surf": 56
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 115,
-     "league": "World ranking, tournament seed 6",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 186,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
-  },
-  {
-   "sport": "tennis",
-   "competition": "Open BLS de Limoges - Women's Singles Quarterfinal - Centre",
    "home": "Joanna Garland",
    "away": "Jessika Ponchet",
-   "kickoff": "2026-12-18T12:00:00+00:00",
-   "status": "scheduled",
+   "kickoff": "2026-12-18T12:25:00+00:00",
+   "status": "live",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20261218"
    ],
@@ -3390,7 +3620,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 69,
       "away": 31
@@ -3425,7 +3655,7 @@
    "competition": "Open BLS de Limoges - Women's Singles Quarterfinal - Centre",
    "home": "Zhang Shuai",
    "away": "Jenny Lim",
-   "kickoff": "2026-12-18T13:00:00+00:00",
+   "kickoff": "2026-12-18T14:00:00+00:00",
    "status": "scheduled",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20261218"
@@ -3445,7 +3675,7 @@
    "competition": "Open BLS de Limoges - Women's Singles Quarterfinal - Centre",
    "home": "Ekaterina Alexandrova",
    "away": "Alice Tubello",
-   "kickoff": "2026-12-18T14:30:00+00:00",
+   "kickoff": "2026-12-18T15:30:00+00:00",
    "status": "scheduled",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20261218"
@@ -3456,7 +3686,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 83,
       "away": 17
@@ -3524,141 +3754,39 @@
   },
   {
    "sport": "tennis",
-   "competition": "ATP Challenger - Guanzate",
-   "home": "Gabriel Debru",
-   "away": "Alec Deckers",
-   "kickoff": "2026-12-18T09:00:00+00:00",
+   "competition": "Open BLS de Limoges - Women's Singles Semifinal",
+   "home": "TBD",
+   "away": "Greet Minnen",
+   "kickoff": "2026-12-19T05:00:00+00:00",
    "status": "scheduled",
    "sources": [
-    "https://setprobability.pages.dev/"
+    "https://www.espn.com/tennis/scoreboard/_/date/20261219"
    ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
-     "probs": {
-      "home": 58,
-      "away": 42
-     },
-     "factors": {
-      "elo": 54,
-      "h2h": 50,
-      "last10": 47,
-      "h2hSurf": 50,
-      "surface": 59,
-      "last10surf": 58
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 472,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 561,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
+   "models": []
   },
   {
-   "sport": "tennis",
-   "competition": "ATP Challenger - Guanzate",
-   "home": "Giorgio Tabacco",
-   "away": "Daniel Rincon",
-   "kickoff": "2026-12-18T09:00:00+00:00",
+   "sport": "rugby",
+   "competition": "United Rugby Championship",
+   "home": "Zebre",
+   "away": "Benetton Treviso",
+   "kickoff": "2026-12-19T13:30:00+00:00",
    "status": "scheduled",
    "sources": [
-    "https://setprobability.pages.dev/"
+    "https://www.espn.com/rugby/scoreboard/_/date/20261219"
    ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
-     "probs": {
-      "home": 41,
-      "away": 59
-     },
-     "factors": {
-      "elo": 46,
-      "h2h": 50,
-      "last10": 51,
-      "h2hSurf": 50,
-      "surface": 49,
-      "last10surf": 51
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 431,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 218,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
+   "models": []
   },
   {
-   "sport": "tennis",
-   "competition": "ATP Challenger - Guanzate",
-   "home": "Svyatoslav Gulin",
-   "away": "Buvaysar Gadamauri",
-   "kickoff": "2026-12-18T10:30:00+00:00",
+   "sport": "rugby",
+   "competition": "French Top 14",
+   "home": "Lyon",
+   "away": "Toulon",
+   "kickoff": "2026-12-19T13:30:00+00:00",
    "status": "scheduled",
    "sources": [
-    "https://setprobability.pages.dev/"
+    "https://www.espn.com/rugby/scoreboard/_/date/20261219"
    ],
-   "models": [
-    {
-     "name": "SetProb",
-     "kind": "statistical-model",
-     "source": "setprobability.pages.dev",
-     "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
-     "probs": {
-      "home": 52,
-      "away": 48
-     },
-     "factors": {
-      "elo": 48,
-      "h2h": 50,
-      "last10": 52,
-      "h2hSurf": 50,
-      "surface": 51,
-      "last10surf": 52
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 297,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    },
-    "away": {
-     "pos": 281,
-     "league": "World ranking",
-     "short": "WR",
-     "labelled": true
-    }
-   }
+   "models": []
   },
   {
    "sport": "tennis",
@@ -3676,7 +3804,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 57,
       "away": 43
@@ -3722,7 +3850,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 81,
       "away": 19
@@ -3768,7 +3896,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 42,
       "away": 58
@@ -3814,7 +3942,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 21,
       "away": 79
@@ -3860,7 +3988,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 51,
       "away": 49
@@ -3906,7 +4034,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 52,
       "away": 48
@@ -3952,7 +4080,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 64,
       "away": 36
@@ -3998,7 +4126,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 24,
       "away": 76
@@ -4044,7 +4172,7 @@
      "kind": "statistical-model",
      "source": "setprobability.pages.dev",
      "url": "https://setprobability.pages.dev/",
-     "fetched_at": "2026-12-18T09:06:19.176891+00:00",
+     "fetched_at": "2026-12-18T13:33:49.987087+00:00",
      "probs": {
       "home": 35,
       "away": 65

@@ -25,8 +25,12 @@ def parse_fixture(d: dict) -> dict:
             raise ValueError(f"bad model kind {m['kind']}")
         if not _aware(m["fetched_at"]):
             raise ValueError("fetched_at must be timezone-aware")
-        if not m.get("probs") and not m.get("score"):
-            raise ValueError("model needs probs or score")
+        if not m.get("probs") and not m.get("score") and not m.get("pick"):
+            raise ValueError("model needs probs, score or pick")
+        if m.get("pick"):  # a writer's 'X by N' pick (e.g. Planet Rugby): winner plus a points margin
+            pk = m["pick"]
+            if pk.get("winner") not in ("home", "away", "draw") or not isinstance(pk.get("margin"), int) or pk["margin"] < 0:
+                raise ValueError("pick needs a winner (home/away/draw) and a non-negative integer margin")
         if m.get("probs") and any(not 0 <= v <= 100 for v in m["probs"].values()):
             raise ValueError("probabilities must be within 0..100")
         if m.get("score"):

@@ -7,7 +7,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import covers, espn, flashscore, footballontv, predicd, setprob, standings
+from . import covers, espn, flashscore, footballontv, planetrugby, predicd, setprob, standings
 from .football import align, merge, one_team_match, teams_match
 
 DUB = ZoneInfo("Europe/Dublin")
@@ -241,13 +241,17 @@ def collect(now: datetime) -> dict:
                        f"{stats['previews']} have a written preview, {stats['picks']} name a betting market "
                        f"(synopses are written in the daily run, see prompts/daily-research.md step 3b)")
 
+    # Planet Rugby: the writers' predictions (a pick or a scoreline) and previews for rugby fixtures; the article text goes to out/rugby_raw.json
+    rugby_raw, notes = planetrugby.collect(fixtures, lambda u: curl(u, follow=True), utc_now, utc_now.isoformat())
+    skipped += notes
+
     # League-table places come from Predicd's own page (positions on each fixture); cup ties borrow them from league games
     got = standings.attach(fixtures)
     skipped.append(f"league tables: {got} football fixtures carry a Predicd league place for at least one team")
 
     for src in ("cricket (ESPN/Cricinfo)", "darts", "snooker", "boxing", "GAA", "horse and greyhound racing", "esports"):
         skipped.append(f"{src}: no collector yet, not covered in this run")
-    return {"generated_at": now.isoformat(), "skipped": skipped, "fixtures": fixtures, "previews_raw": previews_raw}
+    return {"generated_at": now.isoformat(), "skipped": skipped, "fixtures": fixtures, "previews_raw": previews_raw, "rugby_raw": rugby_raw}
 
 
 def _json(o):
@@ -259,7 +263,10 @@ def _json(o):
 if __name__ == "__main__":
     data = collect(datetime.now(DUB))
     raw = data.pop("previews_raw", {})
+    rugby_raw = data.pop("rugby_raw", {})
     os.makedirs("out", exist_ok=True)
+    with open("out/rugby_raw.json", "w") as f:         # Planet Rugby article text for writing rugby synopses; not committed
+        json.dump(rugby_raw, f, indent=1, ensure_ascii=False)
     with open("out/previews_raw.json", "w") as f:      # preview text for writing synopses; not committed (out/ is gitignored)
         json.dump(raw, f, indent=1, ensure_ascii=False)
     with open(sys.argv[1], "w") as f:

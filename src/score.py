@@ -83,9 +83,20 @@ def win_gap(fixture):
     return round(sum(gaps) / len(gaps), 2) if gaps else None
 
 
+def pick_margin(fixture):
+    """Points margin of a writer's 'X by N' pick (Planet Rugby), else None. Used to sort rows; the pick has no score of its own."""
+    for m in fixture.get("models") or []:
+        pk = m.get("pick")
+        if pk and isinstance(pk.get("margin"), int):
+            return pk["margin"]
+    return None
+
+
 def _lean(m):
     """'home' | 'away' | None for one model: the side it favours, None for a draw/tie/level."""
-    p, sc = m.get("probs"), m.get("score")
+    p, sc, pk = m.get("probs"), m.get("score"), m.get("pick")
+    if pk:
+        return pk.get("winner") if pk.get("winner") in ("home", "away") else None
     if p and "home" in p and "away" in p:
         best = max(p.values())
         tops = [k for k, v in p.items() if v == best]

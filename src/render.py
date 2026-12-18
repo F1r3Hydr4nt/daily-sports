@@ -8,7 +8,7 @@ from . import runs as run_log
 from .cups import is_cup
 from .gender import is_female
 from .preview import predicd_top, star
-from .score import favourite, predicted_score, win_gap
+from .score import favourite, pick_margin, predicted_score, win_gap
 from .venue import special as special_venue
 from .window import to_dublin
 
@@ -142,7 +142,7 @@ CONTROLS = (
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v12 (special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v13 (Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
     '(solid box). Other sports are not filtered.</span></div>')
@@ -213,6 +213,17 @@ def _factors_line(f, m):
     return (f'<div class="muted">{escape(m["name"])} factors, chance for {escape(f["home"] if fav_home else f["away"])}: {bits}</div>')
 
 
+def _pts(x):
+    """Whole-number scores (rugby) show without a decimal; goal-expectation scores keep one."""
+    return f"{x:.0f}" if float(x) == int(x) else f"{x:.1f}"
+
+
+def _pick_text(f, pk):
+    if pk["winner"] == "draw":
+        return "draw"
+    return f'{f["home"] if pk["winner"] == "home" else f["away"]} by {pk["margin"]}'
+
+
 def _models_cell(f):
     ms = f.get("models", [])
     if not ms:
@@ -224,7 +235,10 @@ def _models_cell(f):
             parts.append(_bar(label, m["probs"]) + _factors_line(f, m))
         elif m.get("score"):
             parts.append(f'<div class="model"><div class="pct">{escape(label)}: '
-                         f'<strong>{m["score"]["home"]:.1f} - {m["score"]["away"]:.1f}</strong></div></div>')
+                         f'<strong>{_pts(m["score"]["home"])} - {_pts(m["score"]["away"])}</strong></div></div>')
+        elif m.get("pick"):
+            parts.append(f'<div class="model"><div class="pct">{escape(label)}: <strong>{escape(_pick_text(f, m["pick"]))}</strong></div>'
+                         f'<div class="muted">the writers\' pick, not a statistical model</div></div>')
     pm = [m for m in ms if m.get("probs")]
     fl = flags([normalise(m["probs"]) for m in pm]) if len(pm) > 1 else {"consensus_gap": False, "model_spread": False}
     if len(ms) == 1:
@@ -302,6 +316,33 @@ def _venue_block(f):
             f'<span class="muted">({escape(how)}) {srcs}</span></div>')
 
 
+def _rugby_block(f):
+    """Planet Rugby's article for this match: venue, referee, line-up status, and Claude's synopsis of it when written."""
+    pv = f.get("rugby_preview")
+    if not pv:
+        return ""
+    bits = [f'<strong>Venue:</strong> {escape(pv["venue"])}' if pv.get("venue") else "",
+            f'<strong>Referee:</strong> {escape(pv["referee"])}' if pv.get("referee") else "",
+            f'<strong>Kick-off:</strong> {escape(pv["kickoff"])}' if pv.get("kickoff") else "",
+            "Line-ups announced" if pv.get("lineups") else ""]
+    out = ['<div class="fsprev">']
+    line = " &middot; ".join(b for b in bits if b)
+    if line:
+        out.append(f'<div class="fspick">{line}</div>')
+    by = f' by {escape(pv["author"])}' if pv.get("author") else ""
+    link = f'<a href="{escape(pv["url"])}" rel="noopener">Read the Planet Rugby article</a>'
+    st, syn = pv.get("strengths") or {}, pv.get("synopsis")
+    if syn or st:
+        body = "".join(f'<p><strong>{escape(f[side])}:</strong> {escape(st[side])}</p>' for side in ("home", "away") if st.get(side))
+        body += f'<p>{escape(syn)}</p>' if syn else ""
+        out.append(f'<details><summary>Preview synopsis</summary>{body}<p class="muted">Summary of the Planet Rugby article{by} '
+                   f'(written by Claude, not Planet Rugby\'s own words). {link}</p></details>')
+    else:
+        out.append(f'<div class="muted">Planet Rugby preview{by}. {link}</div>')
+    out.append("</div>")
+    return "".join(out)
+
+
 def _cup_block(f):
     """Cup ties only: is each side expected to field a near full-strength team or a weaker second string?
     Written by Claude from pre-match reporting (collect/cupresearch.py); line-ups are not out at 09:00."""
@@ -323,6 +364,10 @@ def _score_cell(f):
     ps = predicted_score(f)
     if not ps:
         gap = win_gap(f)
+        pm = next((m for m in f.get("models") or [] if m.get("pick")), None)
+        if gap is None and pm:
+            return (f'<div class="scorebox"><div class="score">{escape(_pick_text(f, pm["pick"]))}</div></div>'
+                    f'<div class="muted">pick published by {escape(pm.get("name", "the source"))}; no score</div>')
         if gap is None:
             return '<span class="muted">&ndash;</span>'
         m = next(m for m in f["models"] if m.get("probs") and "draw" not in m["probs"])
@@ -339,6 +384,9 @@ def _score_cell(f):
     fav = f.get("home", "") if ps["margin"] > 0 else f.get("away", "") if ps["margin"] < 0 else ""
     lead = f' &middot; {escape(fav)} ahead' if fav else " &middot; level"
     cls = "scorebox derived" if ps["derived"] else "scorebox"
+    if f.get("sport") == "rugby":
+        return (f'<div class="{cls}"><div class="score">{_pts(ps["home"])} - {_pts(ps["away"])}</div></div>'
+                f'<div><strong>margin {_pts(abs(ps["margin"]))}</strong>{lead}</div><div class="muted">{note}</div>')
     return (f'<div class="{cls}"><div class="score">{ps["home"]:.1f} - {ps["away"]:.1f}</div></div>'
             f'<div><strong>margin {abs(ps["margin"]):.1f}</strong>{lead}</div><div class="muted">{note}</div>')
 
@@ -388,7 +436,8 @@ def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
         ps = predicted_score(f)
         if ps:
             return abs(ps["margin"])
-        return win_gap(f)
+        g = win_gap(f)
+        return g if g is not None else pick_margin(f)
 
     def hidden_by_default(f, s):
         m = margin_of(f)
@@ -450,7 +499,7 @@ def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
                  + (' class="off"' if hidden_by_default(f, s) else ""))
         return (f'<tr{attrs}><td class="t" data-label="Time">{t:%H:%M}{live}{day}</td><td data-label="Match">'
                 f'{star_html}{names_html(f)}'
-                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_venue_block(f)}{_cup_block(f)}{_preview_block(f)}</td>'
+                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_venue_block(f)}{_cup_block(f)}{_preview_block(f)}{_rugby_block(f)}</td>'
                 f'<td class="sc" data-label="Predicted score">{_score_cell(f)}</td>'
                 f'<td data-label="Model predictions">{_models_cell(f)}</td></tr>')
 

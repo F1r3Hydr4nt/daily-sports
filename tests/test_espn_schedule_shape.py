@@ -27,3 +27,14 @@ def test_team_events_reads_nested_schedule_shape():
         assert out and out[0]["home"] == "A"
     assert espn.team_events({}, "nhl", "NHL", "u", W) == []
     assert espn._events({}) is None
+
+
+def test_rugby_league_table_positions_follow_row_order():
+    from collect import espn
+    content = {"standings": {"leagueName": "United Rugby Championship", "groups": {"groups": [{"name": "URC", "standings": [
+        {"team": {"displayName": "Leinster"}}, {"team": {"displayName": "Glasgow Warriors"}}]}]}}}
+    t = espn.league_table(content, "United Rugby Championship")
+    assert t["Leinster"]["pos"] == 1 and t["Glasgow Warriors"]["pos"] == 2 and "table" in t["Leinster"]["league"]
+    assert espn.league_table({}, "x") == {}
+    fx = [{"sport": "rugby", "home": "Leinster", "away": "Glasgow Warriors"}, {"sport": "nhl", "home": "Leinster", "away": "X"}]
+    assert espn.attach_seeds(fx, t, "rugby") == 1 and "table" not in fx[1]

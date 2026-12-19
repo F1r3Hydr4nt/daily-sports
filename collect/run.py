@@ -1,5 +1,6 @@
 """Fetch every source, merge, and write fixtures.json.  Usage: python3 -m collect.run fixtures.json
 Blocked or failed sources are recorded under "skipped" and never invented."""
+import glob
 import json
 import os
 import subprocess
@@ -7,7 +8,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import covers, espn, flashscore, footballontv, planetrugby, predicd, setprob, standings
+from . import covers, espn, flashscore, footballontv, planetrugby, predicd, rugby4cast, setprob, standings
 from .football import align, merge, one_team_match, teams_match
 
 DUB = ZoneInfo("Europe/Dublin")
@@ -20,6 +21,11 @@ def curl(url: str, headers: dict = None, follow: bool = False):
     r = subprocess.run(["curl", "-s", "-m", "40", "-A", UA, *(["-L"] if follow else []), *hs, "-w", "\n%{http_code}", url], capture_output=True, text=True)
     body, _, code = r.stdout.rpartition("\n")
     return (int(code) if code.isdigit() else 0), body
+
+
+def download_file(url: str, path: str) -> bool:
+    r = subprocess.run(["curl", "-sL", "-m", "40", "-A", UA, "-o", path, "-w", "%{http_code}", url], capture_output=True, text=True)
+    return r.stdout.strip() == "200" and os.path.getsize(path) > 1000
 
 
 def get(url: str, skipped: list, fetcher=curl):
@@ -195,6 +201,11 @@ def collect(now: datetime) -> dict:
             content = espn.extract(page) if page else None
             if content:
                 fixtures += fn(content, url, window)
+    for rid, rname in ((267979, "Gallagher Prem"), (270557, "United Rugby Championship"), (270559, "French Top 14")):  # rugby league-table places
+        page = get(f"{ESPN}/rugby/standings/_/league/{rid}", skipped)
+        content = espn.extract(page) if page else None
+        if content:
+            espn.attach_seeds(fixtures, espn.league_table(content, rname), "rugby")
     picks_t, tours_ok = [], 0
     for tour in setprob.TOURS:
         for d in days:
@@ -243,6 +254,12 @@ def collect(now: datetime) -> dict:
 
     # Planet Rugby: the writers' predictions (a pick or a scoreline) and previews for rugby fixtures; the article text goes to out/rugby_raw.json
     rugby_raw, notes = planetrugby.collect(fixtures, lambda u: curl(u, follow=True), utc_now, utc_now.isoformat())
+    skipped += notes
+    # Rugby4Cast: win probabilities + scores as IMAGES; downloaded for Claude to read (prompt step 3f), then attached by collect.rugby4cast
+    os.makedirs("out/rugby4cast", exist_ok=True)
+    for old in glob.glob("out/rugby4cast/*.png"):
+        os.remove(old)
+    _, _, notes = rugby4cast.collect(fixtures, lambda u: curl(u, follow=True), download_file, utc_now, "out/rugby4cast")
     skipped += notes
 
     # League-table places come from Predicd's own page (positions on each fixture); cup ties borrow them from league games

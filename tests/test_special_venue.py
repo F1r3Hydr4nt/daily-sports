@@ -128,4 +128,4 @@ def test_label_inferred_badge_says_it_is_inferred(tmp_path):
 
 def test_layout_stamp_is_v12(tmp_path):
     html = _page(tmp_path, [{"home": "A", "away": "B"}])
-    assert "Layout v13" in html and "special-venue" in html
+    assert "Layout v14" in html and "special-venue" in html

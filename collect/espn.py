@@ -106,6 +106,22 @@ def playoff_seeds(content: dict) -> dict:
     return out
 
 
+def league_table(content: dict, name: str = "") -> dict:
+    """{team displayName: {pos, league, short, labelled}} from an ESPN rugby standings page: the team's current LEAGUE TABLE place
+    (row order of the page's table; rugby has no playoff-seed column). One entry per team of the first group only (the league table)."""
+    st = (content or {}).get("standings") or {}
+    groups = (st.get("groups") or {}).get("groups") or []
+    if not groups:
+        return {}
+    label = name or st.get("leagueName") or groups[0].get("name") or "League"
+    out = {}
+    for pos, row in enumerate(groups[0].get("standings") or [], 1):
+        team = (row.get("team") or {}).get("displayName")
+        if team:
+            out[team] = {"pos": pos, "league": f"{label} table", "short": "", "labelled": False}
+    return out
+
+
 def attach_seeds(fixtures: list, seeds: dict, sport: str) -> int:
     """Set fixture['table'] for the given sport from {team: seed}; returns fixtures that got one."""
     n = 0

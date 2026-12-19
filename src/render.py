@@ -7,7 +7,7 @@ from .country import competition_codes, competition_html, flag_css
 from . import runs as run_log
 from .cups import is_cup
 from .gender import is_female
-from .preview import predicd_top, star
+from .preview import predicd_top, rugby_agree, star
 from .score import favourite, pick_margin, predicted_score, win_gap
 from .venue import special as special_venue
 from .window import to_dublin
@@ -142,7 +142,7 @@ CONTROLS = (
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v14 (Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v15 (rugby star when Planet Rugby and Rugby4Cast agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
     '(solid box). Other sports are not filtered.</span></div>')
@@ -261,6 +261,19 @@ def _top_label(f):
 
 STAR_HTML = ('<span class="star" title="Flashscore pick matches Predicd" aria-label="Flashscore pick matches Predicd">'
              '&#9733;</span>')
+
+
+RUGBY_STAR_HTML = ('<span class="star" title="Planet Rugby and Rugby4Cast pick the same winner" '
+                   'aria-label="Planet Rugby and Rugby4Cast pick the same winner">&#9733;</span>')
+
+
+def _rugby_agree_badge(f):
+    side = rugby_agree(f)
+    if not side:
+        return ""
+    team = f["home"] if side == "home" else f["away"]
+    return (f'<div class="starbadge" title="Planet Rugby\'s pick and Rugby4Cast\'s prediction favour the same side">'
+            f'&#9733; Planet Rugby and Rugby4Cast agree: {escape(team)}</div>')
 
 
 def _preview_block(f):
@@ -461,6 +474,13 @@ def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
         head = (f'&#9733; Flashscore agrees with Predicd: {len(starred)} {"match" if len(starred) == 1 else "matches"} '
                 '(shown here whatever the filters say)') if starred else '&#9733; Flashscore agrees with Predicd'
         out.append(f'<div class="starstrip" role="note"><h2>{head}</h2><ul>{items}</ul></div>')
+    ragree = [f for f in fixtures if rugby_agree(f) and not is_female(f)]
+    if ragree:
+        items = "".join(f'<li><span class="star" style="font-size:1.1rem">&#9733;</span> <strong>{escape(f["home"])} v {escape(f["away"])}</strong> '
+                        f'({to_dublin(f["kickoff"]):%a %H:%M}, {escape(f.get("competition", ""))}): both favour '
+                        f'{escape(f["home"] if rugby_agree(f) == "home" else f["away"])}</li>' for f in ragree)
+        out.append('<div class="starstrip" role="note"><h2>&#9733; Rugby: Planet Rugby and Rugby4Cast agree: '
+                   f'{len(ragree)} {"match" if len(ragree) == 1 else "matches"} (shown here whatever the filters say)</h2><ul>{items}</ul></div>')
     if skipped:
         out.append('<div class="notes"><h2>Coverage notes</h2><ul>' + "".join(f"<li>{escape(x)}</li>" for x in skipped) + "</ul></div>")
     out.append("<nav aria-label=\"Sports\">" + "".join(
@@ -493,13 +513,13 @@ def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
         live = ' <span class="live">LIVE</span>' if f["status"] == "live" else ""
         day = f'<div class="muted">{t:%a %d %b}</div>' if t.date() != now.date() else ""
         m = margin_of(f)
-        star_html = STAR_HTML if star(f) else ""
+        star_html = STAR_HTML if star(f) else RUGBY_STAR_HTML if rugby_agree(f) else ""
         attrs = (f' data-sport="{escape(s)}" data-time="{f["kickoff"].astimezone(ZoneInfo("UTC")):%Y%m%d%H%M}"'
                  + (f' data-margin="{m:.2f}"' if m is not None else "")
                  + (' class="off"' if hidden_by_default(f, s) else ""))
         return (f'<tr{attrs}><td class="t" data-label="Time">{t:%H:%M}{live}{day}</td><td data-label="Match">'
                 f'{star_html}{names_html(f)}'
-                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_venue_block(f)}{_cup_block(f)}{_preview_block(f)}{_rugby_block(f)}</td>'
+                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_venue_block(f)}{_cup_block(f)}{_preview_block(f)}{_rugby_agree_badge(f)}{_rugby_block(f)}</td>'
                 f'<td class="sc" data-label="Predicted score">{_score_cell(f)}</td>'
                 f'<td data-label="Model predictions">{_models_cell(f)}</td></tr>')
 

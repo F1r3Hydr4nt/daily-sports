@@ -17,3 +17,12 @@ def star(fixture) -> bool:
     pick = (fixture.get("preview") or {}).get("pick") or {}
     covers, top = pick.get("covers"), predicd_top(fixture)
     return bool(covers and top and top in covers)
+
+
+def rugby_agree(fixture):
+    """'home' | 'away' when Planet Rugby's pick/score and Rugby4Cast's prediction both favour the same side, else None (user request
+    2026-12-19: the rugby counterpart of the football STAR). Needs both models; a draw or a disagreement is not a star."""
+    from .score import _lean
+    ms = {m.get("name"): _lean(m) for m in fixture.get("models") or []}
+    a, b = ms.get("Planet Rugby"), ms.get("Rugby4Cast")
+    return a if a and a == b else None

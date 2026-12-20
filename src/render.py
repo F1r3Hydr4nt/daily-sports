@@ -7,7 +7,7 @@ from .country import competition_codes, competition_html, flag_css
 from . import runs as run_log
 from .cups import is_cup
 from .gender import is_female
-from .preview import predicd_top, rugby_agree, star
+from .preview import predicd_top, rugby_agree, rugby_agree_names, star
 from .score import favourite, pick_margin, predicted_score, win_gap
 from .venue import special as special_venue
 from .window import to_dublin
@@ -142,7 +142,7 @@ CONTROLS = (
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v15 (rugby star when Planet Rugby and Rugby4Cast agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v16 (Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
     '(solid box). Other sports are not filtered.</span></div>')
@@ -221,7 +221,8 @@ def _pts(x):
 def _pick_text(f, pk):
     if pk["winner"] == "draw":
         return "draw"
-    return f'{f["home"] if pk["winner"] == "home" else f["away"]} by {pk["margin"]}'
+    team = f["home"] if pk["winner"] == "home" else f["away"]
+    return f"{team} by {pk['margin']}" if pk.get("margin") is not None else f"leans {team}"
 
 
 def _models_cell(f):
@@ -263,8 +264,8 @@ STAR_HTML = ('<span class="star" title="Flashscore pick matches Predicd" aria-la
              '&#9733;</span>')
 
 
-RUGBY_STAR_HTML = ('<span class="star" title="Planet Rugby and Rugby4Cast pick the same winner" '
-                   'aria-label="Planet Rugby and Rugby4Cast pick the same winner">&#9733;</span>')
+RUGBY_STAR_HTML = ('<span class="star" title="The rugby sources pick the same winner" '
+                   'aria-label="The rugby sources pick the same winner">&#9733;</span>')
 
 
 def _rugby_agree_badge(f):
@@ -273,7 +274,7 @@ def _rugby_agree_badge(f):
         return ""
     team = f["home"] if side == "home" else f["away"]
     return (f'<div class="starbadge" title="Planet Rugby\'s pick and Rugby4Cast\'s prediction favour the same side">'
-            f'&#9733; Planet Rugby and Rugby4Cast agree: {escape(team)}</div>')
+            f'&#9733; {escape(" and ".join(rugby_agree_names(f)))} agree: {escape(team)}</div>')
 
 
 def _preview_block(f):
@@ -354,6 +355,21 @@ def _rugby_block(f):
         out.append(f'<div class="muted">Planet Rugby preview{by}. {link}</div>')
     out.append("</div>")
     return "".join(out)
+
+
+def _vibrez_block(f):
+    """Vibrez Rugby's (French) Top 14 analysis: Claude's synopsis of the article, with a link; the lean is in the model cell."""
+    pv = f.get("vibrez_preview")
+    if not pv:
+        return ""
+    link = f'<a href="{escape(pv["url"])}" rel="noopener">Lire l\'analyse sur Vibrez Rugby</a>'
+    st, syn = pv.get("strengths") or {}, pv.get("synopsis")
+    if not (syn or st):
+        return f'<div class="fsprev"><div class="muted">Vibrez Rugby preview (French). {link}</div></div>'
+    body = "".join(f'<p><strong>{escape(f[side])}:</strong> {escape(st[side])}</p>' for side in ("home", "away") if st.get(side))
+    body += f'<p>{escape(syn)}</p>' if syn else ""
+    return (f'<div class="fsprev"><details><summary>Preview synopsis (Vibrez Rugby)</summary>{body}<p class="muted">Summary of the Vibrez '
+            f'Rugby article (written by Claude, not Vibrez Rugby\'s own words). {link}</p></details></div>')
 
 
 def _cup_block(f):
@@ -479,7 +495,7 @@ def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
         items = "".join(f'<li><span class="star" style="font-size:1.1rem">&#9733;</span> <strong>{escape(f["home"])} v {escape(f["away"])}</strong> '
                         f'({to_dublin(f["kickoff"]):%a %H:%M}, {escape(f.get("competition", ""))}): both favour '
                         f'{escape(f["home"] if rugby_agree(f) == "home" else f["away"])}</li>' for f in ragree)
-        out.append('<div class="starstrip" role="note"><h2>&#9733; Rugby: Planet Rugby and Rugby4Cast agree: '
+        out.append('<div class="starstrip" role="note"><h2>&#9733; Rugby: the sources agree: '
                    f'{len(ragree)} {"match" if len(ragree) == 1 else "matches"} (shown here whatever the filters say)</h2><ul>{items}</ul></div>')
     if skipped:
         out.append('<div class="notes"><h2>Coverage notes</h2><ul>' + "".join(f"<li>{escape(x)}</li>" for x in skipped) + "</ul></div>")
@@ -519,7 +535,7 @@ def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
                  + (' class="off"' if hidden_by_default(f, s) else ""))
         return (f'<tr{attrs}><td class="t" data-label="Time">{t:%H:%M}{live}{day}</td><td data-label="Match">'
                 f'{star_html}{names_html(f)}'
-                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_venue_block(f)}{_cup_block(f)}{_preview_block(f)}{_rugby_agree_badge(f)}{_rugby_block(f)}</td>'
+                f'<div class="muted">{competition_html(f.get("competition", "")) if f.get("sport") == "football" else escape(f.get("competition", ""))}</div>{_venue_block(f)}{_cup_block(f)}{_preview_block(f)}{_rugby_agree_badge(f)}{_rugby_block(f)}{_vibrez_block(f)}</td>'
                 f'<td class="sc" data-label="Predicted score">{_score_cell(f)}</td>'
                 f'<td data-label="Model predictions">{_models_cell(f)}</td></tr>')
 

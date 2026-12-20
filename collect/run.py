@@ -8,7 +8,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import covers, espn, flashscore, footballontv, planetrugby, predicd, rugby4cast, setprob, standings
+from . import covers, espn, flashscore, footballontv, planetrugby, predicd, rugby4cast, setprob, standings, vibrez
 from .football import align, merge, one_team_match, teams_match
 
 DUB = ZoneInfo("Europe/Dublin")
@@ -255,6 +255,9 @@ def collect(now: datetime) -> dict:
     # Planet Rugby: the writers' predictions (a pick or a scoreline) and previews for rugby fixtures; the article text goes to out/rugby_raw.json
     rugby_raw, notes = planetrugby.collect(fixtures, lambda u: curl(u, follow=True), utc_now, utc_now.isoformat())
     skipped += notes
+    # Vibrez Rugby (French): Top 14 analysis articles and a lean per match; article text goes to out/vibrez_raw.json for Claude (step 3g)
+    vibrez_raw, notes = vibrez.collect(fixtures, lambda u: curl(u, follow=True), utc_now)
+    skipped += notes
     # Rugby4Cast: win probabilities + scores as IMAGES; downloaded for Claude to read (prompt step 3f), then attached by collect.rugby4cast
     os.makedirs("out/rugby4cast", exist_ok=True)
     for old in glob.glob("out/rugby4cast/*.png"):
@@ -268,7 +271,7 @@ def collect(now: datetime) -> dict:
 
     for src in ("cricket (ESPN/Cricinfo)", "darts", "snooker", "boxing", "GAA", "horse and greyhound racing", "esports"):
         skipped.append(f"{src}: no collector yet, not covered in this run")
-    return {"generated_at": now.isoformat(), "skipped": skipped, "fixtures": fixtures, "previews_raw": previews_raw, "rugby_raw": rugby_raw}
+    return {"generated_at": now.isoformat(), "skipped": skipped, "fixtures": fixtures, "previews_raw": previews_raw, "rugby_raw": rugby_raw, "vibrez_raw": vibrez_raw}
 
 
 def _json(o):
@@ -281,7 +284,10 @@ if __name__ == "__main__":
     data = collect(datetime.now(DUB))
     raw = data.pop("previews_raw", {})
     rugby_raw = data.pop("rugby_raw", {})
+    vibrez_raw = data.pop("vibrez_raw", {})
     os.makedirs("out", exist_ok=True)
+    with open("out/vibrez_raw.json", "w") as f:        # Vibrez Rugby article text for writing Top 14 synopses/leans; not committed
+        json.dump(vibrez_raw, f, indent=1, ensure_ascii=False)
     with open("out/rugby_raw.json", "w") as f:         # Planet Rugby article text for writing rugby synopses; not committed
         json.dump(rugby_raw, f, indent=1, ensure_ascii=False)
     with open("out/previews_raw.json", "w") as f:      # preview text for writing synopses; not committed (out/ is gitignored)

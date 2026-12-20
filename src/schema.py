@@ -29,8 +29,8 @@ def parse_fixture(d: dict) -> dict:
             raise ValueError("model needs probs, score or pick")
         if m.get("pick"):  # a writer's 'X by N' pick (e.g. Planet Rugby): winner plus a points margin
             pk = m["pick"]
-            if pk.get("winner") not in ("home", "away", "draw") or not isinstance(pk.get("margin"), int) or pk["margin"] < 0:
-                raise ValueError("pick needs a winner (home/away/draw) and a non-negative integer margin")
+            if pk.get("winner") not in ("home", "away", "draw") or ("margin" not in pk or (pk["margin"] is not None and (not isinstance(pk.get("margin"), int) or pk["margin"] < 0))):
+                raise ValueError("pick needs a winner (home/away/draw) and a non-negative integer margin (or None for a lean with no margin)")
         if m.get("probs") and any(not 0 <= v <= 100 for v in m["probs"].values()):
             raise ValueError("probabilities must be within 0..100")
         if m.get("score"):

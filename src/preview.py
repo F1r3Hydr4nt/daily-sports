@@ -19,10 +19,23 @@ def star(fixture) -> bool:
     return bool(covers and top and top in covers)
 
 
-def rugby_agree(fixture):
-    """'home' | 'away' when Planet Rugby's pick/score and Rugby4Cast's prediction both favour the same side, else None (user request
-    2026-12-19: the rugby counterpart of the football STAR). Needs both models; a draw or a disagreement is not a star."""
+RUGBY_SOURCES = ("Planet Rugby", "Rugby4Cast", "Vibrez Rugby")
+
+
+def rugby_agree_names(fixture):
+    """Names of the rugby sources that agree: 2+ of Planet Rugby, Rugby4Cast and Vibrez Rugby, every one of them favouring the same side."""
     from .score import _lean
-    ms = {m.get("name"): _lean(m) for m in fixture.get("models") or []}
-    a, b = ms.get("Planet Rugby"), ms.get("Rugby4Cast")
-    return a if a and a == b else None
+    leans = {m.get("name"): _lean(m) for m in fixture.get("models") or [] if m.get("name") in RUGBY_SOURCES}
+    if len(leans) >= 2 and None not in leans.values() and len(set(leans.values())) == 1:
+        return sorted(leans, key=RUGBY_SOURCES.index)
+    return []
+
+
+def rugby_agree(fixture):
+    """'home' | 'away' when at least two rugby sources (Planet Rugby, Rugby4Cast, Vibrez Rugby) all favour the same side, else None
+    (the rugby counterpart of the football STAR, user request 2026-12-19; Vibrez added 2026-12-20). A draw or any disagreement is not a star."""
+    from .score import _lean
+    names = rugby_agree_names(fixture)
+    if not names:
+        return None
+    return next(_lean(m) for m in fixture["models"] if m.get("name") == names[0])

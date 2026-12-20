@@ -65,3 +65,9 @@ def test_collect_downloads_images():
     got = []
     post, saved, notes = r4.collect([FX("A", "B")], fetch, lambda u, p: got.append(p) or True, NOW, "out/r")
     assert saved == ["out/r/01.png"] and post["title"] == "Weekend Predictions"
+
+
+def test_bristol_bears_is_bristol_rugby():
+    from collect.football import same_team
+    assert same_team("Bristol Bears", "Bristol Rugby") and same_team("Bristol Rugby", "Bristol Bears")
+    assert not same_team("Bristol Bears", "Bristol City")

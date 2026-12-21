@@ -48,3 +48,15 @@ def test_rank_wins_over_seed_but_seed_stays_in_tooltip():
     from collect import setprob
     t = setprob.rank_table(12, None, {"home": {"pos": 6, "league": "Tournament seed", "short": "seed", "labelled": True}})
     assert t["home"]["pos"] == 12 and "seed 6" in t["home"]["league"]
+
+
+def test_ncaa_poll_rank_from_schedule_row():
+    now = datetime(2026, 12, 21, 8, tzinfo=timezone.utc)
+    ev = {"id": "1", "date": "2026-12-21T20:00Z", "status": {"state": "pre"}, "competitors": [
+        {"displayName": "Illinois Fighting Illini", "isHome": True, "rank": 1},
+        {"displayName": "Missouri Tigers", "isHome": False, "rank": 99}]}
+    out = espn.team_events({"events": {"20261221": [ev]}}, "ncaa", "NCAA Men's Basketball", "u", (now, datetime(2026, 12, 22, tzinfo=timezone.utc)))
+    assert out[0]["table"] == {"home": {"pos": 1, "league": "ESPN poll rank (AP Top 25 / CFP)", "short": "rank", "labelled": True}}
+    ev["competitors"][0]["rank"] = 99
+    out = espn.team_events({"events": {"20261221": [ev]}}, "ncaa", "NCAA Men's Basketball", "u", (now, datetime(2026, 12, 22, tzinfo=timezone.utc)))
+    assert "table" not in out[0]

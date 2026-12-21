@@ -56,6 +56,14 @@ def team_events(content: dict, sport: str, label: str, url: str, window) -> list
                 fx["venue"] = ven
             if e.get("neutralSite") is True:  # ESPN's own flag: not played at either team's home ground
                 fx["neutral"] = True
+            if sport == "ncaa":  # ESPN's poll rank on the schedule row (AP Top 25 / CFP; 99 = unranked)
+                table = {}
+                for side, c in (("home", home), ("away", away)):
+                    n = c.get("rank")
+                    if isinstance(n, int) and not isinstance(n, bool) and 1 <= n <= 25:
+                        table[side] = {"pos": n, "league": "ESPN poll rank (AP Top 25 / CFP)", "short": "rank", "labelled": True}
+                if table:
+                    fx["table"] = table
             out.append(fx)
     return out
 

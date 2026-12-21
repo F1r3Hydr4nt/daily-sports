@@ -1,0 +1,2985 @@
+{
+ "generated_at": "2026-12-21T13:33:52.736539+00:00",
+ "skipped": [
+  "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
+  "flashscore.com: 197 football matches in the feed; 8 modelled fixtures matched, 3 have a written preview, 2 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "planetrugby.com: no rugby fixtures in the window, nothing to look up",
+  "league tables: 7 football fixtures carry a Predicd league place for at least one team",
+  "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
+  "darts: no collector yet, not covered in this run",
+  "snooker: no collector yet, not covered in this run",
+  "boxing: no collector yet, not covered in this run",
+  "GAA: no collector yet, not covered in this run",
+  "horse and greyhound racing: no collector yet, not covered in this run",
+  "esports: no collector yet, not covered in this run"
+ ],
+ "fixtures": [
+  {
+   "sport": "football",
+   "competition": "Frauen Bundesliga",
+   "home": "Wolfsburg Women",
+   "away": "Union Berlin Women",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 2,
+    "away": 10
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 78,
+      "draw": 13,
+      "away": 9
+     }
+    }
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "Women's Super League 2",
+   "home": "Bristol City Women",
+   "away": "Nottingham Forest Women",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Eliteserien",
+   "home": "Hamarkameratene",
+   "away": "Kongsvinger",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 52,
+      "draw": 27,
+      "away": 21
+     }
+    }
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "S\u00fcper Lig",
+   "home": "Trabzonspor",
+   "away": "Kocaelispor",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 59,
+      "draw": 24,
+      "away": 17
+     }
+    }
+   ],
+   "positions": {
+    "home": 3,
+    "away": 7
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "KrLFrrfB",
+    "url": "https://www.flashscore.com/match/KrLFrrfB/",
+    "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+    "author": "",
+    "home": "Trabzonspor",
+    "away": "Kocaelispor",
+    "synopsis": "AI stats preview, no pick. Trabzonspor won the last four meetings (average 3.0 goals), including 2-1 last season.",
+    "strengths": {
+     "home": "Second, 34 pts, 11W 1D 3L, 32-11; lost 1-3 at Fenerbahce but four wins in last five, seven home wins; Salah 11 goals 4 assists, Franculino 3 goals in last 3, Muci 4 goals 6 assists.",
+     "away": "Seventh, 27 pts, 20-14, unbeaten in seven, won 2-1 v Genclerbirligi; Kutlu 6 goals 3 assists."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "S\u00fcper Lig",
+     "short": "SL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "S\u00fcper Lig",
+     "short": "SL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Liga 1",
+   "home": "Universitatea Craiova",
+   "away": "O\u021belul Gala\u021bi",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 78,
+      "draw": 14,
+      "away": 8
+     }
+    }
+   ],
+   "positions": {
+    "home": 2,
+    "away": 13
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Liga 1",
+     "short": "Liga 1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 13,
+     "league": "Liga 1",
+     "short": "Liga 1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Primeira Liga",
+   "home": "Rio Ave FC",
+   "away": "Benfica Lisbon",
+   "kickoff": "2026-12-21T18:45:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 4,
+      "draw": 13,
+      "away": 83
+     }
+    }
+   ],
+   "positions": {
+    "home": 15,
+    "away": 2
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League 2",
+   "home": "Everton U21",
+   "away": "West Brom U21",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League 2",
+   "home": "Leicester City U21",
+   "away": "Chelsea U21",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League 2",
+   "home": "Newcastle United U21",
+   "away": "AFC Bournemouth U21",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League 2",
+   "home": "Tottenham Hotspur U21",
+   "away": "Brighton & Hove Albion U21",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Segunda Divisi\u00f3n",
+   "home": "Celta Fortuna",
+   "away": "CD Eldense",
+   "kickoff": "2026-12-21T19:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 48,
+      "draw": 28,
+      "away": 24
+     }
+    }
+   ],
+   "positions": {
+    "home": 20,
+    "away": 16
+   },
+   "table": {
+    "home": {
+     "pos": 20,
+     "league": "Segunda Divisi\u00f3n",
+     "short": "SDN",
+     "labelled": false
+    },
+    "away": {
+     "pos": 16,
+     "league": "Segunda Divisi\u00f3n",
+     "short": "SDN",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "La Liga",
+   "home": "Athletic Bilbao",
+   "away": "Real Betis",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 8,
+    "away": 4
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 46,
+      "draw": 29,
+      "away": 25
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "rZkUU8L0",
+    "url": "https://www.flashscore.com/match/rZkUU8L0/",
+    "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+    "author": "Ryan Fisher",
+    "home": "Ath Bilbao",
+    "away": "Betis",
+    "pick": {
+     "market": "Match result",
+     "selection": "Betis to win",
+     "covers": [
+      "away"
+     ],
+     "text": "While they may have struggled in this fixture historically, Betis to win is priced up nicely given their recent away fortunes."
+    },
+    "synopsis": "Writer's pick: Betis to win, citing their recent away form. Athletic are unbeaten in the last four meetings (W2 D2).",
+    "strengths": {
+     "home": "Lost just twice in 17 matches (W9 D6) under Terzic, seventh and eyeing the top six by the winter break; no win yet in three at San Mames (D1 L1); no fresh concerns.",
+     "away": "Betis: Isco likes this fixture (5 goals v Athletic); five of their last seven away league games had both teams scoring."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "La Liga",
+     "short": "La Liga",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "La Liga",
+     "short": "La Liga",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Chelsea",
+   "away": "Aston Villa",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 9,
+    "away": 11
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 43,
+      "draw": 29,
+      "away": 28
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "nuQVhdGN",
+    "url": "https://www.flashscore.com/match/nuQVhdGN/",
+    "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+    "author": "Chris Wilson",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "pick": {
+     "market": "Over 3.5 goals",
+     "selection": "",
+     "covers": null,
+     "text": "Goals are usually guaranteed where Chelsea are concerned, while there\u2019s a similar trend in Aston Villa\u2019s away league games, making over 3.5 goals seem a premier pick."
+    },
+    "synopsis": "Writer's pick: over 3.5 goals. Chelsea won just two of the last seven league meetings (D1 L4).",
+    "strengths": {
+     "home": "Alonso eased pressure with three unbeaten league games (W2 D1), including a 3-3 with Man City after twice leading; averaging a league-high 3.8 goals per game; Rogers faces his old club; Emegha injured against City.",
+     "away": "Villa: four of the last five away league games had over 3.5 goals; Jackson has nine league goals since mid-September; have led at half-time in four away games."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Primeira Liga",
+   "home": "FC Famalic\u00e3o",
+   "away": "FC Porto",
+   "kickoff": "2026-12-21T20:45:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "probs": {
+      "home": 13,
+      "draw": 22,
+      "away": 65
+     }
+    }
+   ],
+   "positions": {
+    "home": 10,
+    "away": 1
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Toronto Maple Leafs",
+   "away": "Washington Capitals",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261221"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "score": {
+      "home": 2.86,
+      "away": 3.32
+     }
+    }
+   ],
+   "venue": {
+    "name": "Scotiabank Arena",
+    "city": "Toronto",
+    "country": "Canada"
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 11,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Florida Panthers",
+   "away": "St. Louis Blues",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261221"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "score": {
+      "home": 3.61,
+      "away": 2.67
+     }
+    }
+   ],
+   "venue": {
+    "name": "Amerant Bank Arena",
+    "city": "Sunrise",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Philadelphia Flyers",
+   "away": "Columbus Blue Jackets",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261221"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "score": {
+      "home": 2.97,
+      "away": 3.01
+     }
+    }
+   ],
+   "venue": {
+    "name": "Xfinity Mobile Arena",
+    "city": "Philadelphia",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 13,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Vancouver Canucks",
+   "away": "Utah Mammoth",
+   "kickoff": "2026-12-22T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261221"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "score": {
+      "home": 2.48,
+      "away": 3.84
+     }
+    }
+   ],
+   "venue": {
+    "name": "Rogers Arena",
+    "city": "Vancouver",
+    "country": "Canada"
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 6,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Vegas Golden Knights",
+   "away": "Carolina Hurricanes",
+   "kickoff": "2026-12-22T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261221"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "score": {
+      "home": 2.84,
+      "away": 3.46
+     }
+    }
+   ],
+   "venue": {
+    "name": "T-Mobile Arena",
+    "city": "Las Vegas",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 1,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Kansas City Chiefs",
+   "away": "New England Patriots",
+   "kickoff": "2026-12-22T01:15:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261221"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-21T13:33:52.736539+00:00",
+     "score": {
+      "home": 24.83,
+      "away": 14.53
+     }
+    }
+   ],
+   "venue": {
+    "name": "Arrowhead Stadium",
+    "city": "Kansas City",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Charlotte Hornets",
+   "away": "Philadelphia 76ers",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Spectrum Center",
+    "city": "Charlotte"
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 2,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Cleveland Cavaliers",
+   "away": "New York Knicks",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Rocket Arena",
+    "city": "Cleveland"
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 6,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Orlando Magic",
+   "away": "Sacramento Kings",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Kia Center",
+    "city": "Orlando"
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 15,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Brooklyn Nets",
+   "away": "Portland Trail Blazers",
+   "kickoff": "2026-12-22T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Barclays Center",
+    "city": "Brooklyn"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 6,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Miami Heat",
+   "away": "Chicago Bulls",
+   "kickoff": "2026-12-22T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Kaseya Center",
+    "city": "Miami"
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 9,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Minnesota Timberwolves",
+   "away": "Phoenix Suns",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Target Center",
+    "city": "Minneapolis"
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 11,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "New Orleans Pelicans",
+   "away": "Memphis Grizzlies",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Smoothie King Center",
+    "city": "New Orleans"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 5,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "San Antonio Spurs",
+   "away": "Milwaukee Bucks",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Frost Bank Center",
+    "city": "San Antonio"
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 15,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Los Angeles Lakers",
+   "away": "Indiana Pacers",
+   "kickoff": "2026-12-22T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "crypto.com Arena",
+    "city": "Los Angeles"
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 10,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "LA Clippers",
+   "away": "Denver Nuggets",
+   "kickoff": "2026-12-22T03:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Intuit Dome",
+    "city": "Inglewood"
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Middle Tennessee Blue Raiders",
+   "away": "App State Mountaineers",
+   "kickoff": "2026-12-21T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Brooks Stadium (SC)",
+    "city": "Conway",
+    "country": "USA"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Texas State Bobcats",
+   "away": "Western Michigan Broncos",
+   "kickoff": "2026-12-21T19:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Albertsons Stadium",
+    "city": "Boise",
+    "country": "USA"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Massachusetts Minutemen",
+   "away": "UMass Boston Beacons",
+   "kickoff": "2026-12-21T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Mullins Center",
+    "city": "Amherst"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "UNC Greensboro Spartans",
+   "away": "Carolina University Bruins",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Bodford Arena",
+    "city": "Greensboro"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Winthrop Eagles",
+   "away": "Toccoa Falls Eagles",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Winthrop Coliseum",
+    "city": "Rock Hill"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Incarnate Word Cardinals",
+   "away": "LSU New Orleans Privateers",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "McDermott Center",
+    "city": "San Antonio"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Miami Hurricanes",
+   "away": "South Carolina Upstate Spartans",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Watsco Center",
+    "city": "Coral Gables"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Troy Trojans",
+   "away": "William Carey Crusaders",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Trojan Arena",
+    "city": "Troy"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "UT Arlington Mavericks",
+   "away": "Arlington Baptist Patriots",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "College Park Center",
+    "city": "Arlington"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Morehead State Eagles",
+   "away": "Kentucky Christian Knights",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Ellis T. Johnson Arena",
+    "city": "Morehead"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Texas A&M Aggies",
+   "away": "North Florida Ospreys",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Reed Arena",
+    "city": "College Station"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Florida International Panthers",
+   "away": "Trinity College of Jacksonville Eagles",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Ocean Bank Convocation Center",
+    "city": "Miami"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Grambling Tigers",
+   "away": "App State Mountaineers",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Fredrick C. Hobdy Assembly Center",
+    "city": "Grambling"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Maine Black Bears",
+   "away": "Merrimack Warriors",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Skip Chappelle Court in Memorial Gymnasium",
+    "city": "Orono"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Bellarmine Knights",
+   "away": "IU Columbus Crimson Pride",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Knights Hall",
+    "city": "Louisville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Notre Dame Fighting Irish",
+   "away": "Le Moyne Dolphins",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Purcell Pavilion",
+    "city": "South Bend"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Missouri State Bears",
+   "away": "UIC Flames",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Great Southern Bank Arena",
+    "city": "Springfield"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Kansas City Roos",
+   "away": "SIU Edwardsville Cougars",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Swinney Center",
+    "city": "Kansas City"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "UAB Blazers",
+   "away": "UNC Asheville Bulldogs",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Bartow Arena",
+    "city": "Birmingham"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Air Force Falcons",
+   "away": "Eastern Kentucky Colonels",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Clune Arena",
+    "city": "Colorado Springs"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Baylor Bears",
+   "away": "Ozarks (MO) Bobcats",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Foster Pavilion",
+    "city": "Waco"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Michigan Wolverines",
+   "away": "Detroit Mercy Titans",
+   "kickoff": "2026-12-21T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Crisler Center",
+    "city": "Ann Arbor"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "San Francisco Dons",
+   "away": "Tulsa Golden Hurricane",
+   "kickoff": "2026-12-21T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Fifth Third Arena (TX)",
+    "city": "Frisco"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Vanderbilt Commodores",
+   "away": "Milwaukee Panthers",
+   "kickoff": "2026-12-21T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Memorial Gymnasium (TN)",
+    "city": "Nashville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Western Illinois Leathernecks",
+   "away": "East West Phantoms",
+   "kickoff": "2026-12-21T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Western Hall",
+    "city": "Macomb"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Boise State Broncos",
+   "away": "Santa Clara Broncos",
+   "kickoff": "2026-12-21T22:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Pavilion (CA)",
+    "city": "San Juan Capistrano"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Virginia Tech Hokies",
+   "away": "VMI Keydets",
+   "kickoff": "2026-12-21T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Cassell Coliseum",
+    "city": "Blacksburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Purdue Boilermakers",
+   "away": "California Baptist Lancers",
+   "kickoff": "2026-12-21T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Mackey Arena",
+    "city": "West Lafayette"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Iowa State Cyclones",
+   "away": "Northern Arizona Lumberjacks",
+   "kickoff": "2026-12-21T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hilton Coliseum",
+    "city": "Ames"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "George Washington Revolutionaries",
+   "away": "Utah State Aggies",
+   "kickoff": "2026-12-21T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Fifth Third Arena (TX)",
+    "city": "Frisco"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Eastern Michigan Eagles",
+   "away": "Grace Christian Tigers",
+   "kickoff": "2026-12-21T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Gervin GameAbove Center",
+    "city": "Ypsilanti"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Duke Blue Devils",
+   "away": "Texas Tech Red Raiders",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Madison Square Garden",
+    "city": "New York"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Florida Gators",
+   "away": "Florida A&M Rattlers",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Tower Hill Arena",
+    "city": "Gainesville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "West Virginia Mountaineers",
+   "away": "South Carolina State Bulldogs",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hope Coliseum",
+    "city": "Morgantown"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Omaha Mavericks",
+   "away": "Howard Bison",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Don Haskins Center",
+    "city": "El Paso"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Kennesaw State Owls",
+   "away": "Reinhardt Eagles",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "VyStar Arena",
+    "city": "Kennesaw"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Hofstra Pride",
+   "away": "Bucknell Bison",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "David S. Mack Sports and Exhibition Complex",
+    "city": "Hempstead"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Pepperdine Waves",
+   "away": "Quinnipiac Bobcats",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Mountain at Mullin Park",
+    "city": "Malibu"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Monmouth Hawks",
+   "away": "Cornell Big Red",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hackensack Meridian Athletic Center",
+    "city": "West Long Branch"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Northern Iowa Panthers",
+   "away": "Bradley Braves",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "McLeod Center",
+    "city": "Cedar Falls"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "North Alabama Lions",
+   "away": "West Florida Argonauts",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "CB&S Bank Arena at Flowers Hall",
+    "city": "Florence"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Stetson Hatters",
+   "away": "Tarleton State Texans",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Insight Credit Union Arena at Edmunds Center",
+    "city": "DeLand"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "High Point Panthers",
+   "away": "Loyola Maryland Greyhounds",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Qubein Center",
+    "city": "High Point"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Wichita State Shockers",
+   "away": "Jacksonville State Gamecocks",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Charles Koch Arena",
+    "city": "Wichita"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Florida Gulf Coast Eagles",
+   "away": "Abilene Christian Wildcats",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Alico Arena",
+    "city": "Fort Myers"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "West Georgia Wolves",
+   "away": "Queens University Royals",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Coliseum",
+    "city": "Carrollton"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Richmond Spiders",
+   "away": "Lafayette Leopards",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Robins Center",
+    "city": "Richmond"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Pittsburgh Panthers",
+   "away": "Cleveland State Vikings",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Petersen Events Center",
+    "city": "Pittsburgh"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Iowa Hawkeyes",
+   "away": "Alabama Crimson Tide",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Casey's Center",
+    "city": "Des Moines"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "UT Rio Grande Valley Vaqueros",
+   "away": "Lamar Cardinals",
+   "kickoff": "2026-12-22T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "UTRGV Fieldhouse",
+    "city": "Edinburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "East Texas A&M Lions",
+   "away": "McNeese Cowboys",
+   "kickoff": "2026-12-22T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Field House",
+    "city": "Commerce"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Northwestern State Demons",
+   "away": "SE Louisiana Lions",
+   "kickoff": "2026-12-22T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Prather Coliseum",
+    "city": "Natchitoches"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Texas Longhorns",
+   "away": "Prairie View A&M Panthers",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Moody Center",
+    "city": "Austin"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Southern Indiana Screaming Eagles",
+   "away": "Wright State-Lake Lakers",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Liberty Arena (IN)",
+    "city": "Evansville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Oregon State Beavers",
+   "away": "New Mexico Lobos",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Pavilion (CA)",
+    "city": "San Juan Capistrano"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "South Dakota State Jackrabbits",
+   "away": "Green Bay Phoenix",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "First Bank & Trust Arena",
+    "city": "Brookings"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Texas A&M-Corpus Christi Islanders",
+   "away": "Stephen F. Austin Lumberjacks",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hilliard Center",
+    "city": "Corpus Christi"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Utah Valley Wolverines",
+   "away": "Justice Lions",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "UCCU Center",
+    "city": "Orem"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Austin Peay Governors",
+   "away": "Lipscomb Bisons",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "F&M Bank Arena",
+    "city": "Clarksville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "North Carolina Tar Heels",
+   "away": "The Citadel Bulldogs",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Dean E. Smith Center",
+    "city": "Chapel Hill"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Kansas State Wildcats",
+   "away": "Lindenwood Lions",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Bramlage Coliseum",
+    "city": "Manhattan"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "New Mexico State Aggies",
+   "away": "Nelson American Indian Warriors",
+   "kickoff": "2026-12-22T01:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Pan American Center",
+    "city": "Las Cruces"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Arizona Wildcats",
+   "away": "Northern Illinois Huskies",
+   "kickoff": "2026-12-22T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "McKale Center at ALKEME Arena",
+    "city": "Tucson"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "UTEP Miners",
+   "away": "Kent State Golden Flashes",
+   "kickoff": "2026-12-22T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Don Haskins Center",
+    "city": "El Paso"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Illinois State Redbirds",
+   "away": "Belmont Bruins",
+   "kickoff": "2026-12-22T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "CEFCU Arena",
+    "city": "Normal"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Montana Grizzlies",
+   "away": "Providence (MT) Argonauts",
+   "kickoff": "2026-12-22T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Dahlberg Arena",
+    "city": "Missoula"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Holy Cross Crusaders",
+   "away": "Washington State Cougars",
+   "kickoff": "2026-12-21T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Michael J. Hagan '85 Arena",
+    "city": "Philadelphia"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Hofstra Pride",
+   "away": "Delaware State Hornets",
+   "kickoff": "2026-12-21T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "David S. Mack Sports and Exhibition Complex",
+    "city": "Hempstead"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Saint Francis Red Wolves",
+   "away": "Binghamton Bearcats",
+   "kickoff": "2026-12-21T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "DeGol Arena",
+    "city": "Loretto"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Siena Saints",
+   "away": "Quinnipiac Bobcats",
+   "kickoff": "2026-12-21T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "UHY Center",
+    "city": "Loudonville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Temple Owls",
+   "away": "North Dakota State Bison",
+   "kickoff": "2026-12-21T16:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Rubin Arena",
+    "city": "Palm Beach"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Stetson Hatters",
+   "away": "Towson Tigers",
+   "kickoff": "2026-12-21T16:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Insight Credit Union Arena at Edmunds Center",
+    "city": "DeLand"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Sacred Heart Pioneers",
+   "away": "Saint Peter's Peacocks",
+   "kickoff": "2026-12-21T16:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "William H. Pitt Center",
+    "city": "Fairfield"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Michigan Wolverines",
+   "away": "Detroit Mercy Titans",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Crisler Center",
+    "city": "Ann Arbor"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Virginia Tech Hokies",
+   "away": "Radford Highlanders",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Cassell Coliseum",
+    "city": "Blacksburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Western Carolina Catamounts",
+   "away": "Columbia (SC) Koalas",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Ramsey Center",
+    "city": "Cullowhee"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "UMBC Retrievers",
+   "away": "American University Eagles",
+   "kickoff": "2026-12-21T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Chesapeake Employers Insurance Arena",
+    "city": "Baltimore"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Vanderbilt Commodores",
+   "away": "Tennessee State Lady Tigers",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Memorial Gymnasium (TN)",
+    "city": "Nashville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Saint Joseph's Hawks",
+   "away": "Liberty Flames",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Michael J. Hagan '85 Arena",
+    "city": "Philadelphia"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Drexel Dragons",
+   "away": "Buffalo Bulls",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Daskalakis Athletic Center",
+    "city": "Philadelphia"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Abilene Christian Wildcats",
+   "away": "Florida Gulf Coast Eagles",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Moody Coliseum (Abilene)",
+    "city": "Abilene"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "VCU Rams",
+   "away": "Southern Miss Lady Eagles",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Siegel Center",
+    "city": "Richmond"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Mount St. Mary's Mountaineers",
+   "away": "Canisius Golden Griffins",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Knott Arena",
+    "city": "Emmitsburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Georgia Tech Yellow Jackets",
+   "away": "West Georgia Wolves",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "McCamish Pavilion",
+    "city": "Atlanta"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "George Washington Revolutionaries",
+   "away": "Maine Black Bears",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Charles E. Smith Center",
+    "city": "Washington"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "St. Bonaventure Bonnies",
+   "away": "Le Moyne Dolphins",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Reilly Center",
+    "city": "Saint Bonaventure"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "East Carolina Pirates",
+   "away": "Winthrop Eagles",
+   "kickoff": "2026-12-21T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Williams Arena at Minges Coliseum",
+    "city": "Greenville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "South Dakota State Jackrabbits",
+   "away": "Ole Miss Rebels",
+   "kickoff": "2026-12-21T18:15:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Rubin Arena",
+    "city": "Palm Beach"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Massachusetts Minutewomen",
+   "away": "UAlbany Great Danes",
+   "kickoff": "2026-12-21T18:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Mullins Center",
+    "city": "Amherst"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Oklahoma Sooners",
+   "away": "UL Monroe Warhawks",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Lloyd Noble Center",
+    "city": "Norman"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Bucknell Bison",
+   "away": "Delaware Blue Hens",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Sojka Pavilion",
+    "city": "Lewisburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Bethune-Cookman Wildcats",
+   "away": "Longwood Lancers",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Insight Credit Union Arena at Edmunds Center",
+    "city": "DeLand"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Central Arkansas Sugar Bears",
+   "away": "Southeast Missouri State Redhawks",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Farris Center",
+    "city": "Conway"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "New Mexico Lobos",
+   "away": "Portland Pilots",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Pit",
+    "city": "Albuquerque"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Georgia Lady Bulldogs",
+   "away": "Alabama State Lady Hornets",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Stegeman Coliseum",
+    "city": "Athens"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Tennessee Lady Volunteers",
+   "away": "Morehead State Eagles",
+   "kickoff": "2026-12-21T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Food City Center",
+    "city": "Knoxville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Arizona State Sun Devils",
+   "away": "Utah Utes",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Desert Financial Arena",
+    "city": "Tempe"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Utah Tech Trailblazers",
+   "away": "La Sierra Golden Eagles",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Burns Arena",
+    "city": "St. George"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Alabama Crimson Tide",
+   "away": "Coastal Carolina Chanticleers",
+   "kickoff": "2026-12-21T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Coleman Coliseum",
+    "city": "Tuscaloosa"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Saint Louis Billikens",
+   "away": "San Diego State Aztecs",
+   "kickoff": "2026-12-21T20:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Rubin Arena",
+    "city": "Palm Beach"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Tulsa Golden Hurricane",
+   "away": "Auburn Tigers",
+   "kickoff": "2026-12-21T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Harrah's Cherokee Resort",
+    "city": "Cherokee"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "San Diego Toreros",
+   "away": "San Jos\u00e9 State Spartans",
+   "kickoff": "2026-12-21T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Jenny Craig Pavilion",
+    "city": "San Diego"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Santa Clara Broncos",
+   "away": "Montana State Bobcats",
+   "kickoff": "2026-12-21T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Leavey Center",
+    "city": "Santa Clara"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Rider Broncs",
+   "away": "Niagara Purple Eagles",
+   "kickoff": "2026-12-21T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Canastra Hammer Arena",
+    "city": "Lawrenceville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "North Carolina Tar Heels",
+   "away": "Norfolk State Spartans",
+   "kickoff": "2026-12-21T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Carmichael Arena",
+    "city": "Chapel Hill"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Long Beach State Beach",
+   "away": "Northern Arizona Lumberjacks",
+   "kickoff": "2026-12-21T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "LBS Financial Credit Union Pyramid",
+    "city": "Long Beach"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Idaho Vandals",
+   "away": "Seattle U Redhawks",
+   "kickoff": "2026-12-21T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "ICCU Arena",
+    "city": "Moscow"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Bryant Bulldogs",
+   "away": "Brown Bears",
+   "kickoff": "2026-12-21T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Chace Athletic Center",
+    "city": "Smithfield"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Bellarmine Knights",
+   "away": "Eastern Kentucky Colonels",
+   "kickoff": "2026-12-21T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Knights Hall",
+    "city": "Louisville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "South Florida Bulls",
+   "away": "Middle Tennessee Blue Raiders",
+   "kickoff": "2026-12-21T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Harrah's Cherokee Center",
+    "city": "Asheville"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Purdue Fort Wayne Mastodons",
+   "away": "Bowling Green Falcons",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hilliard Gates Sports Center",
+    "city": "Fort Wayne"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Northwestern Wildcats",
+   "away": "Eastern Illinois Panthers",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Welsh-Ryan Arena",
+    "city": "Evanston"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Long Island University Sharks",
+   "away": "Berkeley Knights",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Brooklyn Athletic Center",
+    "city": "Brooklyn"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Marist Red Foxes",
+   "away": "Iona Gaels",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "McCann Arena",
+    "city": "Poughkeepsie"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Fairfield Stags",
+   "away": "Merrimack Warriors",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Leo D. Mahoney Arena",
+    "city": "Fairfield"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "West Florida Argonauts",
+   "away": "North Alabama Lions",
+   "kickoff": "2026-12-22T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "UWF Field House",
+    "city": "Pensacola"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Louisiana Tech Lady Techsters",
+   "away": "Central Baptist Mustangs",
+   "kickoff": "2026-12-22T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Thomas Assembly Center",
+    "city": "Ruston"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Lamar Cardinals",
+   "away": "Northwestern State Lady Demons",
+   "kickoff": "2026-12-22T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Montagne Center",
+    "city": "Beaumont"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Houston Cougars",
+   "away": "Baylor Bears",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Fertitta Center",
+    "city": "Houston"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Little Rock Trojans",
+   "away": "Hendrix Warriors",
+   "kickoff": "2026-12-22T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261221"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Jack Stephens Center",
+    "city": "Little Rock"
+   }
+  }
+ ]
+}

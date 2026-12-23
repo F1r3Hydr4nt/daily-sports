@@ -35,8 +35,13 @@ def test_parse_game_maps_scores_and_win_pct_by_team_name_not_position():
 
 def test_parse_game_is_none_without_score_or_moneyline_or_teams():
     assert dimers.parse_game("<html></html>", "Knicks", "Spurs") is None
-    assert dimers.parse_game(GAME.replace("Predicd", "x").replace("Predicted score", "Other"), "Knicks", "Spurs") is None
     assert dimers.parse_game(GAME, "Lakers", "Spurs") is None
+    assert dimers.parse_game(GAME.replace('data-market="moneyline"', 'data-market="spread"'), "Knicks", "Spurs") is None
+
+
+def test_parse_game_without_a_published_score_still_gives_win_pct():
+    r = dimers.parse_game(GAME.replace("Predicted score", "vs."), "Knicks", "Spurs")
+    assert r == {"home_pct": 58.8, "away_pct": 41.2, "home_score": None, "away_score": None}
 
 
 def _fx(home, away, hours=17):
@@ -74,11 +79,43 @@ def test_collect_fetches_only_games_in_window_and_never_raises():
         return (200, html if url == dimers.LIST_URL else GAME)
 
     fx = [_fx("New York Knicks", "San Antonio Spurs")]
-    notes = dimers.collect(fx, fetch, NOW, (NOW, NOW + timedelta(hours=24)))
+    notes = dimers.collect(fx, fetch, NOW, (NOW, NOW + timedelta(hours=24)), sports=("nba",))
     assert seen == [dimers.LIST_URL, "https://www.dimers.com/nba/predictions/a"]
     assert fx[0]["models"] and "1 attached" in notes[0]
-    assert "no NBA model" in dimers.collect(fx, lambda u: (403, ""), NOW, (NOW, NOW + timedelta(hours=24)))[0]
+    assert "no Dimers NBA model" in dimers.collect(fx, lambda u: (403, ""), NOW, (NOW, NOW + timedelta(hours=24)), sports=("nba",))[0]
 
     def boom(url):
         raise RuntimeError("x")
-    assert "failed" in dimers.collect(fx, boom, NOW, (NOW, NOW + timedelta(hours=24)))[0]
+    assert "failed" in dimers.collect(fx, boom, NOW, (NOW, NOW + timedelta(hours=24)), sports=("nba",))[0]
+
+
+def test_attach_nhl_nfl_second_model_without_score_and_sport_isolation():
+    res = {"home_score": None, "away_score": None, "home_pct": 47.7, "away_pct": 52.3}
+    fx = [{"sport": "nhl", "home": "Florida Panthers", "away": "Tampa Bay Lightning", "kickoff": datetime(2026, 12, 26, 23, tzinfo=UTC),
+           "models": [{"name": "Odds Shark computer pick"}]},
+          {"sport": "nba", "home": "Florida Panthers", "away": "Tampa Bay Lightning", "kickoff": datetime(2026, 12, 26, 23, tzinfo=UTC), "models": []}]
+    g = [{"url": "u", "home": "Panthers", "away": "Lightning", "start": datetime(2026, 12, 26, 23, tzinfo=UTC), "result": res}]
+    assert dimers.attach(fx, g, NOW, "nhl") == 1
+    m = fx[0]["models"][1]
+    assert m["name"] == "Dimers" and m["probs"] == {"home": 47.7, "away": 52.3} and "score" not in m
+    assert not fx[1]["models"]                      # an NBA fixture is never given an NHL model
+    assert dimers.attach(fx, g, NOW, "nhl") == 0    # idempotent
+
+
+def test_collect_runs_each_sport_and_reports_per_sport_notes():
+    nhl = _list_html([("https://www.dimers.com/nhl/predictions/a", "2026-12-25T23:00:00Z", "Panthers", "Lightning")])
+    seen = []
+
+    def fetch(url):
+        seen.append(url)
+        if url == dimers.list_url("nhl"):
+            return 200, nhl
+        if url.endswith("/nhl/predictions/a"):
+            return 200, GAME.replace("Knicks", "Panthers").replace("Spurs", "Lightning").replace("Predicted score", "vs.")
+        return 200, _list_html([])
+
+    fx = [{"sport": "nhl", "home": "Florida Panthers", "away": "Tampa Bay Lightning", "kickoff": datetime(2026, 12, 25, 23, tzinfo=UTC), "models": []}]
+    notes = dimers.collect(fx, fetch, NOW, (NOW, NOW + timedelta(hours=24)))
+    assert [n.split(":")[0] for n in notes] == ["dimers.com NBA", "dimers.com NHL", "dimers.com NFL"]
+    assert "1 attached to 1 ESPN NHL" in notes[1] and "0 with a projected score" in notes[1]
+    assert fx[0]["models"][0]["probs"]["home"] == 58.8

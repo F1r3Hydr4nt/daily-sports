@@ -1,7 +1,9 @@
 {
- "generated_at": "2026-12-23T15:48:52.179336+00:00",
+ "generated_at": "2026-12-23T15:54:36.331013+00:00",
  "skipped": [
-  "dimers.com NBA: 15 games listed, 15 inside the window, 15 attached to 15 ESPN NBA fixtures",
+  "dimers.com NBA: 15 games listed, 15 inside the window, 15 attached to 15 ESPN NBA fixtures (15 with a projected score)",
+  "dimers.com NHL: 11 games listed, 0 inside the window, 0 attached to 0 ESPN NHL fixtures (0 with a projected score)",
+  "dimers.com NFL: 16 games listed, 0 inside the window, 0 attached to 0 ESPN NFL fixtures (0 with a projected score)",
   "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
   "flashscore.com: 199 football matches in the feed; 1 modelled fixtures matched, 0 have a written preview, 0 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
   "planetrugby.com: no rugby fixtures in the window, nothing to look up",
@@ -43,11 +45,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
-      "home": 51,
+      "home": 50,
       "draw": 28,
-      "away": 21
+      "away": 22
      }
     }
    ],
@@ -158,7 +160,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_atl_det",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 58.7,
       "away": 41.3
@@ -204,7 +206,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_orl_cha",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 62.8,
       "away": 37.2
@@ -250,7 +252,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_was_cle",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 27.9,
       "away": 72.1
@@ -296,7 +298,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_bos_por",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 77.5,
       "away": 22.5
@@ -342,7 +344,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_bkn_sas",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 16.6,
       "away": 83.4
@@ -388,7 +390,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_mia_chi",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 75.6,
       "away": 24.4
@@ -434,7 +436,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_nyk_uta",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 68.4,
       "away": 31.6
@@ -480,7 +482,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_phi_hou",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 33.6,
       "away": 66.4
@@ -526,7 +528,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_mem_tor",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 71.0,
       "away": 29.0
@@ -572,7 +574,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_mil_min",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 23.0,
       "away": 77.0
@@ -618,7 +620,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_nop_okc",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 58.1,
       "away": 41.9
@@ -664,7 +666,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_phx_ind",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 58.4,
       "away": 41.6
@@ -710,7 +712,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_lal_den",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 64.5,
       "away": 35.5
@@ -756,7 +758,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_sac_dal",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 28.2,
       "away": 71.8
@@ -802,7 +804,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_65_lac_gsw",
-     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "fetched_at": "2026-12-23T15:54:36.331013+00:00",
      "probs": {
       "home": 35.2,
       "away": 64.8

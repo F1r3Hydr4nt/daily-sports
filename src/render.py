@@ -8,7 +8,7 @@ from . import runs as run_log
 from .cups import is_cup
 from .gender import is_female
 from .preview import predicd_top, rugby_agree, rugby_agree_names, star
-from .score import favourite, pick_margin, predicted_score, win_gap
+from .score import _lean, favourite, pick_margin, predicted_score, win_gap
 from .venue import special as special_venue
 from .window import to_dublin
 
@@ -142,7 +142,7 @@ CONTROLS = (
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v16 (Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v17 (Dimers win % and projected scores on NBA, NHL and NFL (second model beside Odds Shark; a flag when the models favour different sides), Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
     '(solid box). Other sports are not filtered.</span></div>')
@@ -233,7 +233,8 @@ def _models_cell(f):
     for m in ms:
         label = f'{m["name"]} ({m["kind"]})'
         if m.get("probs"):
-            parts.append(_bar(label, m["probs"]) + _factors_line(f, m))
+            parts.append(_bar(label, m["probs"]) + _factors_line(f, m)
+                         + (f'<div class="muted">projected score {_pts(m["score"]["home"])} - {_pts(m["score"]["away"])}</div>' if m.get("score") else ""))
         elif m.get("score"):
             parts.append(f'<div class="model"><div class="pct">{escape(label)}: '
                          f'<strong>{_pts(m["score"]["home"])} - {_pts(m["score"]["away"])}</strong></div></div>')
@@ -246,6 +247,8 @@ def _models_cell(f):
         parts.append('<span class="muted">single source, low confidence</span>')
     if fl["model_spread"] or fl["consensus_gap"]:
         parts.append('<span class="flag">&#9873; models disagree by 5+ pp</span>')
+    elif len(ms) > 1 and {"home", "away"} <= {x for x in (_lean(m) for m in ms) if x}:
+        parts.append('<span class="flag">&#9873; models favour different sides</span>')
     return "".join(parts)
 
 

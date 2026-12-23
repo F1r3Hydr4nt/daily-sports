@@ -1,4 +1,5 @@
-"""Dimers (www.dimers.com) NBA predictions: win probability and projected final score per game (user request 2026-12-23).
+"""Dimers (www.dimers.com) NBA, NHL and NFL predictions: win probability and, when published, a projected final score per game
+(user requests 2026-12-23: NBA first, then NHL and NFL as a SECOND model beside Odds Shark).
 
 Dimers describes its picks as a machine-learning model; kind statistical-model, labelled 'Dimers'. robots.txt allows crawling.
 The pages are server-rendered: the list page `/nba/predictions` carries a JSON-LD SportsEvent per game (url, start, home/away
@@ -10,7 +11,14 @@ import re
 from datetime import datetime, timezone
 
 BASE = "https://www.dimers.com"
-LIST_URL = f"{BASE}/nba/predictions"
+SPORTS = ("nba", "nhl", "nfl")
+
+
+def list_url(sport: str) -> str:
+    return f"{BASE}/{sport}/predictions"
+
+
+LIST_URL = list_url("nba")
 LD = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
 SCORE_BOX = re.compile(r'Predicted score</span>.*?<b class="match-scoreboard__score">(\d+)</b>.*?<b class="match-scoreboard__score">(\d+)</b>', re.S)
 TEAMS = re.compile(r'class="match-scoreboard__team">.*?<strong>([^<]+)</strong>', re.S)
@@ -46,21 +54,23 @@ def parse_list(html: str) -> list:
 
 
 def parse_game(html: str, home: str, away: str):
-    """{home_score, away_score, home_pct, away_pct} for one game page, or None unless the score AND both win % were found.
-    `home`/`away` are the nicknames from the list page; the scoreboard lists the AWAY team first."""
+    """{home_pct, away_pct, home_score, away_score} for one game page, or None unless both win % were found in the moneyline section.
+    `home`/`away` are the nicknames from the list page. The score is None when Dimers has not published one yet (the 'Predicted score'
+    box appears only a day or so before the game; far-off NHL/NFL games show 'vs.'). The scoreboard lists the AWAY team first."""
     html = html or ""
-    sc, names = SCORE_BOX.search(html), TEAMS.findall(html)
     ml = MONEYLINE.search(html)
-    if not sc or len(names) < 2 or not ml:
+    if not ml:
         return None
-    by_name = {names[0].strip(): int(sc.group(1)), names[1].strip(): int(sc.group(2))}
     pct = {n.strip(): float(v) for v, n in METER.findall(ml.group(0))}
-    if home not in by_name or away not in by_name or home not in pct or away not in pct:
+    if home not in pct or away not in pct or not 0 <= pct[home] <= 100 or not 0 <= pct[away] <= 100:
         return None
-    hs, as_ = by_name[home], by_name[away]
-    if not (hs or as_) or not 0 <= pct[home] <= 100 or not 0 <= pct[away] <= 100:
-        return None
-    return {"home_score": hs, "away_score": as_, "home_pct": pct[home], "away_pct": pct[away]}
+    out = {"home_pct": pct[home], "away_pct": pct[away], "home_score": None, "away_score": None}
+    sc, names = SCORE_BOX.search(html), TEAMS.findall(html)
+    if sc and len(names) >= 2:
+        by_name = {names[0].strip(): int(sc.group(1)), names[1].strip(): int(sc.group(2))}
+        if home in by_name and away in by_name and (by_name[home] or by_name[away]):
+            out["home_score"], out["away_score"] = by_name[home], by_name[away]
+    return out
 
 
 def _same(espn_name: str, nick: str) -> bool:
@@ -68,11 +78,12 @@ def _same(espn_name: str, nick: str) -> bool:
     return bool(n) and (e == n or e.endswith(" " + n))
 
 
-def attach(fixtures: list, games: list, fetched_at) -> int:
-    """Attach a Dimers model to NBA fixtures whose home and away nicknames match (and kick-off within 6 h). Returns the count."""
+def attach(fixtures: list, games: list, fetched_at, sport: str = "nba") -> int:
+    """Attach a Dimers model to `sport` fixtures whose home and away nicknames match (and kick-off within 6 h). Returns the count.
+    The model carries win probabilities, plus a projected score when Dimers published one."""
     n = 0
     for f in fixtures:
-        if f.get("sport") != "nba" or any(m.get("name") == "Dimers" for m in f.get("models", [])):
+        if f.get("sport") != sport or any(m.get("name") == "Dimers" for m in f.get("models", [])):
             continue
         for g in games:
             if not g.get("result") or not (_same(f["home"], g["home"]) and _same(f["away"], g["away"])):
@@ -80,35 +91,40 @@ def attach(fixtures: list, games: list, fetched_at) -> int:
             if abs((g["start"] - f["kickoff"]).total_seconds()) > 6 * 3600:
                 continue
             r = g["result"]
-            f.setdefault("models", []).append({
-                "name": "Dimers", "kind": "statistical-model", "source": "dimers.com", "url": g["url"], "fetched_at": fetched_at,
-                "probs": {"home": r["home_pct"], "away": r["away_pct"]},
-                "score": {"home": r["home_score"], "away": r["away_score"]}})
+            model = {"name": "Dimers", "kind": "statistical-model", "source": "dimers.com", "url": g["url"], "fetched_at": fetched_at,
+                     "probs": {"home": r["home_pct"], "away": r["away_pct"]}}
+            if r.get("home_score") is not None and r.get("away_score") is not None:
+                model["score"] = {"home": r["home_score"], "away": r["away_score"]}
+            f.setdefault("models", []).append(model)
             n += 1
             break
     return n
 
 
-def collect(fixtures: list, fetch, fetched_at, window) -> list:
-    """Read the list page, then the game page of every game that starts inside the window and has an NBA fixture. fetch(url) -> (code, body).
+def collect(fixtures: list, fetch, fetched_at, window, sports=SPORTS) -> list:
+    """For each sport: read the list page, then the game page of every game that starts inside the window. fetch(url) -> (code, body).
     Never raises; returns notes for the run's skipped list."""
     notes = []
-    try:
-        code, body = fetch(LIST_URL)
-        if code != 200 or not body:
-            return [f"dimers.com NBA: HTTP {code or 'no response'}, no NBA model"]
-        games = parse_list(body)
-        now, end = window
-        todo = [g for g in games if now <= g["start"] < end]
-        bad = 0
-        for g in todo:
-            code, page = fetch(g["url"])
-            g["result"] = parse_game(page, g["home"], g["away"]) if code == 200 and page else None
-            bad += g["result"] is None
-        n = attach(fixtures, todo, fetched_at)
-        nba = sum(1 for f in fixtures if f.get("sport") == "nba")
-        notes.append(f"dimers.com NBA: {len(games)} games listed, {len(todo)} inside the window, {n} attached to {nba} ESPN NBA fixtures"
-                     + (f"; {bad} game pages unreadable (layout change?)" if bad else ""))
-    except Exception as exc:  # a layout change must never stop the daily run
-        notes.append(f"dimers.com NBA: failed ({type(exc).__name__}: {exc}), no NBA model")
+    now, end = window
+    for sport in sports:
+        label = sport.upper()
+        try:
+            code, body = fetch(list_url(sport))
+            if code != 200 or not body:
+                notes.append(f"dimers.com {label}: HTTP {code or 'no response'}, no Dimers {label} model")
+                continue
+            games = parse_list(body)
+            todo = [g for g in games if now <= g["start"] < end]
+            bad = 0
+            for g in todo:
+                code, page = fetch(g["url"])
+                g["result"] = parse_game(page, g["home"], g["away"]) if code == 200 and page else None
+                bad += g["result"] is None
+            n = attach(fixtures, todo, fetched_at, sport)
+            have = sum(1 for f in fixtures if f.get("sport") == sport)
+            scores = sum(1 for g in todo if g.get("result") and g["result"].get("home_score") is not None)
+            notes.append(f"dimers.com {label}: {len(games)} games listed, {len(todo)} inside the window, {n} attached to {have} ESPN {label} fixtures"
+                         f" ({scores} with a projected score)" + (f"; {bad} game pages unreadable (layout change?)" if bad else ""))
+        except Exception as exc:  # a layout change must never stop the daily run
+            notes.append(f"dimers.com {label}: failed ({type(exc).__name__}: {exc}), no Dimers {label} model")
     return notes

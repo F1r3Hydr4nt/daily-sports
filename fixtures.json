@@ -1,6 +1,7 @@
 {
- "generated_at": "2026-12-23T13:33:42.740926+00:00",
+ "generated_at": "2026-12-23T15:48:52.179336+00:00",
  "skipped": [
+  "dimers.com NBA: 15 games listed, 15 inside the window, 15 attached to 15 ESPN NBA fixtures",
   "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
   "flashscore.com: 199 football matches in the feed; 1 modelled fixtures matched, 0 have a written preview, 0 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
   "planetrugby.com: no rugby fixtures in the window, nothing to look up",
@@ -23,7 +24,7 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "status": "scheduled",
+   "status": "live",
    "models": []
   },
   {
@@ -42,11 +43,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-23T13:33:42.740926+00:00",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
      "probs": {
-      "home": 48,
-      "draw": 29,
-      "away": 23
+      "home": 51,
+      "draw": 28,
+      "away": 21
      }
     }
    ],
@@ -130,6 +131,18 @@
    "models": []
   },
   {
+   "sport": "football",
+   "competition": "UAE Pro League",
+   "home": "Sharjah",
+   "away": "Al Ain",
+   "kickoff": "2026-12-24T15:35:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
    "sport": "nba",
    "competition": "NBA",
    "home": "Atlanta Hawks",
@@ -139,7 +152,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_atl_det",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 58.7,
+      "away": 41.3
+     },
+     "score": {
+      "home": 111,
+      "away": 109
+     }
+    }
+   ],
    "venue": {
     "name": "State Farm Arena",
     "city": "Atlanta"
@@ -169,7 +198,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_orl_cha",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 62.8,
+      "away": 37.2
+     },
+     "score": {
+      "home": 106,
+      "away": 102
+     }
+    }
+   ],
    "venue": {
     "name": "Kia Center",
     "city": "Orlando"
@@ -199,7 +244,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_was_cle",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 27.9,
+      "away": 72.1
+     },
+     "score": {
+      "home": 110,
+      "away": 117
+     }
+    }
+   ],
    "venue": {
     "name": "Capital One Arena",
     "city": "Washington"
@@ -229,7 +290,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_bos_por",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 77.5,
+      "away": 22.5
+     },
+     "score": {
+      "home": 113,
+      "away": 104
+     }
+    }
+   ],
    "venue": {
     "name": "TD Garden",
     "city": "Boston"
@@ -259,7 +336,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_bkn_sas",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 16.6,
+      "away": 83.4
+     },
+     "score": {
+      "home": 102,
+      "away": 114
+     }
+    }
+   ],
    "venue": {
     "name": "Barclays Center",
     "city": "Brooklyn"
@@ -289,7 +382,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_mia_chi",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 75.6,
+      "away": 24.4
+     },
+     "score": {
+      "home": 122,
+      "away": 114
+     }
+    }
+   ],
    "venue": {
     "name": "Kaseya Center",
     "city": "Miami"
@@ -319,7 +428,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_nyk_uta",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 68.4,
+      "away": 31.6
+     },
+     "score": {
+      "home": 115,
+      "away": 109
+     }
+    }
+   ],
    "venue": {
     "name": "Madison Square Garden",
     "city": "New York"
@@ -349,7 +474,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_phi_hou",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 33.6,
+      "away": 66.4
+     },
+     "score": {
+      "home": 109,
+      "away": 114
+     }
+    }
+   ],
    "venue": {
     "name": "Xfinity Mobile Arena",
     "city": "Philadelphia"
@@ -379,7 +520,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_mem_tor",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 71.0,
+      "away": 29.0
+     },
+     "score": {
+      "home": 112,
+      "away": 106
+     }
+    }
+   ],
    "venue": {
     "name": "FedExForum",
     "city": "Memphis"
@@ -409,7 +566,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_mil_min",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 23.0,
+      "away": 77.0
+     },
+     "score": {
+      "home": 110,
+      "away": 119
+     }
+    }
+   ],
    "venue": {
     "name": "Fiserv Forum",
     "city": "Milwaukee"
@@ -439,7 +612,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_nop_okc",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 58.1,
+      "away": 41.9
+     },
+     "score": {
+      "home": 115,
+      "away": 113
+     }
+    }
+   ],
    "venue": {
     "name": "Smoothie King Center",
     "city": "New Orleans"
@@ -469,7 +658,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_phx_ind",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 58.4,
+      "away": 41.6
+     },
+     "score": {
+      "home": 114,
+      "away": 112
+     }
+    }
+   ],
    "venue": {
     "name": "Mortgage Matchup Center",
     "city": "Phoenix"
@@ -499,7 +704,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_lal_den",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 64.5,
+      "away": 35.5
+     },
+     "score": {
+      "home": 118,
+      "away": 114
+     }
+    }
+   ],
    "venue": {
     "name": "crypto.com Arena",
     "city": "Los Angeles"
@@ -529,7 +750,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_sac_dal",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 28.2,
+      "away": 71.8
+     },
+     "score": {
+      "home": 111,
+      "away": 117
+     }
+    }
+   ],
    "venue": {
     "name": "Golden 1 Center",
     "city": "Sacramento"
@@ -559,7 +796,23 @@
    "sources": [
     "https://www.espn.com/nba/schedule/_/date/20261223"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_65_lac_gsw",
+     "fetched_at": "2026-12-23T15:48:52.179336+00:00",
+     "probs": {
+      "home": 35.2,
+      "away": 64.8
+     },
+     "score": {
+      "home": 111,
+      "away": 116
+     }
+    }
+   ],
    "venue": {
     "name": "Intuit Dome",
     "city": "Inglewood"

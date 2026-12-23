@@ -8,7 +8,7 @@ import sys
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
-from . import covers, espn, flashscore, footballontv, planetrugby, predicd, rugby4cast, setprob, standings, vibrez
+from . import covers, dimers, espn, flashscore, footballontv, planetrugby, predicd, rugby4cast, setprob, standings, vibrez
 from .football import align, merge, one_team_match, teams_match
 
 DUB = ZoneInfo("Europe/Dublin")
@@ -192,6 +192,8 @@ def collect(now: datetime) -> dict:
             picks[league] = covers.parse(page)
     skipped += attach_covers(us, picks, utc_now)
     fixtures += us
+    # Dimers: NBA win probability + projected score (machine-learning model, user request 2026-12-23); never reads bookmaker lines
+    skipped += dimers.collect(fixtures, lambda u: curl(u, follow=True), utc_now, window)
 
     for d in days:
         for name, fn, path in (("tennis", espn.tennis, f"tennis/scoreboard/_/date/{d}"),

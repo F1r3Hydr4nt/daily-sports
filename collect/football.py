@@ -92,8 +92,8 @@ def _model(p, fetched_at=None):
             "url": "https://www.predicd.com/en/football/", "fetched_at": fetched_at, "probs": p["probs"]}
 
 
-def merge(listings: list, preds: list, now, fetched_at=None) -> list:
-    end = now + timedelta(hours=24)
+def merge(listings: list, preds: list, now, fetched_at=None, hours: int = 24) -> list:
+    end = now + timedelta(hours=hours)
     fetched_at = fetched_at or now
     out, used = [], set()
     seen, uniq = set(), []

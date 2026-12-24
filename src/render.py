@@ -445,7 +445,19 @@ def runs_html(runs, now):
     return '<p class="sub runs" role="status">Scheduled runs today: ' + " &middot; ".join(bits) + "</p>"
 
 
-def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
+def render(fixtures, now, skipped, errors=(), hidden=0, runs=None, hours=24, title=None, show_all=False) -> str:
+    """show_all=True (special previews): every margin filter starts at 0, so every modelled row is visible until the reader raises one."""
+    global DEFAULT_MIN
+    saved = DEFAULT_MIN
+    if show_all:
+        DEFAULT_MIN = {k: 0.0 for k in saved}
+    try:
+        return _render(fixtures, now, skipped, errors, hidden, runs, hours, title)
+    finally:
+        DEFAULT_MIN = saved
+
+
+def _render(fixtures, now, skipped, errors=(), hidden=0, runs=None, hours=24, title=None) -> str:
     now = to_dublin(now)
     by_sport = {}
     for f in fixtures:
@@ -455,8 +467,8 @@ def render(fixtures, now, skipped, errors=(), hidden=0, runs=None) -> str:
     flagcss = flag_css(competition_codes(x.get("competition") for x in fixtures if x.get("sport") == "football"))
     out = [f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-           f'<title>Daily Sports Research</title><style>{CSS}{flagcss}</style></head><body><div class="wrap">'
-           f'<h1>Daily sports research</h1><p class="sub">Next 24 hours from {now:%a %d %b %Y %H:%M} '
+           f'<title>{escape(title or "Daily Sports Research")}</title><style>{CSS}{flagcss}</style></head><body><div class="wrap">'
+           f'<h1>{escape(title or "Daily sports research")}</h1><p class="sub">Next {hours} hours from {now:%a %d %b %Y %H:%M} '
            f'(Europe/Dublin): {len(fixtures)} fixtures across {len(order)} sports. Free model predictions only, '
            f'no bookmaker odds. All times are Irish time.</p>']
     out.append(runs_html(runs, now))

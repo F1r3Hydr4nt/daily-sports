@@ -17,12 +17,12 @@ class Window:
     end: datetime
 
     @classmethod
-    def from_now(cls, now: datetime) -> "Window":
+    def from_now(cls, now: datetime, hours: int = 24) -> "Window":
         if now.tzinfo is None:
             raise ValueError("now must be timezone-aware")
         now = to_dublin(now)
-        # Add 24 elapsed hours in UTC so DST changes don't skew the window.
-        end = (now.astimezone(ZoneInfo("UTC")) + timedelta(hours=24)).astimezone(DUBLIN)
+        # Add `hours` elapsed hours in UTC so DST changes don't skew the window (24 for the daily page; 72 for a special preview).
+        end = (now.astimezone(ZoneInfo("UTC")) + timedelta(hours=hours)).astimezone(DUBLIN)
         return cls(now, end)
 
     def contains(self, dt: datetime) -> bool:

@@ -153,11 +153,11 @@ def attach_flashscore(fixtures: list, feed: list, fetch, fetched_at, workers: in
     return stats, raw
 
 
-def collect(now: datetime) -> dict:
+def collect(now: datetime, hours: int = 24) -> dict:
     now = now.astimezone(DUB)
     utc_now = now.astimezone(timezone.utc)
-    window = (utc_now, utc_now + timedelta(hours=24))
-    days = [(now + timedelta(days=d)).strftime("%Y%m%d") for d in (0, 1)]
+    window = (utc_now, utc_now + timedelta(hours=hours))
+    days = [(now + timedelta(days=d)).strftime("%Y%m%d") for d in range(-(-hours // 24) + 1)]   # 24 h -> today and tomorrow (as always); 72 h -> days 0..3
     skipped, fixtures = [], []
 
     fotv = get("https://www.live-footballontv.com/", skipped)
@@ -169,7 +169,7 @@ def collect(now: datetime) -> dict:
         note = predicd_note(offset)
         if note:
             skipped.append(note)
-    fixtures += merge(listings, preds, now, fetched_at=utc_now)
+    fixtures += merge(listings, preds, now, fetched_at=utc_now, hours=hours)
 
     us = []
     for path, (sport, label) in espn.TEAM_LEAGUES.items():
@@ -240,7 +240,7 @@ def collect(now: datetime) -> dict:
 
     # Flashscore: day feed (today and tomorrow) -> previews + the writer's chosen market for modelled football fixtures
     feed, fs_fail = [], 0
-    for day in (0, 1):
+    for day in range(len(days)):
         code, body = curl(flashscore.FEED.format(day=day), {"x-fsign": flashscore.FSIGN})
         if code == 200 and body:
             feed += flashscore.parse_feed(body)
@@ -283,7 +283,8 @@ def _json(o):
 
 
 if __name__ == "__main__":
-    data = collect(datetime.now(DUB))
+    hrs = int(sys.argv[sys.argv.index("--hours") + 1]) if "--hours" in sys.argv else 24   # special previews: --hours 72
+    data = collect(datetime.now(DUB), hrs)
     raw = data.pop("previews_raw", {})
     rugby_raw = data.pop("rugby_raw", {})
     vibrez_raw = data.pop("vibrez_raw", {})

@@ -1,0 +1,127 @@
+{
+ "generated_at": "2026-12-24T09:06:15.506595+00:00",
+ "skipped": [
+  "dimers.com NBA: 5 games listed, 0 inside the window, 0 attached to 0 ESPN NBA fixtures (0 with a projected score)",
+  "dimers.com NHL: 11 games listed, 0 inside the window, 0 attached to 0 ESPN NHL fixtures (0 with a projected score)",
+  "dimers.com NFL: 16 games listed, 1 inside the window, 1 attached to 1 ESPN NFL fixtures (1 with a projected score)",
+  "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
+  "flashscore.com: 162 football matches in the feed; 0 modelled fixtures matched, 0 have a written preview, 0 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "planetrugby.com: no rugby fixtures in the window, nothing to look up",
+  "league tables: 0 football fixtures carry a Predicd league place for at least one team",
+  "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
+  "darts: no collector yet, not covered in this run",
+  "snooker: no collector yet, not covered in this run",
+  "boxing: no collector yet, not covered in this run",
+  "GAA: no collector yet, not covered in this run",
+  "horse and greyhound racing: no collector yet, not covered in this run",
+  "esports: no collector yet, not covered in this run"
+ ],
+ "fixtures": [
+  {
+   "sport": "football",
+   "competition": "UAE Pro League",
+   "home": "Sharjah",
+   "away": "Al Ain",
+   "kickoff": "2026-12-24T15:35:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Philadelphia Eagles",
+   "away": "Houston Texans",
+   "kickoff": "2026-12-25T01:15:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261224"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-24T09:06:15.506595+00:00",
+     "score": {
+      "home": 17.28,
+      "away": 17.47
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_phi_hou",
+     "fetched_at": "2026-12-24T09:06:15.506595+00:00",
+     "probs": {
+      "home": 26.7,
+      "away": 73.3
+     },
+     "score": {
+      "home": 13,
+      "away": 20
+     }
+    }
+   ],
+   "venue": {
+    "name": "Lincoln Financial Field",
+    "city": "Philadelphia",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 9,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Tulane Green Wave",
+   "away": "Wyoming Cowboys",
+   "kickoff": "2026-12-24T19:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261224"
+   ],
+   "models": [],
+   "venue": {
+    "name": "University Stadium (NM)",
+    "city": "Albuquerque",
+    "country": "USA"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "UNLV Rebels",
+   "away": "San Diego State Aztecs",
+   "kickoff": "2026-12-25T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261224"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Clarence T.C. Ching Athletics Complex",
+    "city": "Honolulu",
+    "country": "USA"
+   },
+   "neutral": true
+  }
+ ]
+}

@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-24T13:33:44.376665+00:00",
+ "generated_at": "2026-12-25T09:06:14.219156+00:00",
  "skipped": [
-  "dimers.com NBA: 5 games listed, 0 inside the window, 0 attached to 0 ESPN NBA fixtures (0 with a projected score)",
+  "dimers.com NBA: 5 games listed, 5 inside the window, 5 attached to 5 ESPN NBA fixtures (5 with a projected score)",
   "dimers.com NHL: 11 games listed, 0 inside the window, 0 attached to 0 ESPN NHL fixtures (0 with a projected score)",
-  "dimers.com NFL: 16 games listed, 1 inside the window, 1 attached to 1 ESPN NFL fixtures (1 with a projected score)",
+  "dimers.com NFL: 16 games listed, 3 inside the window, 3 attached to 3 ESPN NFL fixtures (3 with a projected score)",
   "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
-  "flashscore.com: 162 football matches in the feed; 0 modelled fixtures matched, 0 have a written preview, 0 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "flashscore.com: 412 football matches in the feed; 1 modelled fixtures matched, 1 have a written preview, 0 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
   "planetrugby.com: no rugby fixtures in the window, nothing to look up",
-  "league tables: 0 football fixtures carry a Predicd league place for at least one team",
+  "league tables: 1 football fixtures carry a Predicd league place for at least one team",
   "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
   "darts: no collector yet, not covered in this run",
   "snooker: no collector yet, not covered in this run",
@@ -17,18 +17,6 @@
   "esports: no collector yet, not covered in this run"
  ],
  "fixtures": [
-  {
-   "sport": "football",
-   "competition": "UAE Pro League",
-   "home": "Sharjah",
-   "away": "Al Ain",
-   "kickoff": "2026-12-24T15:35:00+00:00",
-   "sources": [
-    "https://www.live-footballontv.com/"
-   ],
-   "status": "scheduled",
-   "models": []
-  },
   {
    "sport": "football",
    "competition": "UAE Pro League",
@@ -42,14 +30,83 @@
    "models": []
   },
   {
+   "sport": "football",
+   "competition": "UAE Pro League",
+   "home": "Shabab Al Ahli",
+   "away": "Al Wahda",
+   "kickoff": "2026-12-25T15:35:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Men",
+   "home": "Western Sydney Wanderers",
+   "away": "Newcastle Jets",
+   "kickoff": "2026-12-26T08:40:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 3,
+    "away": 11
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "probs": {
+      "home": 52,
+      "draw": 26,
+      "away": 22
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GfWwGOGE",
+    "url": "https://www.flashscore.com/match/GfWwGOGE/",
+    "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+    "author": "",
+    "home": "WS Wanderers",
+    "away": "Newcastle Jets",
+    "synopsis": "AI stats preview with no writer's pick. Wanderers' attack against Jets' weak defence and long winless run favour the hosts; the Jets won the last two meetings, including 2-1 at home last season.",
+    "strengths": {
+     "home": "Third on 14 points after eight games (W4 D2 L2, 15-12); won 3-0 at Brisbane Roar last time; best in the league for shots on target (6.4 a game) and xG 2.02 a game; Brandon Borrello has five goals in seven games; Anthony Pantazopoulos out with a hamstring injury.",
+     "away": "11th on three points after six games with six goals scored and 11 conceded; six without a win (last: 1-1 at Adelaide United); xG conceded 1.88 a game; Nikos Vergos and Xavier Bertoncello have two goals each."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "A-League Men",
+     "short": "ALM",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "A-League Men",
+     "short": "ALM",
+     "labelled": false
+    }
+   }
+  },
+  {
    "sport": "nfl",
    "competition": "NFL",
-   "home": "Philadelphia Eagles",
-   "away": "Houston Texans",
-   "kickoff": "2026-12-25T01:15:00+00:00",
+   "home": "Chicago Bears",
+   "away": "Green Bay Packers",
+   "kickoff": "2026-12-25T18:00:00+00:00",
    "status": "scheduled",
    "sources": [
-    "https://www.espn.com/nfl/schedule/_/date/20261224"
+    "https://www.espn.com/nfl/schedule/_/date/20261225"
    ],
    "models": [
     {
@@ -57,42 +114,100 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-24T13:33:44.376665+00:00",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
      "score": {
-      "home": 17.28,
-      "away": 17.47
+      "home": 24.59,
+      "away": 23.42
      }
     },
     {
      "name": "Dimers",
      "kind": "statistical-model",
      "source": "dimers.com",
-     "url": "https://www.dimers.com/nfl/predictions/2026_16_phi_hou",
-     "fetched_at": "2026-12-24T13:33:44.376665+00:00",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_chi_gb",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
      "probs": {
-      "home": 26.7,
-      "away": 73.3
+      "home": 63.5,
+      "away": 36.5
      },
      "score": {
-      "home": 13,
-      "away": 20
+      "home": 26,
+      "away": 22
      }
     }
    ],
    "venue": {
-    "name": "Lincoln Financial Field",
-    "city": "Philadelphia",
+    "name": "Soldier Field",
+    "city": "Chicago",
     "country": "USA"
    },
    "table": {
     "home": {
-     "pos": 16,
+     "pos": 2,
      "league": "National Football Conference playoff seed",
      "short": "seed",
      "labelled": true
     },
     "away": {
      "pos": 9,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Denver Broncos",
+   "away": "Buffalo Bills",
+   "kickoff": "2026-12-25T21:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261225"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "score": {
+      "home": 24.35,
+      "away": 25.28
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_den_buf",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "probs": {
+      "home": 35.8,
+      "away": 64.2
+     },
+     "score": {
+      "home": 24,
+      "away": 28
+     }
+    }
+   ],
+   "venue": {
+    "name": "Empower Field at Mile High",
+    "city": "Denver",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 1,
      "league": "American Football Conference playoff seed",
      "short": "seed",
      "labelled": true
@@ -100,40 +215,292 @@
    }
   },
   {
-   "sport": "ncaa",
-   "competition": "NCAA Football",
-   "home": "Tulane Green Wave",
-   "away": "Wyoming Cowboys",
-   "kickoff": "2026-12-24T19:30:00+00:00",
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Seattle Seahawks",
+   "away": "Los Angeles Rams",
+   "kickoff": "2026-12-26T01:15:00+00:00",
    "status": "scheduled",
    "sources": [
-    "https://www.espn.com/college-football/schedule/_/date/20261224"
+    "https://www.espn.com/nfl/schedule/_/date/20261225"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "score": {
+      "home": 19.52,
+      "away": 19.75
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_sea_la",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "probs": {
+      "home": 62.3,
+      "away": 37.7
+     },
+     "score": {
+      "home": 22,
+      "away": 18
+     }
+    }
+   ],
    "venue": {
-    "name": "University Stadium (NM)",
-    "city": "Albuquerque",
+    "name": "Lumen Field",
+    "city": "Seattle",
     "country": "USA"
    },
-   "neutral": true
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
   },
   {
-   "sport": "ncaa",
-   "competition": "NCAA Football",
-   "home": "UNLV Rebels",
-   "away": "San Diego State Aztecs",
-   "kickoff": "2026-12-25T00:00:00+00:00",
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "New York Knicks",
+   "away": "San Antonio Spurs",
+   "kickoff": "2026-12-25T17:00:00+00:00",
    "status": "scheduled",
    "sources": [
-    "https://www.espn.com/college-football/schedule/_/date/20261224"
+    "https://www.espn.com/nba/schedule/_/date/20261225"
    ],
-   "models": [],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_67_nyk_sas",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "probs": {
+      "home": 29.4,
+      "away": 70.6
+     },
+     "score": {
+      "home": 104,
+      "away": 110
+     }
+    }
+   ],
    "venue": {
-    "name": "Clarence T.C. Ching Athletics Complex",
-    "city": "Honolulu",
-    "country": "USA"
+    "name": "Madison Square Garden",
+    "city": "New York"
    },
-   "neutral": true
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 1,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Boston Celtics",
+   "away": "Miami Heat",
+   "kickoff": "2026-12-25T19:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261225"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_67_bos_mia",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "probs": {
+      "home": 68.6,
+      "away": 31.4
+     },
+     "score": {
+      "home": 116,
+      "away": 111
+     }
+    }
+   ],
+   "venue": {
+    "name": "TD Garden",
+    "city": "Boston"
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 2,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Los Angeles Lakers",
+   "away": "Philadelphia 76ers",
+   "kickoff": "2026-12-25T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261225"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_67_lal_phi",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "probs": {
+      "home": 45.5,
+      "away": 54.5
+     },
+     "score": {
+      "home": 109,
+      "away": 111
+     }
+    }
+   ],
+   "venue": {
+    "name": "crypto.com Arena",
+    "city": "Los Angeles"
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 3,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Minnesota Timberwolves",
+   "away": "Oklahoma City Thunder",
+   "kickoff": "2026-12-26T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261225"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_67_min_okc",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "probs": {
+      "home": 69.4,
+      "away": 30.6
+     },
+     "score": {
+      "home": 115,
+      "away": 109
+     }
+    }
+   ],
+   "venue": {
+    "name": "Target Center",
+    "city": "Minneapolis"
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 9,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Golden State Warriors",
+   "away": "Denver Nuggets",
+   "kickoff": "2026-12-26T03:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261225"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_67_gsw_den",
+     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "probs": {
+      "home": 32.8,
+      "away": 67.2
+     },
+     "score": {
+      "home": 114,
+      "away": 119
+     }
+    }
+   ],
+   "venue": {
+    "name": "Chase Center",
+    "city": "San Francisco"
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 7,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-25T09:06:14.219156+00:00",
+ "generated_at": "2026-12-25T13:34:40.906559+00:00",
  "skipped": [
   "dimers.com NBA: 5 games listed, 5 inside the window, 5 attached to 5 ESPN NBA fixtures (5 with a projected score)",
   "dimers.com NHL: 11 games listed, 0 inside the window, 0 attached to 0 ESPN NHL fixtures (0 with a projected score)",
   "dimers.com NFL: 16 games listed, 3 inside the window, 3 attached to 3 ESPN NFL fixtures (3 with a projected score)",
   "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
-  "flashscore.com: 412 football matches in the feed; 1 modelled fixtures matched, 1 have a written preview, 0 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "flashscore.com: 411 football matches in the feed; 5 modelled fixtures matched, 5 have a written preview, 1 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
   "planetrugby.com: no rugby fixtures in the window, nothing to look up",
-  "league tables: 1 football fixtures carry a Predicd league place for at least one team",
+  "league tables: 5 football fixtures carry a Predicd league place for at least one team",
   "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
   "darts: no collector yet, not covered in this run",
   "snooker: no collector yet, not covered in this run",
@@ -26,7 +26,7 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "status": "scheduled",
+   "status": "live",
    "models": []
   },
   {
@@ -61,11 +61,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 52,
-      "draw": 26,
-      "away": 22
+      "draw": 27,
+      "away": 21
      }
     }
    ],
@@ -73,7 +73,7 @@
     "source": "flashscore.com",
     "match_id": "GfWwGOGE",
     "url": "https://www.flashscore.com/match/GfWwGOGE/",
-    "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+    "fetched_at": "2026-12-25T13:34:40.906559+00:00",
     "author": "",
     "home": "WS Wanderers",
     "away": "Newcastle Jets",
@@ -99,6 +99,300 @@
    }
   },
   {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Barry Town United",
+   "away": "Penybont",
+   "kickoff": "2026-12-26T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Belgian Jupiler Pro League",
+   "home": "Club Brugge",
+   "away": "Sporting de Charleroi",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 2,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
+     "probs": {
+      "home": 66,
+      "draw": 20,
+      "away": 14
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "byV0ADwf",
+    "url": "https://www.flashscore.com/match/byV0ADwf/",
+    "fetched_at": "2026-12-25T13:34:40.906559+00:00",
+    "author": "",
+    "home": "Club Brugge KV",
+    "away": "Charleroi",
+    "synopsis": "AI stats preview with no writer's pick (its betting figures are bookmaker-implied and ignored). Club Brugge are unbeaten in 11 meetings with Charleroi (four wins and a draw in the last five) and lead the league on xG (2.37 a game); Charleroi are winless in four. Brugge's recent defence has been looser (1.6 conceded a game against 1.1 for the season).",
+    "strengths": {
+     "home": "Second on 35 points after 15 games (W11 D2 L2, 37-16); unbeaten in seven at home; drew 2-2 at Union SG last time; Nicolo Tresoldi leads the league with 11 goals; Mamadou Diakhon out.",
+     "away": "Fifth on 29 points (W9 D2 L4, 30-21); one win in the last five and four without a win; lost 2-3 at home to Genk; Freddy Mbemba has six goals; Mardochee Nzita out, Antoine Bernier a doubt."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Belgian Jupiler Pro League",
+     "short": "BJPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Belgian Jupiler Pro League",
+     "short": "BJPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Bolton Wanderers",
+   "away": "Burnley",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 13,
+    "away": 23
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
+     "probs": {
+      "home": 39,
+      "draw": 28,
+      "away": 33
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GCq3Pjvo",
+    "url": "https://www.flashscore.com/match/GCq3Pjvo/",
+    "fetched_at": "2026-12-25T13:34:40.906559+00:00",
+    "author": "",
+    "home": "Bolton",
+    "away": "Burnley",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Bolton are in better recent form (four wins in five) than bottom-three Burnley, who have drawn 11 league games and have the second-worst xG conceded (1.93 a game). The sides meet for the first time since February 2016.",
+    "strengths": {
+     "home": "13th on 30 points after 22 games (W9 D3 L10, 34-40); four wins in the last five; lost 2-3 at Watford last time; Ruben Rodrigues has six goals; Sam Dalby, Akin Famewo and John McAtee out.",
+     "away": "23rd on 17 points (W2 D11 L9, 30-43); four without a win, last a 3-3 draw with Stoke; Largie Ramazani has six goals; Kyle Walker out, Hjalmar Ekdal a doubt."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 23,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Sheffield United",
+   "away": "Middlesbrough",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 10,
+    "away": 1
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
+     "probs": {
+      "home": 28,
+      "draw": 28,
+      "away": 44
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "WMEUaXFc",
+    "url": "https://www.flashscore.com/match/WMEUaXFc/",
+    "fetched_at": "2026-12-25T13:34:40.906559+00:00",
+    "author": "",
+    "home": "Sheffield Utd",
+    "away": "Middlesbrough",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Leaders Middlesbrough have won the last two meetings (four of the last five) and have the better underlying numbers, but are without top scorer Lankshear. Sheffield United have not lost at home in seven.",
+    "strengths": {
+     "home": "10th on 32 points after 22 games (33-26); unbeaten in seven at home; lost 0-2 at West Brom last time; Patrick Bamford has seven goals; Femi Seriki out, Tahith Chong a doubt.",
+     "away": "Lead the Championship on 45 points (41-24); unbeaten in four, beat Portsmouth 1-0 last time; xG 1.96 and xG conceded 0.92 a game; top scorer Will Lankshear (16 goals) out with a thigh injury."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Aldershot Town",
+   "away": "Woking",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Eastleigh",
+   "away": "Worthing",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 7,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
+     "probs": {
+      "home": 43,
+      "draw": 29,
+      "away": 28
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "trVrmRq2",
+    "url": "https://www.flashscore.com/match/trVrmRq2/",
+    "fetched_at": "2026-12-25T13:34:40.906559+00:00",
+    "author": "Tom\u00e1\u0161 Vlas\u00e1k",
+    "home": "Aston Villa",
+    "away": "Leeds",
+    "pick": {
+     "market": "Both teams to score",
+     "selection": "",
+     "covers": null,
+     "text": "The recent flurry of Premier League and Champions League goals at Aston Villa Park makes both teams to score an intriguing option despite these sides\u2019 recent clean sheets."
+    },
+    "synopsis": "Writer preview. Villa are unbeaten in seven league meetings with Leeds (W4 D3) but have the longest current Boxing Day losing run in the top four tiers (four). The writer's angle is both teams to score, citing six of Villa's last seven home games, though Leeds' games often stay under 2.5 goals. No outcome pick, so no STAR.",
+    "strengths": {
+     "home": "Seventh after a 2-0 win over Chelsea (second straight clean-sheet win); six unbeaten at Villa Park (W2 D4); lost their last four Boxing Day games; Alysson and Calvert-Lewin in form; Joao Gomes suspended.",
+     "away": "Have conceded in the opening 15 minutes in no game this season; ten of their league games had under 2.5 goals; Ethan Ampadu suspended."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Trefelin BGC",
+   "away": "Briton Ferry",
+   "kickoff": "2026-12-26T12:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League South",
+   "home": "Ebbsfleet United",
+   "away": "Dagenham & Redbridge",
+   "kickoff": "2026-12-26T13:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
    "sport": "nfl",
    "competition": "NFL",
    "home": "Chicago Bears",
@@ -114,7 +408,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "score": {
       "home": 24.59,
       "away": 23.42
@@ -125,7 +419,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_chi_gb",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 63.5,
       "away": 36.5
@@ -172,7 +466,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "score": {
       "home": 24.35,
       "away": 25.28
@@ -183,7 +477,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_den_buf",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 35.8,
       "away": 64.2
@@ -230,7 +524,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "score": {
       "home": 19.52,
       "away": 19.75
@@ -241,7 +535,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_sea_la",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 62.3,
       "away": 37.7
@@ -288,7 +582,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_67_nyk_sas",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 29.4,
       "away": 70.6
@@ -334,13 +628,13 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_67_bos_mia",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 68.6,
       "away": 31.4
      },
      "score": {
-      "home": 116,
+      "home": 117,
       "away": 111
      }
     }
@@ -380,14 +674,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_67_lal_phi",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 45.5,
       "away": 54.5
      },
      "score": {
       "home": 109,
-      "away": 111
+      "away": 110
      }
     }
    ],
@@ -426,7 +720,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_67_min_okc",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 69.4,
       "away": 30.6
@@ -472,7 +766,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_67_gsw_den",
-     "fetched_at": "2026-12-25T09:06:14.219156+00:00",
+     "fetched_at": "2026-12-25T13:34:40.906559+00:00",
      "probs": {
       "home": 32.8,
       "away": 67.2

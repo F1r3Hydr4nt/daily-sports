@@ -1,0 +1,4833 @@
+{
+ "generated_at": "2026-12-26T09:06:10.123773+00:00",
+ "skipped": [
+  "dimers.com NBA: 8 games listed, 8 inside the window, 8 attached to 8 ESPN NBA fixtures (8 with a projected score)",
+  "dimers.com NHL: 11 games listed, 11 inside the window, 11 attached to 11 ESPN NHL fixtures (0 with a projected score)",
+  "dimers.com NFL: 16 games listed, 2 inside the window, 2 attached to 2 ESPN NFL fixtures (2 with a projected score)",
+  "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
+  "flashscore.com: 471 football matches in the feed; 53 modelled fixtures matched, 52 have a written preview, 6 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "planetrugby.com: 1 prediction articles read (1 failed), 0 matches parsed, 0 attached to rugby fixtures",
+  "rugby4cast.substack.com: archive HTTP 403, no Rugby4Cast predictions",
+  "league tables: 54 football fixtures carry a Predicd league place for at least one team",
+  "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
+  "darts: no collector yet, not covered in this run",
+  "snooker: no collector yet, not covered in this run",
+  "boxing: no collector yet, not covered in this run",
+  "GAA: no collector yet, not covered in this run",
+  "horse and greyhound racing: no collector yet, not covered in this run",
+  "esports: no collector yet, not covered in this run"
+ ],
+ "fixtures": [
+  {
+   "sport": "football",
+   "competition": "A-League Men",
+   "home": "Western Sydney Wanderers",
+   "away": "Newcastle Jets",
+   "kickoff": "2026-12-26T08:40:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "live",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Barry Town United",
+   "away": "Penybont",
+   "kickoff": "2026-12-26T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Belgian Jupiler Pro League",
+   "home": "Club Brugge",
+   "away": "Sporting de Charleroi",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 2,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 67,
+      "draw": 20,
+      "away": 13
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "byV0ADwf",
+    "url": "https://www.flashscore.com/match/byV0ADwf/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Club Brugge KV",
+    "away": "Charleroi",
+    "synopsis": "AI stats preview with no writer's pick (its betting figures are bookmaker-implied and ignored). Club Brugge are unbeaten in 11 meetings with Charleroi (four wins and a draw in the last five) and lead the league on xG (2.37 a game); Charleroi are winless in four. Brugge's recent defence has been looser (1.6 conceded a game against 1.1 for the season).",
+    "strengths": {
+     "home": "Second on 35 points after 15 games (W11 D2 L2, 37-16); unbeaten in seven at home; drew 2-2 at Union SG last time; Nicolo Tresoldi leads the league with 11 goals; Mamadou Diakhon out.",
+     "away": "Fifth on 29 points (W9 D2 L4, 30-21); one win in the last five and four without a win; lost 2-3 at home to Genk; Freddy Mbemba has six goals; Mardochee Nzita out, Antoine Bernier a doubt."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Belgian Jupiler Pro League",
+     "short": "BJPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Belgian Jupiler Pro League",
+     "short": "BJPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Bolton Wanderers",
+   "away": "Burnley",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 13,
+    "away": 23
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 38,
+      "draw": 29,
+      "away": 33
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GCq3Pjvo",
+    "url": "https://www.flashscore.com/match/GCq3Pjvo/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Bolton",
+    "away": "Burnley",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Bolton are in better recent form (four wins in five) than bottom-three Burnley, who have drawn 11 league games and have the second-worst xG conceded (1.93 a game). The sides meet for the first time since February 2016.",
+    "strengths": {
+     "home": "13th on 30 points after 22 games (W9 D3 L10, 34-40); four wins in the last five; lost 2-3 at Watford last time; Ruben Rodrigues has six goals; Sam Dalby, Akin Famewo and John McAtee out.",
+     "away": "23rd on 17 points (W2 D11 L9, 30-43); four without a win, last a 3-3 draw with Stoke; Largie Ramazani has six goals; Kyle Walker out, Hjalmar Ekdal a doubt."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 23,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Sheffield United",
+   "away": "Middlesbrough",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 10,
+    "away": 1
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 28,
+      "draw": 27,
+      "away": 45
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "WMEUaXFc",
+    "url": "https://www.flashscore.com/match/WMEUaXFc/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Sheffield Utd",
+    "away": "Middlesbrough",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Leaders Middlesbrough have won the last two meetings (four of the last five) and have the better underlying numbers, but are without top scorer Lankshear. Sheffield United have not lost at home in seven.",
+    "strengths": {
+     "home": "10th on 32 points after 22 games (33-26); unbeaten in seven at home; lost 0-2 at West Brom last time; Patrick Bamford has seven goals; Femi Seriki out, Tahith Chong a doubt.",
+     "away": "Lead the Championship on 45 points (41-24); unbeaten in four, beat Portsmouth 1-0 last time; xG 1.96 and xG conceded 0.92 a game; top scorer Will Lankshear (16 goals) out with a thigh injury."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Aldershot Town",
+   "away": "Woking",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Eastleigh",
+   "away": "Worthing",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Aston Villa",
+   "away": "Leeds United",
+   "kickoff": "2026-12-26T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 7,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 44,
+      "draw": 28,
+      "away": 28
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "trVrmRq2",
+    "url": "https://www.flashscore.com/match/trVrmRq2/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "Tom\u00e1\u0161 Vlas\u00e1k",
+    "home": "Aston Villa",
+    "away": "Leeds",
+    "pick": {
+     "market": "Both teams to score",
+     "selection": "",
+     "covers": null,
+     "text": "The recent flurry of Premier League and Champions League goals at Aston Villa Park makes both teams to score an intriguing option despite these sides\u2019 recent clean sheets."
+    },
+    "synopsis": "Writer preview. Villa are unbeaten in seven league meetings with Leeds (W4 D3) but have the longest current Boxing Day losing run in the top four tiers (four). The writer's angle is both teams to score, citing six of Villa's last seven home games, though Leeds' games often stay under 2.5 goals. No outcome pick, so no STAR.",
+    "strengths": {
+     "home": "Seventh after a 2-0 win over Chelsea (second straight clean-sheet win); six unbeaten at Villa Park (W2 D4); lost their last four Boxing Day games; Alysson and Calvert-Lewin in form; Joao Gomes suspended.",
+     "away": "Have conceded in the opening 15 minutes in no game this season; ten of their league games had under 2.5 goals; Ethan Ampadu suspended."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Trefelin BGC",
+   "away": "Briton Ferry",
+   "kickoff": "2026-12-26T12:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League South",
+   "home": "Ebbsfleet United",
+   "away": "Dagenham & Redbridge",
+   "kickoff": "2026-12-26T13:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Caernarfon Town",
+   "away": "Airbus UK Broughton",
+   "kickoff": "2026-12-26T14:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Cambrian United",
+   "away": "Cardiff Met University",
+   "kickoff": "2026-12-26T14:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Connah's Quay Nomads",
+   "away": "The New Saints",
+   "kickoff": "2026-12-26T14:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Haverfordwest County",
+   "away": "Ammanford AFC",
+   "kickoff": "2026-12-26T14:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Holywell Town",
+   "away": "Flint Town United",
+   "kickoff": "2026-12-26T14:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Llandudno",
+   "away": "Colwyn Bay",
+   "kickoff": "2026-12-26T14:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Blackburn Rovers",
+   "away": "Birmingham City",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 15,
+    "away": 6
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 26,
+      "draw": 28,
+      "away": 46
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "ADHVsafC",
+    "url": "https://www.flashscore.com/match/ADHVsafC/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Blackburn",
+    "away": "Birmingham",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Birmingham sit higher but are in poor form (one win in five); Blackburn have lost three of five and beat them 1-0 in the last meeting.",
+    "strengths": {
+     "home": "15th on 29 points (W8 D5 L9, 31-34); four without a win, lost 3-2 to Southampton last time; Todd Cantwell six goals; Gady Beyuku suspended.",
+     "away": "Fifth on 36 points (W10 D6 L6, 37-26); one win in the last five, lost 2-0 to West Ham last time."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Cardiff City",
+   "away": "Millwall",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 16,
+    "away": 18
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 43,
+      "draw": 28,
+      "away": 29
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GEENOXSa",
+    "url": "https://www.flashscore.com/match/GEENOXSa/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Cardiff",
+    "away": "Millwall",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Cardiff arrive in form with the division's top scorer (Moylan, six in his last five); Millwall are two places and four points worse off. Last meeting was a 2-2 draw two seasons ago.",
+    "strengths": {
+     "home": "16th on 28 points (W7 D7 L8, 40-41); beat Bristol City 4-1 last time, three wins in five; Jack Moylan leads the league with 16 goals; Perry Ng and Gabriel Osho out.",
+     "away": "18th on 24 points (W6 D6 L10, 30-36); drew 1-1 with Charlton, one win in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 18,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Charlton Athletic",
+   "away": "Southampton",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 17,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 30,
+      "draw": 27,
+      "away": 43
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "86WlmfWi",
+    "url": "https://www.flashscore.com/match/86WlmfWi/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Charlton",
+    "away": "Southampton",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Southampton are well above Charlton in the table and scoring freely; Charlton have drawn two and lost three of the last five meetings, including a 1-1 draw last season.",
+    "strengths": {
+     "home": "17th on 25 points (W6 D7 L9, 22-31); drew 1-1 at Millwall; Karlan Grant four goals; Tyler Bindon suspended, Harvey Knibbs and William Mannion out.",
+     "away": "Sixth on 35 points (40 scored, 27 conceded); beat Blackburn 3-2 last time; Cyle Larin 11 goals, three in his last two."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Lincoln City",
+   "away": "West Brom",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 19,
+    "away": 3
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 25,
+      "draw": 27,
+      "away": 48
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "fNUdoY04",
+    "url": "https://www.flashscore.com/match/fNUdoY04/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Lincoln",
+    "away": "West Brom",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). First ever meeting. West Brom are third with the second-best goal difference of the pair's records, Lincoln are 19th but unbeaten in three.",
+    "strengths": {
+     "home": "19th on 21 points (W5 D6 L11, 22-37); unbeaten in three; Reeco Hackett-Fairchild five goals in his last five; several defenders out including Tendayi Darikwa (knee).",
+     "away": "Third on 42 points (W12 D6 L4, 34-20); won 2-0 at home last time."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 19,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Portsmouth",
+   "away": "Watford",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 14,
+    "away": 20
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 47,
+      "draw": 29,
+      "away": 24
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "2mY4qCVG",
+    "url": "https://www.flashscore.com/match/2mY4qCVG/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Portsmouth",
+    "away": "Watford",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Portsmouth have lost four of five but are unbeaten in their last six meetings with Watford at home (two wins and two draws in the last five meetings); Watford are in the bottom five.",
+    "strengths": {
+     "home": "14th on 29 points (W8 D5 L9, 23-24); one win in five, lost 1-0 at Middlesbrough; Terry Devlin four goals; Thomas Waddingham and Josh Murphy out.",
+     "away": "20th on 20 points (W5 D5 L12, 22-38); beat Bolton 3-2 last time, one win and two draws in five; Iker Bravo four goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 20,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Preston North End",
+   "away": "Derby County",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 24,
+    "away": 21
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 35,
+      "draw": 28,
+      "away": 37
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "z1WCsj0T",
+    "url": "https://www.flashscore.com/match/z1WCsj0T/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Preston",
+    "away": "Derby",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). A bottom-three clash: Derby have the better recent form and beat Preston 1-0 in the last meeting; Preston have won one of the last five (low-scoring, 1.4 goals a game).",
+    "strengths": {
+     "home": "24th on 15 points (W3 D6 L13, 22-38); winless in five, drew 1-1 at Swansea; Alfie Devine four goals; Callum Lang, Johnny Kenny and Liam Lindsay out.",
+     "away": "21st on 19 points (W4 D7 L11, 20-37); unbeaten in five (two wins, three draws), drew 1-1 with Lincoln."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 24,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 21,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "QPR",
+   "away": "Bristol City",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 11,
+    "away": 22
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 53,
+      "draw": 27,
+      "away": 20
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "6qNrxUNj",
+    "url": "https://www.flashscore.com/match/6qNrxUNj/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "QPR",
+    "away": "Bristol City",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). QPR are well above Bristol City, who have lost five in a row, though City were unbeaten in their last nine visits to QPR (five wins, four draws).",
+    "strengths": {
+     "home": "11th on 32 points (W8 D8 L6, 31-26); lost 2-1 at Wrexham; Ilias Chair five goals, three in his last two; Kwame Poku and Jake Clarke-Salter out.",
+     "away": "22nd on 19 points (W5 D4 L13, 20-41); lost all of the last five, scoring 0.6 a game, 4-1 down at home to Cardiff last time."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 22,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Stoke City",
+   "away": "Wrexham",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 4,
+    "away": 12
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 47,
+      "draw": 28,
+      "away": 25
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "lSCVMBcC",
+    "url": "https://www.flashscore.com/match/lSCVMBcC/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Stoke",
+    "away": "Wrexham",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Stoke are the stronger side on paper and have won four of the last five meetings, but Wrexham won 2-0 at home last season.",
+    "strengths": {
+     "home": "Fourth on 42 points (W13 D3 L6, 32-25); unbeaten in six at home, drew 3-3 at Burnley; Jack McGlynn five goals; Eric Bocat and Lamine Cisse out.",
+     "away": "12th on 32 points (W8 D8 L6, 26-24); beat QPR 2-1 last time but winless in three away."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "West Ham United",
+   "away": "Norwich City",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 8,
+    "away": 9
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 48,
+      "draw": 29,
+      "away": 23
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "4zDxbBpA",
+    "url": "https://www.flashscore.com/match/4zDxbBpA/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "West Ham",
+    "away": "Norwich",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Close in the table with identical-looking goal tallies; West Ham have won four and drawn one of the last five meetings (4-0 in the last). Norwich bring an 11-match unbeaten run.",
+    "strengths": {
+     "home": "Eighth on 34 points (W9 D7 L6, 44-28); won 2-0 at Birmingham, three wins in five; Mavropanos eight goals; Jarrod Bowen out (leg).",
+     "away": "Ninth on 32 points (W9 D5 L8, 44-33); unbeaten in 11, beat Wolves 3-1 last time."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 9,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Wolves",
+   "away": "Swansea City",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 2,
+    "away": 7
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 56,
+      "draw": 24,
+      "away": 20
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "dhGwLkSO",
+    "url": "https://www.flashscore.com/match/dhGwLkSO/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Wolves",
+    "away": "Swansea",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Wolves are second but have lost their last league game; Swansea are in form up front. First meeting since April 2012, when the previous game ended 4-4.",
+    "strengths": {
+     "home": "Second on 42 points (W12 D6 L4, 38-24); lost 3-1 to Norwich last time; Fernando Lopez eight goals; Jordan James out.",
+     "away": "Seventh on 35 points (W10 D5 L7, 35-28); drew 1-1 with Preston, Ji-Sung Eom six goals and four in his last four."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "Championship",
+     "short": "Champ",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Bradford City",
+   "away": "Stockport County",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 4,
+    "away": 3
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 27,
+      "draw": 27,
+      "away": 46
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "xYSuJdAb",
+    "url": "https://www.flashscore.com/match/xYSuJdAb/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Bradford City",
+    "away": "Stockport County",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). A top-four clash. Bradford have won two and drawn three of the last five meetings and are unbeaten in them; low scoring (1.2 goals a game).",
+    "strengths": {
+     "home": "Fourth on 34 points (W9 D7 L3, 21-14); won 1-0 at Bromley, three wins and two draws in five; Bobby Pointon out.",
+     "away": "Third on 39 points (W12 D3 L5, 38-18); won 2-0 against MK Dons; Kyle Wootton 11 goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Burton Albion",
+   "away": "Sheffield Wednesday",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 15,
+    "away": 10
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 30,
+      "draw": 29,
+      "away": 41
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "AoRmHzuB",
+    "url": "https://www.flashscore.com/match/AoRmHzuB/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Burton",
+    "away": "Sheffield Wed",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Burton have won two and lost three of the last five meetings (4.6 goals a game, 3-2 to Burton last time), so goals are likely; Wednesday are the higher side but winless in five.",
+    "strengths": {
+     "home": "15th on 24 points (W6 D6 L8, 28-35); won 1-0 at Blackpool; Will Collar and Jack Armer doubts, Finn Delap out.",
+     "away": "10th on 28 points (W7 D7 L6, 30-24); two draws and three defeats in the last five, 1-1 with Luton."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Doncaster Rovers",
+   "away": "Wigan Athletic",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 16,
+    "away": 17
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 40,
+      "draw": 29,
+      "away": 31
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GpgLbSOq",
+    "url": "https://www.flashscore.com/match/GpgLbSOq/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Doncaster",
+    "away": "Wigan",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Level on points. Wigan are unbeaten in eight meetings with Doncaster (seven wins, one draw) and in good form.",
+    "strengths": {
+     "home": "16th on 23 points (W6 D5 L8, 23-29); won 1-0 at Wycombe, three wins in five; James Husband suspended.",
+     "away": "17th on 23 points (W6 D5 L9, 21-28); unbeaten in eight, drew 1-1 with Peterborough."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 17,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Huddersfield Town",
+   "away": "Blackpool",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 1,
+    "away": 23
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 71,
+      "draw": 17,
+      "away": 12
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "OAdTd6gd",
+    "url": "https://www.flashscore.com/match/OAdTd6gd/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Huddersfield",
+    "away": "Blackpool",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Leaders against a side without a win in nine, but Huddersfield have won none of the last five meetings (three draws, two defeats) and Blackpool were unbeaten in the previous six.",
+    "strengths": {
+     "home": "First on 41 points (W12 D5 L2, 37-18); four wins in a row, won 4-3 at Barnsley; Joe Taylor 13 goals.",
+     "away": "23rd on 14 points (W3 D5 L11, 20-31); nine without a win, lost 1-0 to Burton; Jerry Yates four goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 23,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Leicester City",
+   "away": "AFC Wimbledon",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 8,
+    "away": 20
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 72,
+      "draw": 17,
+      "away": 11
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "G4qFK9o3",
+    "url": "https://www.flashscore.com/match/G4qFK9o3/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Leicester",
+    "away": "AFC Wimbledon",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). First ever meeting. Leicester are eight places better off and have the better scoring record; Wimbledon have scored the fewest of the two (15 in 19).",
+    "strengths": {
+     "home": "Eighth on 29 points (W8 D5 L6, 28-25); lost 2-1 at Reading; Emil Riis seven goals; Christian McFarlane and Jakub Stolarczyk out.",
+     "away": "20th on 20 points (W5 D5 L9, 15-29); lost 1-0 to Oxford, one win in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 20,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Luton Town",
+   "away": "Bromley",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 5,
+    "away": 22
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 74,
+      "draw": 16,
+      "away": 10
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "2LsNImGF",
+    "url": "https://www.flashscore.com/match/2LsNImGF/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Luton",
+    "away": "Bromley",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). First ever meeting. Luton have the form and the top scorer; Bromley have conceded 41 in 19.",
+    "strengths": {
+     "home": "Fifth on 32 points (W9 D5 L5, 35-28); drew 1-1 at Sheffield Wed; Nahki Wells 13 goals, six in his last five; Teden Mengi a doubt.",
+     "away": "22nd on 15 points (W3 D6 L10, 18-41); five without a win, lost 1-0 at home last time."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 22,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "MK Dons",
+   "away": "Leyton Orient",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 9,
+    "away": 11
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 48,
+      "draw": 29,
+      "away": 23
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "AooVGRpS",
+    "url": "https://www.flashscore.com/match/AooVGRpS/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "MK Dons",
+    "away": "Leyton Orient",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). MK Dons beat Orient 6-1 at home last time out and have the league's top scorer; Orient have the better defence (20 conceded).",
+    "strengths": {
+     "home": "Ninth on 28 points (W6 D10 L4, 35-28); lost 2-0 at Stockport; Aaron Collins 15 goals (top of the league); Charlie Goode suspended, Sam Nombe out.",
+     "away": "11th on 27 points (W8 D3 L8, 28-20); drew 1-1 at Mansfield."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Mansfield Town",
+   "away": "Barnsley",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 19,
+    "away": 24
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 48,
+      "draw": 29,
+      "away": 23
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "6HW0B58k",
+    "url": "https://www.flashscore.com/match/6HW0B58k/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Mansfield",
+    "away": "Barnsley",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Bottom-end clash: Mansfield have won three and drawn one of the last five meetings and are unbeaten in four; Barnsley's 16-game winless run is the longest in the preview.",
+    "strengths": {
+     "home": "19th on 22 points after 19 games (24-26); eight without a win, drew 1-1 with Orient; Michael Smith eight goals; George Maris out.",
+     "away": "24th on 12 points (20-38); 16 without a win, lost 4-3 to Huddersfield last time; Vimal Yoganathan four goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 19,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 24,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Notts County",
+   "away": "Cambridge United",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 13,
+    "away": 7
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 44,
+      "draw": 28,
+      "away": 28
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "Esz99qw2",
+    "url": "https://www.flashscore.com/match/Esz99qw2/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Notts County",
+    "away": "Cambridge Utd",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Cambridge are higher and have lost only twice in five; Notts County have won one and lost four of the last five meetings, though they are unbeaten in their last five matches.",
+    "strengths": {
+     "home": "13th on 25 points (W6 D7 L5, 20-17); unbeaten in five (three wins), won 1-0 at Orient; Conor Grant four goals, three in his last two.",
+     "away": "Seventh on 30 points after 19 games (W8 D6 L5); won 1-0 at Stevenage, three wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Oxford United",
+   "away": "Plymouth Argyle",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 2,
+    "away": 12
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 50,
+      "draw": 28,
+      "away": 22
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "QVtfXnV8",
+    "url": "https://www.flashscore.com/match/QVtfXnV8/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Oxford Utd",
+    "away": "Plymouth",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Oxford are strong at home; Plymouth are winless in seven. Oxford have actually won one of the last five meetings (drawn one, lost three), the latest a 1-1 draw.",
+    "strengths": {
+     "home": "Second on 40 points (W11 D7 L2, 35-20); won 1-0 at AFC Wimbledon; unbeaten in 10 at home; Michal Helik a doubt, Siriki Dembele out.",
+     "away": "12th on 26 points (W7 D5 L8, 26-30); seven without a win, drew 2-2 with Mansfield."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Peterborough United",
+   "away": "Wycombe Wanderers",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 21,
+    "away": 14
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 36,
+      "draw": 28,
+      "away": 36
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "bqu2VQaL",
+    "url": "https://www.flashscore.com/match/bqu2VQaL/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Peterborough",
+    "away": "Wycombe",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Peterborough have won their last two meetings with Wycombe (3.6 goals a game across the last five), but they are in the bottom four; Wycombe are mid-table with many draws.",
+    "strengths": {
+     "home": "21st on 16 points (W3 D7 L10, 18-33); drew 1-1 at Wigan; Harry Leonard seven goals; Carl Johnston and Sam Hughes out.",
+     "away": "14th on 24 points (W5 D9 L5, 30-33); lost 1-0 at home to Doncaster, one win in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 21,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League One",
+   "home": "Stevenage",
+   "away": "Reading",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 18,
+    "away": 6
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 30,
+      "draw": 27,
+      "away": 43
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "URVXP4Nr",
+    "url": "https://www.flashscore.com/match/URVXP4Nr/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Stevenage",
+    "away": "Reading",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Reading are twelve places better off; Stevenage were unbeaten in the last two home meetings (one win in five overall).",
+    "strengths": {
+     "home": "18th on 22 points (W5 D7 L6, 19-16); lost 1-0 at Cambridge, three draws and two defeats in five; Josh Magennis four goals; Daniel Kemp a doubt.",
+     "away": "Sixth on 31 points (W9 D4 L7, 38-25); beat Leicester 2-1, three wins in five; Jack Marriott 11 goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 18,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "League One",
+     "short": "L1",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Barnet",
+   "away": "Colchester United",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 1,
+    "away": 18
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 59,
+      "draw": 23,
+      "away": 18
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "zFy5J2k5",
+    "url": "https://www.flashscore.com/match/zFy5J2k5/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Barnet",
+    "away": "Colchester",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Leaders against a lower-half side, but Barnet lose their main striker and Colchester have been unbeaten in their last three visits to Barnet (one win, two draws).",
+    "strengths": {
+     "home": "First on 37 points (W10 D7 L2, 36-22); drew 1-1 at Grimsby, unbeaten at home in five; top scorer Kabongo Tshimanga (10 goals) out, Tavares and Noel-Williams also out.",
+     "away": "18th on 21 points (W5 D6 L9, 20-27); lost 1-0 to Fleetwood, two wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 18,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Bristol Rovers",
+   "away": "Walsall",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 21,
+    "away": 7
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 34,
+      "draw": 28,
+      "away": 38
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "ruuDHtKH",
+    "url": "https://www.flashscore.com/match/ruuDHtKH/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Bristol Rovers",
+    "away": "Walsall",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Walsall are far higher up the table; Rovers have won four of the last five meetings (2-0 at home last season).",
+    "strengths": {
+     "home": "21st on 20 points (W6 D2 L12, 21-31); lost 1-0 at Rochdale, one win in five; Kofi Balmer, Keenan Gough and Ellis Harrison doubts, Jack Aitchison out.",
+     "away": "Seventh on 30 points (W7 D9 L3, 29-18); lost 2-1 to Shrewsbury, two wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 21,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Cheltenham Town",
+   "away": "Port Vale",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 14,
+    "away": 6
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 25,
+      "draw": 27,
+      "away": 48
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GhwLFKlU",
+    "url": "https://www.flashscore.com/match/GhwLFKlU/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Cheltenham",
+    "away": "Port Vale",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Port Vale are in much better form; Cheltenham have won two and drawn three of the last five meetings (0-0 last time at Vale).",
+    "strengths": {
+     "home": "14th on 27 points (W8 D3 L9, 31-35); lost 1-0 at Gillingham, two wins in five; Charlie McCann nine goals; Andreas Weimann a doubt.",
+     "away": "Sixth on 31 points (W9 D4 L7, 29-26); won 3-1 over Rotherham, four wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Chesterfield",
+   "away": "Northampton Town",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 3,
+    "away": 20
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 58,
+      "draw": 24,
+      "away": 18
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "WISTZNZo",
+    "url": "https://www.flashscore.com/match/WISTZNZo/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Chesterfield",
+    "away": "Northampton",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Chesterfield are the clear favourites on table and form; Northampton won the last meeting 3-1 at home, and Chesterfield have won three of the last five.",
+    "strengths": {
+     "home": "Third on 34 points (W10 D4 L6, 35-25); four wins in five but lost 3-1 at Accrington; Dilan Markanday seven goals; Lewis Gordon out.",
+     "away": "20th on 20 points (W4 D8 L8, 16-21); drew 2-2 with Exeter, five without a win."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 20,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Crawley Town",
+   "away": "Gillingham",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 23,
+    "away": 10
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 32,
+      "draw": 29,
+      "away": 39
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "vqWyY14b",
+    "url": "https://www.flashscore.com/match/vqWyY14b/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Crawley",
+    "away": "Gillingham",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Gillingham are better placed, but Crawley are unbeaten in their last three meetings (two wins and a draw).",
+    "strengths": {
+     "home": "23rd on 18 points (W4 D6 L9, 20-31); lost 4-1 at York, one win in five; Priestley Farquharson and Gianmarco Di Biase doubts.",
+     "away": "10th on 30 points (W8 D6 L6, 28-28); beat Cheltenham 1-0, three wins in five; Ronan Hale eight goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 23,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Exeter City",
+   "away": "Newport County",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 11,
+    "away": 15
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 42,
+      "draw": 28,
+      "away": 30
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "zsdCTEr9",
+    "url": "https://www.flashscore.com/match/zsdCTEr9/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Exeter",
+    "away": "Newport",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Exeter won the last meeting 1-0 and have two wins and three draws in the last five (1.6 goals a game); Newport have drawn 10 of 20.",
+    "strengths": {
+     "home": "11th on 28 points (W7 D7 L6, 18-15); drew 2-2 at Northampton, one win in five; Anthony Scully and Jake Doyle-Hayes out.",
+     "away": "15th on 25 points (W5 D10 L5, 30-26); 0-0 with Oldham, one win in five; Harrison Biggins four goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Fleetwood Town",
+   "away": "Crewe Alexandra",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 9,
+    "away": 12
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 46,
+      "draw": 28,
+      "away": 26
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "CdUqWuZA",
+    "url": "https://www.flashscore.com/match/CdUqWuZA/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Fleetwood",
+    "away": "Crewe",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Fleetwood are a little higher; Crewe won their last two visits to Fleetwood, and the last five meetings averaged 3.2 goals.",
+    "strengths": {
+     "home": "Ninth on 30 points (W8 D6 L6, 25-21); won 1-0 at Colchester, three wins in five; Ronan Coughlan six goals.",
+     "away": "12th on 28 points (W6 D10 L4, 29-30); drew 1-1 with Salford, one win in five; Jack Lankester four goals in his last three games."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Oldham Athletic",
+   "away": "York City",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 19,
+    "away": 8
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 36,
+      "draw": 29,
+      "away": 35
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "IedHDXIq",
+    "url": "https://www.flashscore.com/match/IedHDXIq/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Oldham",
+    "away": "York City",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). York are higher and scoring more; Oldham have won two, drawn two and lost one of the last five meetings (3-0 in the last one two seasons ago).",
+    "strengths": {
+     "home": "19th on 21 points (W5 D6 L9, 20-28); drew 0-0 at Newport; Mike Fondop three goals; Ryan Delaney out.",
+     "away": "Eighth on 30 points (W8 D6 L6, 35-28); beat Crawley 4-1; Ollie Pearce 10 goals, three in his last three."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 19,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Rotherham United",
+   "away": "Rochdale",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 24,
+    "away": 16
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 44,
+      "draw": 29,
+      "away": 27
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "OhaPBBmd",
+    "url": "https://www.flashscore.com/match/OhaPBBmd/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Rotherham",
+    "away": "Rochdale",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Rotherham are bottom-three and on a losing run; Rochdale won the last meeting 3-1, but Rotherham have won two of the last five.",
+    "strengths": {
+     "home": "24th on 16 points (W3 D7 L9, 24-33); three straight defeats, lost 3-1 at Port Vale; Paul Mullin 10 goals; Ewan Otoo, Fabio Tavares and Joe Rafferty out.",
+     "away": "16th on 24 points (W7 D3 L10, 26-35); won 1-0 over Bristol Rovers, three wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 24,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 16,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Salford City",
+   "away": "Grimsby Town",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 2,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 39,
+      "draw": 28,
+      "away": 33
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GnnBZEu3",
+    "url": "https://www.flashscore.com/match/GnnBZEu3/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Salford",
+    "away": "Grimsby",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). A top-five clash. Grimsby have been unbeaten in their last six visits to Salford (three wins, three draws).",
+    "strengths": {
+     "home": "Second on 37 points (W11 D4 L5, 31-22); drew 1-1 at Crewe, one win in five; Luke Molyneux six assists.",
+     "away": "Fifth on 31 points (W8 D7 L5, 34-24); drew 1-1 with Barnet; Iwan Morgan seven goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Shrewsbury Town",
+   "away": "Swindon Town",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 17,
+    "away": 22
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 45,
+      "draw": 28,
+      "away": 27
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "OCkJXhAF",
+    "url": "https://www.flashscore.com/match/OCkJXhAF/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Shrewsbury",
+    "away": "Swindon",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Shrewsbury are five places higher; they have won two, drawn two and lost one of the last five meetings (3.2 goals a game).",
+    "strengths": {
+     "home": "17th on 24 points (W7 D3 L10, 26-38); beat Walsall 2-1 but one win in five; Josh Ruffels out (calf).",
+     "away": "22nd on 20 points (W5 D5 L10, 17-29); drew 1-1 with Tranmere, one draw and four defeats in five; Aaron Drinan nine goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 22,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "League Two",
+   "home": "Tranmere Rovers",
+   "away": "Accrington Stanley",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 4,
+    "away": 13
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 45,
+      "draw": 28,
+      "away": 27
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "WxgRVWvS",
+    "url": "https://www.flashscore.com/match/WxgRVWvS/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Tranmere",
+    "away": "Accrington",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Tranmere are higher; Accrington have been unbeaten in their last five meetings (three wins, two draws).",
+    "strengths": {
+     "home": "Fourth on 32 points (W8 D8 L4, 30-23); unbeaten in five, drew 1-1 at Swindon; Tom Ince five goals.",
+     "away": "13th on 27 points (W6 D9 L5, 32-26); beat Chesterfield 3-1; Josh Woods eight goals, five in his last five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    },
+    "away": {
+     "pos": 13,
+     "league": "League Two",
+     "short": "L2",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Barrow AFC",
+   "away": "AFC Fylde",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Boreham Wood",
+   "away": "Wealdstone",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Gateshead",
+   "away": "Carlisle United",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Harrogate Town",
+   "away": "FC Halifax Town",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Hartlepool United",
+   "away": "Boston United",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Kidderminster Harriers",
+   "away": "Forest Green Rovers",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Scunthorpe United",
+   "away": "Altrincham",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Solihull Moors",
+   "away": "Tamworth",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Southend United",
+   "away": "Hornchurch",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League",
+   "home": "Yeovil Town",
+   "away": "Sutton United",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League North",
+   "home": "Chorley",
+   "away": "Morecambe",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League North",
+   "home": "Darlington",
+   "away": "Scarborough Athletic",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "National League South",
+   "home": "Dorking Wanderers",
+   "away": "Horsham",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Premiership",
+   "home": "Bangor",
+   "away": "Limavady United",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Premiership",
+   "home": "Coleraine",
+   "away": "Ballymena United",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Premiership",
+   "home": "Crusaders",
+   "away": "Cliftonville",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Premiership",
+   "home": "Dungannon Swifts",
+   "away": "Portadown",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Premiership",
+   "home": "Glentoran",
+   "away": "Linfield",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Premiership",
+   "home": "Larne",
+   "away": "Carrick Rangers",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Everton FC",
+   "away": "Sunderland AFC",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 47,
+      "draw": 29,
+      "away": 24
+     }
+    }
+   ],
+   "positions": {
+    "home": 14,
+    "away": 16
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "CpC83nUr",
+    "url": "https://www.flashscore.com/match/CpC83nUr/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "Nathan Evans",
+    "home": "Everton",
+    "away": "Sunderland",
+    "pick": {
+     "market": "Win + Both teams to score",
+     "selection": "Everton to win and BTTS",
+     "covers": [
+      "home"
+     ],
+     "text": "Considering Sunderland\u2019s recent poor form and that they\u2019re missing some key players here, backing Everton to win and both teams to score could make sense."
+    },
+    "synopsis": "Writer preview. Everton are under pressure (winless in six) but hard to beat at home; Sunderland are in better form but poor away. The writer's pick is Everton to win and both teams to score.",
+    "strengths": {
+     "home": "Winless in six league games (D2 L4) after a 2-1 loss at Forest, six points above the bottom three; lost just once at the Hill Dickinson Stadium in the league (W3 D3); only one defeat in eight Boxing Day games (W5 D2); Thierno Barry five home goals; James Garner suspended.",
+     "away": "Four points below Everton but unbeaten in three (W1 D2) after coming from 2-0 down to draw with Palace; only five points from 24 away; Trai Hume has scored or assisted in each of his last four; some key players missing."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 16,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Fulham FC",
+   "away": "Brighton & Hove Albion",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 23,
+      "draw": 27,
+      "away": 50
+     }
+    }
+   ],
+   "positions": {
+    "home": 17,
+    "away": 3
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "pCPF1Qbe",
+    "url": "https://www.flashscore.com/match/pCPF1Qbe/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "Alex Bowmer",
+    "home": "Fulham",
+    "away": "Brighton",
+    "pick": {
+     "market": "Match result",
+     "selection": "Draw",
+     "covers": [
+      "draw"
+     ],
+     "text": "Given Fulham\u2019s H2H dominance but also Brighton\u2019s superior form, backing the draw here could prove fruitful."
+    },
+    "synopsis": "Writer preview. Fulham have dominated this fixture (lost one of the last 12: W6 D5) but are in a poor run; Brighton are in better form. The writer's angle is the draw.",
+    "strengths": {
+     "home": "Eighth league game without a win (3-0 at Leeds last weekend), the longest winless run in a campaign since May 2021; scored more than once in only one of their last 13; Rodrigo Muniz six goals; Antonee Robinson and Shea Charles suspended.",
+     "away": "Superior recent form; a league-high 16 first-half goals this season; have lost on five of their last six visits to Craven Cottage."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Ipswich Town",
+   "away": "Brentford FC",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 22,
+      "draw": 25,
+      "away": 53
+     }
+    }
+   ],
+   "positions": {
+    "home": 19,
+    "away": 6
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "pWF9N7LE",
+    "url": "https://www.flashscore.com/match/pWF9N7LE/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "Sridhar Bhamidi",
+    "home": "Ipswich",
+    "away": "Brentford",
+    "pick": {
+     "market": "Match result",
+     "selection": "Brentford to win",
+     "covers": [
+      "away"
+     ],
+     "text": "Ipswich\u2019s struggles could continue to haunt them, so a Brentford win looks more likely here."
+    },
+    "synopsis": "Writer preview. Ipswich are in crisis (no manager, a competition-record 35 straight league games conceding, winless in ten) but have earned most of their points at Portman Road; Ipswich have won only one of the last 11 meetings with Brentford (D4 L6). The writer's pick is a Brentford win.",
+    "strengths": {
+     "home": "Four straight defeats (4-0 at Brighton), winless in ten (D3 L7); Gary O'Neil sacked and a successor still being sought; 19th, one point above bottom-placed Manchester United; conceded in 35 straight league games (competition record); eight of 12 points came at Portman Road; trailing at half-time in a league-high ten games.",
+     "away": "Lost 4-1 at Newcastle with ten men, ending a five-game unbeaten run (W3 D2); never lost back-to-back since January; scored first in a league-high 12 games; Kevin Schade has scored his last six goals away; winless in their two Boxing Day league games."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 19,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Tottenham Hotspur",
+   "away": "AFC Bournemouth",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 41,
+      "draw": 29,
+      "away": 30
+     }
+    }
+   ],
+   "positions": {
+    "home": 12,
+    "away": 11
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "fP7eE3r1",
+    "url": "https://www.flashscore.com/match/fP7eE3r1/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "Aaron Murphy",
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "pick": {
+     "market": "Double chance",
+     "selection": "Draw/Bournemouth",
+     "covers": [
+      "draw",
+      "away"
+     ],
+     "text": "Bournemouth are unbeaten against all currently lower-ranked clubs in this competition (W5, D2), which makes Draw/Bournemouth in the double chance market an appealing play."
+    },
+    "synopsis": "Writer preview. Spurs are low on form, Bournemouth have the recent edge in this fixture. The writer's pick is Draw/Bournemouth in the double-chance market (covers a draw or Bournemouth win).",
+    "strengths": {
+     "home": "Slid after a W5 D1 L1 October-November: beaten 2-0 at Hull and 2-1 at Liverpool, nearing three league defeats in a row; only three wins in their last 16 December league games (D5 L8) but unbeaten in five at home (W3 D2); 75% of games under 2.5 goals (league high); Maddison involved in 19 goals in 31 starts.",
+     "away": "In a six-game winless run (D2 L4) after 11 straight wins in all competitions, but still two points off the top six; unbeaten in the last four meetings (W3 D1); unbeaten against lower-ranked sides (W5 D2); conceded 15 of 22 away goals after half-time."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Jupiler Pro League",
+   "home": "KV Kortrijk",
+   "away": "Cercle Brugge",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 31,
+      "draw": 29,
+      "away": 40
+     }
+    }
+   ],
+   "positions": {
+    "home": 18,
+    "away": 15
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "25PXOChm",
+    "url": "https://www.flashscore.com/match/25PXOChm/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Kortrijk",
+    "away": "Cercle Brugge KSV",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Kortrijk have scored only eight league goals all season and are bottom; Cercle are better placed and in better form, though Kortrijk won the last meeting 2-0 at Cercle two seasons ago.",
+    "strengths": {
+     "home": "18th (last) on six points (W1 D3 L11, 8-32); lost 5-1 at St Truiden; Marko Ilic a doubt, Boris Lambert out.",
+     "away": "15th on 16 points (W4 D4 L7, 21-29); drew 3-3 with Waregem, three wins in five; Steve Ngoura eight goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 18,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premiership",
+   "home": "Celtic Glasgow",
+   "away": "Motherwell FC",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 80,
+      "draw": 13,
+      "away": 7
+     }
+    }
+   ],
+   "positions": {
+    "home": 2,
+    "away": 8
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "l0CFnqLr",
+    "url": "https://www.flashscore.com/match/l0CFnqLr/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Celtic",
+    "away": "Motherwell",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Celtic have been unbeaten in their last 16 home games against Motherwell (14 wins, two draws) and have won four of the last five meetings overall.",
+    "strengths": {
+     "home": "Second on 43 points (W14 D1 L3, 44-16); won 3-0 at Aberdeen, four wins in five; Camilo Duran 13 goals and scoring in each of his last five; Callum Osmand, Mika Baur and Alistair Johnston out.",
+     "away": "Eighth on 20 points (W5 D5 L9, 22-28); beat Dundee 2-0, two wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "Premiership",
+     "short": "SPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premiership",
+   "home": "Dundee FC",
+   "away": "St. Mirren FC",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 34,
+      "draw": 29,
+      "away": 37
+     }
+    }
+   ],
+   "positions": {
+    "home": 9,
+    "away": 7
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "dQFNpNke",
+    "url": "https://www.flashscore.com/match/dQFNpNke/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Dundee FC",
+    "away": "St. Mirren",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Two struggling sides close in the table; St Mirren won 2-1 earlier this season. Dundee have won two, drawn one and lost two of the last five meetings.",
+    "strengths": {
+     "home": "Ninth on 20 points (W6 D2 L11, 22-35); lost 2-0 at Motherwell, one win in five; Bradley Halliday, Jack Moorhouse and Owen Bevan out.",
+     "away": "Seventh on 21 points (W6 D3 L10, 22-38); drew 2-2 with Falkirk, two wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "Premiership",
+     "short": "SPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premiership",
+   "home": "Falkirk FC",
+   "away": "Dundee United",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 39,
+      "draw": 28,
+      "away": 33
+     }
+    }
+   ],
+   "positions": {
+    "home": 4,
+    "away": 5
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "4jJVr1K7",
+    "url": "https://www.flashscore.com/match/4jJVr1K7/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Falkirk",
+    "away": "Dundee Utd",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). A fourth-versus-fifth game: one point apart. The earlier match this season was a 1-1 draw; the last five meetings averaged 3.2 goals.",
+    "strengths": {
+     "home": "Fourth on 27 points (W7 D6 L6, 26-21); three draws and two losses in five, 2-2 at St Mirren; Jacob Murrell nine goals, four in his last four; Liam Henderson and Ryan Strain out.",
+     "away": "Fifth on 26 points (W7 D5 L6, 26-30); won 1-0 over Kilmarnock."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Premiership",
+     "short": "SPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premiership",
+   "home": "St. Johnstone FC",
+   "away": "Aberdeen FC",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 42,
+      "draw": 29,
+      "away": 29
+     }
+    }
+   ],
+   "positions": {
+    "home": 6,
+    "away": 11
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "0fAfaM4l",
+    "url": "https://www.flashscore.com/match/0fAfaM4l/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "St Johnstone",
+    "away": "Aberdeen",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). St Johnstone won 1-0 at Aberdeen earlier this season; neither side is in form, and St Johnstone have a better league position.",
+    "strengths": {
+     "home": "Sixth on 21 points (W5 D6 L7, 29-35); drew 2-2 at Hibernian, one win in five; Josh Campbell six goals.",
+     "away": "11th on 18 points (W5 D3 L11, 22-32); lost 3-0 to Celtic, one win in five; Kevin Nisbet seven goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Premiership",
+     "short": "SPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "Premiership",
+     "short": "SPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "US Avellino 1912",
+   "away": "Juve Stabia",
+   "kickoff": "2026-12-26T16:15:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 47,
+      "draw": 28,
+      "away": 25
+     }
+    }
+   ],
+   "positions": {
+    "home": 5,
+    "away": 10
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Jupiler Pro League",
+   "home": "Oud-Heverlee Leuven",
+   "away": "KVC Westerlo",
+   "kickoff": "2026-12-26T17:15:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 41,
+      "draw": 28,
+      "away": 31
+     }
+    }
+   ],
+   "positions": {
+    "home": 13,
+    "away": 12
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "61Y88i86",
+    "url": "https://www.flashscore.com/match/61Y88i86/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Leuven",
+    "away": "Westerlo",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Leuven have drawn one and lost four of the last five meetings; Westerlo have been unbeaten in their last 10 against them.",
+    "strengths": {
+     "home": "13th on 16 points (W4 D4 L7, 16-21); lost 1-0 at Antwerp; Henok Teklab out (ankle).",
+     "away": "11th on 17 points (W5 D2 L8, 30-37); beat Gent 3-2 but one win in five before that; Norman Bassette 10 goals (second in the league)."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Hull City",
+   "away": "Liverpool",
+   "kickoff": "2026-12-26T17:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 9,
+    "away": 4
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 19,
+      "draw": 25,
+      "away": 56
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "hxTNa4T7",
+    "url": "https://www.flashscore.com/match/hxTNa4T7/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "Peter Stavrinou",
+    "home": "Hull",
+    "away": "Liverpool",
+    "pick": {
+     "market": null,
+     "selection": "",
+     "covers": null,
+     "text": "The Reds\u2019 Boxing Day record and tendency to strike first on the road point to Liverpool/Liverpool in the HT/FT market being a wise choice."
+    },
+    "synopsis": "Writer preview. Hull have won only three of 22 meetings with Liverpool (D5 L14) though all three came at home. The writer's pick is Liverpool/Liverpool in the half-time/full-time market (leading at half-time and winning).",
+    "strengths": {
+     "home": "Mid-table after a five-game unbeaten run before losing 2-1 at Manchester City; won one of their last eight Boxing Day league games; one of two sides yet to concede more than two in a game; captain Lewie Coyle and top scorer Oli McBurnie ruled out; seven of the last nine home games under 2.5 goals.",
+     "away": "Gakpo scored twice last time; unbeaten in 21 league games against newly promoted sides; tend to score first away."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "Kilmarnock",
+   "away": "Rangers",
+   "kickoff": "2026-12-26T17:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 12,
+    "away": 1
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 12,
+      "draw": 22,
+      "away": 66
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "UBJO4rsR",
+    "url": "https://www.flashscore.com/match/UBJO4rsR/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "Kilmarnock",
+    "away": "Rangers",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Rangers lead the league and have won the last six meetings; Kilmarnock lost all of the last five, which averaged 4.6 goals.",
+    "strengths": {
+     "home": "12th on 18 points (W5 D3 L11, 24-38); lost 1-0 at Dundee Utd but three wins in five; Greg Kiltie seven goals, three in his last three; Max Stryjek out.",
+     "away": "First on 45 points (W14 D3 L1, 37-15); won all of their last five, 4-1 against Hearts; Ryan Naderi 11 goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Jupiler Pro League",
+   "home": "RAAL La Louvi\u00e8re",
+   "away": "Beveren",
+   "kickoff": "2026-12-26T19:45:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 33,
+      "draw": 28,
+      "away": 39
+     }
+    }
+   ],
+   "positions": {
+    "home": 17,
+    "away": 10
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "WMY1UYUP",
+    "url": "https://www.flashscore.com/match/WMY1UYUP/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "",
+    "home": "RAAL La Louviere",
+    "away": "Beveren",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Beveren are eight places higher; the only meetings in the preview were a 0-0 draw and one other drawn-or-won game for La Louviere (one win, one draw from two), so there is little head-to-head history.",
+    "strengths": {
+     "home": "17th on 12 points (W3 D3 L9, goal difference -12); drew 3-3 at Lommel; Mustapha Isah eight goals, Elias Filet two in his last game.",
+     "away": "Ninth on 18 points (W5 D3 L7, goal difference -6); drew 1-1 with Mechelen; Jearl Margaritha four goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Jupiler Pro League",
+   "home": "Standard Li\u00e8ge",
+   "away": "St. Gilloise",
+   "kickoff": "2026-12-26T19:45:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 18,
+      "draw": 25,
+      "away": 57
+     }
+    }
+   ],
+   "positions": {
+    "home": 7,
+    "away": 1
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Newcastle United",
+   "away": "Manchester City",
+   "kickoff": "2026-12-26T20:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 8,
+    "away": 2
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 30,
+      "draw": 27,
+      "away": 43
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "MB9mGPDl",
+    "url": "https://www.flashscore.com/match/MB9mGPDl/",
+    "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+    "author": "Ben Olawumi",
+    "home": "Newcastle",
+    "away": "Manchester City",
+    "pick": {
+     "market": "Match result",
+     "selection": "Newcastle to win",
+     "covers": [
+      "home"
+     ],
+     "text": "Even if Newcastle are beaten, their form of late suggests Newcastle to win either half is viable here."
+    },
+    "synopsis": "Writer preview. City have dominated the fixture; Newcastle are the in-form side. The writer's pick is Newcastle to win either half, which covers no outcome.",
+    "strengths": {
+     "home": "Won four of their last five (4-1 over ten-man Brentford); Harvey Barnes six goals in six games; Dan Burn and Sven Botman hoping to be fit; long injury list and Yoane Wissa suspended; have won just twice at home in the league this season.",
+     "away": "Last six away games saw both teams score; Newcastle have won just one of the last 14 league meetings (D3 L10), but that one came last season (2-1); Kovacic still out."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Women",
+   "home": "Melbourne City Women",
+   "away": "Sydney FC Women",
+   "kickoff": "2026-12-27T04:15:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Women",
+   "home": "Adelaide United Women",
+   "away": "Central Coast Mariners Women",
+   "kickoff": "2026-12-27T05:50:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Men",
+   "home": "Melbourne City",
+   "away": "Auckland FC",
+   "kickoff": "2026-12-27T07:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Men",
+   "home": "Adelaide United",
+   "away": "Central Coast Mariners",
+   "kickoff": "2026-12-27T09:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Florida Panthers",
+   "away": "Tampa Bay Lightning",
+   "kickoff": "2026-12-26T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.22,
+      "away": 2.96
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_fla_tb",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 52.4,
+      "away": 47.6
+     }
+    }
+   ],
+   "venue": {
+    "name": "Amerant Bank Arena",
+    "city": "Sunrise",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 5,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Boston Bruins",
+   "away": "New York Islanders",
+   "kickoff": "2026-12-27T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.24,
+      "away": 2.95
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_bos_nyi",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 54.5,
+      "away": 45.5
+     }
+    }
+   ],
+   "venue": {
+    "name": "TD Garden",
+    "city": "Boston",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Buffalo Sabres",
+   "away": "New Jersey Devils",
+   "kickoff": "2026-12-27T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.02,
+      "away": 3.36
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_buf_nj",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 47.5,
+      "away": 52.5
+     }
+    }
+   ],
+   "venue": {
+    "name": "KeyBank Center",
+    "city": "Buffalo",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 2,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Montreal Canadiens",
+   "away": "Toronto Maple Leafs",
+   "kickoff": "2026-12-27T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.54,
+      "away": 2.74
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_mtl_tor",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 62.0,
+      "away": 38.0
+     }
+    }
+   ],
+   "venue": {
+    "name": "Bell Centre",
+    "city": "Montreal",
+    "country": "Canada"
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 16,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Carolina Hurricanes",
+   "away": "Pittsburgh Penguins",
+   "kickoff": "2026-12-27T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 4.06,
+      "away": 2.3
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_car_pit",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 70.8,
+      "away": 29.2
+     }
+    }
+   ],
+   "venue": {
+    "name": "Lenovo Center",
+    "city": "Raleigh",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 15,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Nashville Predators",
+   "away": "Detroit Red Wings",
+   "kickoff": "2026-12-27T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.28,
+      "away": 2.81
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_nsh_det",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 57.8,
+      "away": 42.2
+     }
+    }
+   ],
+   "venue": {
+    "name": "Bridgestone Arena",
+    "city": "Nashville",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 14,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Minnesota Wild",
+   "away": "Winnipeg Jets",
+   "kickoff": "2026-12-27T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.52,
+      "away": 2.67
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_min_wpg",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 62.9,
+      "away": 37.1
+     }
+    }
+   ],
+   "venue": {
+    "name": "Grand Casino Arena",
+    "city": "Saint Paul",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 9,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Washington Capitals",
+   "away": "Columbus Blue Jackets",
+   "kickoff": "2026-12-27T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.59,
+      "away": 2.73
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_wsh_cbj",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 61.4,
+      "away": 38.6
+     }
+    }
+   ],
+   "venue": {
+    "name": "Capital One Arena",
+    "city": "Washington",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 12,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Calgary Flames",
+   "away": "Vancouver Canucks",
+   "kickoff": "2026-12-27T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.52,
+      "away": 2.83
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_cgy_van",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 60.0,
+      "away": 40.0
+     }
+    }
+   ],
+   "venue": {
+    "name": "Scotiabank Saddledome",
+    "city": "Calgary",
+    "country": "Canada"
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 16,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Los Angeles Kings",
+   "away": "Utah Mammoth",
+   "kickoff": "2026-12-27T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.1,
+      "away": 3.17
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_la_uta",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 49.0,
+      "away": 51.0
+     }
+    }
+   ],
+   "venue": {
+    "name": "crypto.com Arena",
+    "city": "Los Angeles",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "San Jose Sharks",
+   "away": "Vegas Golden Knights",
+   "kickoff": "2026-12-27T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 3.01,
+      "away": 3.44
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_89_sj_vgk",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 40.3,
+      "away": 59.7
+     }
+    }
+   ],
+   "venue": {
+    "name": "SAP Center at San Jose",
+    "city": "San Jose",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 4,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Indianapolis Colts",
+   "away": "Cincinnati Bengals",
+   "kickoff": "2026-12-26T21:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 21.9,
+      "away": 28.65
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_ind_cin",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 23.1,
+      "away": 76.9
+     },
+     "score": {
+      "home": 22,
+      "away": 31
+     }
+    }
+   ],
+   "venue": {
+    "name": "Lucas Oil Stadium",
+    "city": "Indianapolis",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 4,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Minnesota Vikings",
+   "away": "Washington Commanders",
+   "kickoff": "2026-12-27T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "score": {
+      "home": 26.03,
+      "away": 21.02
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_min_was",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 72.4,
+      "away": 27.6
+     },
+     "score": {
+      "home": 25,
+      "away": 18
+     }
+    }
+   ],
+   "venue": {
+    "name": "U.S. Bank Stadium",
+    "city": "Minneapolis",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 10,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Washington Wizards",
+   "away": "Portland Trail Blazers",
+   "kickoff": "2026-12-26T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_68_was_por",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 33.0,
+      "away": 67.0
+     },
+     "score": {
+      "home": 109,
+      "away": 114
+     }
+    }
+   ],
+   "venue": {
+    "name": "Capital One Arena",
+    "city": "Washington"
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Atlanta Hawks",
+   "away": "Charlotte Hornets",
+   "kickoff": "2026-12-26T20:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_68_atl_cha",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 70.4,
+      "away": 29.6
+     },
+     "score": {
+      "home": 111,
+      "away": 105
+     }
+    }
+   ],
+   "venue": {
+    "name": "State Farm Arena",
+    "city": "Atlanta"
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 12,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Utah Jazz",
+   "away": "Indiana Pacers",
+   "kickoff": "2026-12-26T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_68_uta_ind",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 39.0,
+      "away": 61.0
+     },
+     "score": {
+      "home": 114,
+      "away": 117
+     }
+    }
+   ],
+   "venue": {
+    "name": "Delta Center",
+    "city": "Salt Lake City"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 10,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Brooklyn Nets",
+   "away": "New Orleans Pelicans",
+   "kickoff": "2026-12-26T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_68_bkn_nop",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 59.1,
+      "away": 40.9
+     },
+     "score": {
+      "home": 114,
+      "away": 111
+     }
+    }
+   ],
+   "venue": {
+    "name": "Barclays Center",
+    "city": "Brooklyn"
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 13,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Orlando Magic",
+   "away": "Toronto Raptors",
+   "kickoff": "2026-12-27T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_68_orl_tor",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 62.6,
+      "away": 37.4
+     },
+     "score": {
+      "home": 110,
+      "away": 106
+     }
+    }
+   ],
+   "venue": {
+    "name": "Kia Center",
+    "city": "Orlando"
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 11,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Chicago Bulls",
+   "away": "Detroit Pistons",
+   "kickoff": "2026-12-27T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_68_chi_det",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 37.2,
+      "away": 62.8
+     },
+     "score": {
+      "home": 112,
+      "away": 115
+     }
+    }
+   ],
+   "venue": {
+    "name": "United Center",
+    "city": "Chicago"
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 5,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Dallas Mavericks",
+   "away": "Phoenix Suns",
+   "kickoff": "2026-12-27T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_68_dal_phx",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 59.5,
+      "away": 40.5
+     },
+     "score": {
+      "home": 112,
+      "away": 110
+     }
+    }
+   ],
+   "venue": {
+    "name": "American Airlines Center",
+    "city": "Dallas"
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 10,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "LA Clippers",
+   "away": "Memphis Grizzlies",
+   "kickoff": "2026-12-27T03:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261226"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_68_lac_mem",
+     "fetched_at": "2026-12-26T09:06:10.123773+00:00",
+     "probs": {
+      "home": 26.0,
+      "away": 74.0
+     },
+     "score": {
+      "home": 107,
+      "away": 114
+     }
+    }
+   ],
+   "venue": {
+    "name": "Intuit Dome",
+    "city": "Inglewood"
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 5,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Northwestern Wildcats",
+   "away": "Virginia Cavaliers",
+   "kickoff": "2026-12-26T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Yankee Stadium",
+    "city": "Bronx",
+    "country": "USA"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Pittsburgh Panthers",
+   "away": "James Madison Dukes",
+   "kickoff": "2026-12-26T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Fenway Park",
+    "city": "Boston",
+    "country": "USA"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "North Carolina Tar Heels",
+   "away": "Illinois Fighting Illini",
+   "kickoff": "2026-12-26T20:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Bank of America Stadium",
+    "city": "Charlotte",
+    "country": "USA"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Central Michigan Chippewas",
+   "away": "Marshall Thundering Herd",
+   "kickoff": "2026-12-26T22:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hancock Whitney Stadium",
+    "city": "Mobile",
+    "country": "USA"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "UCF Knights",
+   "away": "Minnesota Golden Gophers",
+   "kickoff": "2026-12-27T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Mountain America Stadium",
+    "city": "Tempe",
+    "country": "USA"
+   },
+   "neutral": true
+  },
+  {
+   "sport": "rugby",
+   "competition": "Gallagher Prem",
+   "home": "Bristol Rugby",
+   "away": "Newcastle Falcons",
+   "kickoff": "2026-12-26T15:05:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Ashton Gate",
+    "city": "Bristol"
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Gallagher Prem table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "Gallagher Prem table",
+     "short": "",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "Gallagher Prem",
+   "home": "Sale Sharks",
+   "away": "Gloucester Rugby",
+   "kickoff": "2026-12-26T17:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "CorpAcq Stadium",
+    "city": "Salford"
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Gallagher Prem table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Gallagher Prem table",
+     "short": "",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "United Rugby Championship",
+   "home": "Dragons",
+   "away": "Cardiff Blues",
+   "kickoff": "2026-12-26T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Rodney Parade",
+    "city": "Newport"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "United Rugby Championship",
+   "home": "Ospreys",
+   "away": "Scarlets",
+   "kickoff": "2026-12-26T17:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261226"
+   ],
+   "models": [],
+   "venue": {
+    "name": "St Helen's Rugby and Cricket Ground",
+    "city": "Swansea"
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    }
+   }
+  }
+ ]
+}

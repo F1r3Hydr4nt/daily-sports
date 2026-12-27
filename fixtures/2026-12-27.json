@@ -1,0 +1,3503 @@
+{
+ "generated_at": "2026-12-27T09:06:02.491435+00:00",
+ "skipped": [
+  "dimers.com NBA: 12 games listed, 12 inside the window, 12 attached to 12 ESPN NBA fixtures (12 with a projected score)",
+  "dimers.com NHL: 7 games listed, 7 inside the window, 7 attached to 7 ESPN NHL fixtures (0 with a projected score)",
+  "dimers.com NFL: 16 games listed, 9 inside the window, 9 attached to 9 ESPN NFL fixtures (9 with a projected score)",
+  "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
+  "flashscore.com: 262 football matches in the feed; 19 modelled fixtures matched, 10 have a written preview, 3 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "planetrugby.com: 2 prediction articles read (0 failed), 9 matches parsed, 5 attached to rugby fixtures; not matched to a fixture in the window: Bristol Bears v Newcastle Red Bulls, Sale Sharks v Gloucester Rugby, Dragons v Cardiff, Ospreys v Scarlets",
+  "vibrez-rugby.com: 7 recent Top 14 articles read (0 failed), 7 attached to fixtures",
+  "rugby4cast.substack.com: post 'Weekend Predictions' (2026-12-26), 12 prediction images saved to out/rugby4cast (read them and write rugby4cast/YYYY-MM-DD.json, prompt step 3f)",
+  "league tables: 19 football fixtures carry a Predicd league place for at least one team",
+  "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
+  "darts: no collector yet, not covered in this run",
+  "snooker: no collector yet, not covered in this run",
+  "boxing: no collector yet, not covered in this run",
+  "GAA: no collector yet, not covered in this run",
+  "horse and greyhound racing: no collector yet, not covered in this run",
+  "esports: no collector yet, not covered in this run"
+ ],
+ "fixtures": [
+  {
+   "sport": "football",
+   "competition": "A-League Men",
+   "home": "Adelaide United",
+   "away": "Central Coast Mariners",
+   "kickoff": "2026-12-27T09:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "live",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Modena",
+   "away": "Palermo",
+   "kickoff": "2026-12-27T11:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 2,
+    "away": 1
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 43,
+      "draw": 29,
+      "away": 28
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "Hearts",
+   "away": "Hibernian",
+   "kickoff": "2026-12-27T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 3,
+    "away": 11
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 59,
+      "draw": 23,
+      "away": 18
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "dp6H64CE",
+    "url": "https://www.flashscore.com/match/dp6H64CE/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "",
+    "home": "Hearts",
+    "away": "Hibernian",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Hearts have won four of the last five meetings, including the last three, and sit seven places higher.",
+    "strengths": {
+     "home": "Third on 35 points (W11 D2 L5, 50-28); four wins in five but lost 4-1 at Rangers last time; Claudio Braga 11 goals; Blair Spittal a doubt, Ageu and Calvin Miller out.",
+     "away": "10th on 18 points (W5 D3 L10, 22-30); drew 2-2 with St Johnstone, two wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Belgian Jupiler Pro League",
+   "home": "Anderlecht",
+   "away": "Sint-Truidense VV",
+   "kickoff": "2026-12-27T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 3,
+    "away": 13
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 52,
+      "draw": 26,
+      "away": 22
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "zJNuNjNa",
+    "url": "https://www.flashscore.com/match/zJNuNjNa/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "",
+    "home": "Anderlecht",
+    "away": "St. Truiden",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Anderlecht have won their last eight home meetings with St Truiden (3-1 in the last) and are the better-placed side; St Truiden score freely.",
+    "strengths": {
+     "home": "Third on 31 points after 15 games (21-12); four wins and a draw in five, won 2-0 away to Standard last time; Tawfik Bentayeb out.",
+     "away": "12th on 17 points (34 scored, 30 conceded); won 5-1 over Kortrijk, two wins and three draws in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Belgian Jupiler Pro League",
+     "short": "BJPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 13,
+     "league": "Belgian Jupiler Pro League",
+     "short": "BJPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Coventry City",
+   "away": "Chelsea",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 16,
+    "away": 10
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 22,
+      "draw": 25,
+      "away": 53
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "8lNUAUy9",
+    "url": "https://www.flashscore.com/match/8lNUAUy9/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "Chris Wilson",
+    "home": "Coventry",
+    "away": "Chelsea",
+    "pick": {
+     "market": "Match result",
+     "selection": "Coventry to win",
+     "covers": [
+      "home"
+     ],
+     "text": "Coventry are strong at home, and against a Chelsea side who can\u2019t find a consistent rhythm, all the value here lies in backing a home win."
+    },
+    "synopsis": "Writer preview. A strong home record for Coventry against an inconsistent Chelsea. The writer's pick is a Coventry win.",
+    "strengths": {
+     "home": "Winless in three (D1 L2) but four points above the drop zone; ten defeats in 16, the most at this stage since 2000/01; failed to score before half-time in 12 of 16; Caleb Yirenkyi has committed 21 fouls.",
+     "away": "Have won none of the last eight league visits to Coventry (D4 L4) but are unbeaten in seven meetings; conceded 43 away goals in 2026; Pedro Neto involved in five goals in four away league games."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Arezzo",
+   "away": "L.R. Vicenza Virtus",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 42,
+      "draw": 28,
+      "away": 30
+     }
+    }
+   ],
+   "positions": {
+    "home": 15,
+    "away": 20
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 20,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "F.C. S\u00fcdtirol",
+   "away": "Carrarese Calcio",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 33,
+      "draw": 28,
+      "away": 39
+     }
+    }
+   ],
+   "positions": {
+    "home": 5,
+    "away": 7
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Mantova 1911",
+   "away": "Calcio Padova",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 59,
+      "draw": 23,
+      "away": 18
+     }
+    }
+   ],
+   "positions": {
+    "home": 3,
+    "away": 17
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 17,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "US Catanzaro 1929",
+   "away": "FC Empoli",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 50,
+      "draw": 27,
+      "away": 23
+     }
+    }
+   ],
+   "positions": {
+    "home": 16,
+    "away": 19
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 19,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "US Cremonese",
+   "away": "Ascoli Calcio",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 43,
+      "draw": 28,
+      "away": 29
+     }
+    }
+   ],
+   "positions": {
+    "home": 13,
+    "away": 6
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Virtus Entella",
+   "away": "Benevento Calcio",
+   "kickoff": "2026-12-27T14:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 31,
+      "draw": 29,
+      "away": 40
+     }
+    }
+   ],
+   "positions": {
+    "home": 18,
+    "away": 8
+   },
+   "table": {
+    "home": {
+     "pos": 18,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Championship",
+   "home": "Dundela",
+   "away": "H&W Welders",
+   "kickoff": "2026-12-27T15:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Jupiler Pro League",
+   "home": "KRC Genk",
+   "away": "Lommel SK",
+   "kickoff": "2026-12-27T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 65,
+      "draw": 21,
+      "away": 14
+     }
+    }
+   ],
+   "positions": {
+    "home": 6,
+    "away": 11
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "rqRmLUiC",
+    "url": "https://www.flashscore.com/match/rqRmLUiC/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "",
+    "home": "Genk",
+    "away": "Lommel SK",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). First ever meeting. Genk are higher with the league's more settled scoring; Lommel have drawn six of 15.",
+    "strengths": {
+     "home": "Sixth on 22 points (W6 D4 L5, 27-22); won 3-2 at Charleroi, two wins in five; Rafiu Durosinmi nine goals.",
+     "away": "10th on 18 points (W4 D6 L5, 20-20); drew 3-3 with La Louviere; Don-Angelo Konadu eight goals, five of them in four of his last five games."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 11,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Primeira Liga",
+   "home": "CD Santa Clara",
+   "away": "CF Estrela Amadora",
+   "kickoff": "2026-12-27T15:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 50,
+      "draw": 27,
+      "away": 23
+     }
+    }
+   ],
+   "positions": {
+    "home": 4,
+    "away": 14
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "QomInc6c",
+    "url": "https://www.flashscore.com/match/QomInc6c/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "",
+    "home": "Santa Clara",
+    "away": "Estrela",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Santa Clara are unbeaten in four home meetings with Estrela (one win, three draws) and ten places higher.",
+    "strengths": {
+     "home": "Fourth on 26 points (W7 D5 L3, 21-13); drew 1-1 with Vitoria Guimaraes; Goncalo Paciencia and Lucas Soares doubts.",
+     "away": "14th on 15 points (W3 D6 L6, 22-27); drew 1-1 with Maritimo; Leandro Antonetti six goals."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "AFC Champions League Elite\u00a0League Phase",
+   "home": "Al-Nassr",
+   "away": "Al Wasl",
+   "kickoff": "2026-12-27T16:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Cesena",
+   "away": "Pisa",
+   "kickoff": "2026-12-27T16:15:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 14,
+    "away": 9
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 31,
+      "draw": 29,
+      "away": 40
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 9,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Manchester United",
+   "away": "Nottingham Forest",
+   "kickoff": "2026-12-27T16:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 20,
+    "away": 13
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 46,
+      "draw": 29,
+      "away": 25
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "hdJHLojR",
+    "url": "https://www.flashscore.com/match/hdJHLojR/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "Ryan Fisher",
+    "home": "Manchester Utd",
+    "away": "Nottingham",
+    "pick": {
+     "market": "Over 3.5 goals",
+     "selection": "",
+     "covers": null,
+     "text": "United\u2019s defensive vulnerability combined with an attack still capable of great potency makes over 3.5 goals an appealing option regardless of their opponents."
+    },
+    "synopsis": "Writer preview. United have won seven of nine home league games against Forest but are defensively vulnerable. The writer's pick is over 3.5 goals, which covers no outcome.",
+    "strengths": {
+     "home": "Bottom of the table at Christmas for the first time in 90 years after a 3-2 defeat to Arsenal; hit the woodwork a league-high 12 times; Bruno Fernandes 11 goals and 18 assists in 2026.",
+     "away": "Have avoided defeat in the run quoted; Liam Delap four goals in six league games; just one of their last nine games had a goalless first half."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 20,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 13,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Belgian Jupiler Pro League",
+   "home": "Gent",
+   "away": "Antwerp",
+   "kickoff": "2026-12-27T17:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 5,
+    "away": 15
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 54,
+      "draw": 25,
+      "away": 21
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "jBRhCZ8s",
+    "url": "https://www.flashscore.com/match/jBRhCZ8s/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "",
+    "home": "Gent",
+    "away": "Antwerp",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Gent have won three of the last five meetings, but Antwerp have been unbeaten in their last 14 visits to Gent (seven wins, seven draws).",
+    "strengths": {
+     "home": "Fifth on 29 points (W9 D2 L4, 25-15); lost 3-2 at Westerlo, one win in five; Josue Vergara six goals; Balikwisha and Ngom out.",
+     "away": "15th on 16 points (W4 D4 L7, 23-29); beat Leuven 1-0."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Belgian Jupiler Pro League",
+     "short": "BJPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "Belgian Jupiler Pro League",
+     "short": "BJPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Jupiler Pro League",
+   "home": "KV Mechelen",
+   "away": "SV Zulte Waregem",
+   "kickoff": "2026-12-27T18:15:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 30,
+      "draw": 29,
+      "away": 41
+     }
+    }
+   ],
+   "positions": {
+    "home": 16,
+    "away": 9
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "vFWG6VxJ",
+    "url": "https://www.flashscore.com/match/vFWG6VxJ/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "",
+    "home": "KV Mechelen",
+    "away": "Waregem",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Mechelen are bottom-three and winless in five; they beat Waregem 2-1 last season and are unbeaten in four home meetings with them.",
+    "strengths": {
+     "home": "16th on 13 points (W3 D4 L8, 16-33); five without a win, drew 1-1 at Beveren; Myron van Brederode five goals; Shina Ayodele, Massimo Decoene and Marco Decherf out.",
+     "away": "Eighth on 19 points (W5 D4 L6, 23-27); unbeaten in four, 3-3 at Cercle."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 9,
+     "league": "Jupiler Pro League",
+     "short": "BPL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Serie B",
+   "home": "Sampdoria",
+   "away": "Verona",
+   "kickoff": "2026-12-27T18:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 10,
+    "away": 12
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 32,
+      "draw": 29,
+      "away": 39
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Serie B",
+     "short": "SB",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Crystal Palace",
+   "away": "Arsenal",
+   "kickoff": "2026-12-27T19:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 19,
+    "away": 1
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 15,
+      "draw": 23,
+      "away": 62
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "GEQx986L",
+    "url": "https://www.flashscore.com/match/GEQx986L/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "John Pennington",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "pick": {
+     "market": "Over 2.5 goals",
+     "selection": "",
+     "covers": null,
+     "text": "With three of Crystal Palace\u2019s last five league games producing at least three goals after half-time, and Arsenal having a superb record after the break, backing over 2.5 second-half goals has some appeal."
+    },
+    "synopsis": "Writer preview. Arsenal dominate this fixture; the writer's angle is over 2.5 second-half goals, which covers no outcome.",
+    "strengths": {
+     "home": "Conceded four second-half injury-time goals in December (most in a month) after throwing a 2-0 lead at Sunderland; failed to score before the 90th minute in three of their last four home games; Dario Osorio five goal contributions in three starts.",
+     "away": "Have won nine of the last ten meetings and five of their last six at Selhurst Park; best second-half record in the league; Kai Havertz scored in each of the last two games."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 19,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Women",
+   "home": "Western Sydney Wanderers Women",
+   "away": "Canberra United Women",
+   "kickoff": "2026-12-28T06:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Men",
+   "home": "Sydney FC",
+   "away": "Macarthur FC",
+   "kickoff": "2026-12-28T08:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 3,
+    "away": 4
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 46,
+      "draw": 28,
+      "away": 26
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "04aRgYaC",
+    "url": "https://www.flashscore.com/match/04aRgYaC/",
+    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "author": "",
+    "home": "Sydney FC",
+    "away": "Macarthur FC",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Sydney have won the last three meetings (four of the last five) and are a point clear.",
+    "strengths": {
+     "home": "Third on 15 points after eight games (W4 D3 L1, 12-7); won 2-1 over Perth, three wins and two draws in five; Gabriel Popovic four goals in six.",
+     "away": "Fourth on 14 points (W4 D2 L2, 11-8); lost 3-2 to Central Coast; Ryan Fraser three goals and five assists."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "A-League Men",
+     "short": "ALM",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "A-League Men",
+     "short": "ALM",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Chicago Blackhawks",
+   "away": "Philadelphia Flyers",
+   "kickoff": "2026-12-27T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 2.72,
+      "away": 3.23
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_90_chi_phi",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 42.5,
+      "away": 57.5
+     }
+    }
+   ],
+   "venue": {
+    "name": "United Center",
+    "city": "Chicago",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 13,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "St. Louis Blues",
+   "away": "New York Rangers",
+   "kickoff": "2026-12-27T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 3.22,
+      "away": 2.97
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_90_stl_nyr",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 54.9,
+      "away": 45.0
+     }
+    }
+   ],
+   "venue": {
+    "name": "Enterprise Center",
+    "city": "St. Louis",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 9,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Columbus Blue Jackets",
+   "away": "Edmonton Oilers",
+   "kickoff": "2026-12-27T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 3.02,
+      "away": 3.21
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_90_cbj_edm",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 42.0,
+      "away": 58.0
+     }
+    }
+   ],
+   "venue": {
+    "name": "Nationwide Arena",
+    "city": "Columbus",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 1,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Montreal Canadiens",
+   "away": "Dallas Stars",
+   "kickoff": "2026-12-28T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 2.86,
+      "away": 2.8
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_90_mtl_dal",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 50.2,
+      "away": 49.7
+     }
+    }
+   ],
+   "venue": {
+    "name": "Bell Centre",
+    "city": "Montreal",
+    "country": "Canada"
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 6,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "New Jersey Devils",
+   "away": "Boston Bruins",
+   "kickoff": "2026-12-28T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 3.77,
+      "away": 2.86
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_90_nj_bos",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 61.6,
+      "away": 38.4
+     }
+    }
+   ],
+   "venue": {
+    "name": "Prudential Center",
+    "city": "Newark",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 10,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "New York Islanders",
+   "away": "Ottawa Senators",
+   "kickoff": "2026-12-28T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 2.41,
+      "away": 3.47
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_90_nyi_ott",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 40.6,
+      "away": 59.4
+     }
+    }
+   ],
+   "venue": {
+    "name": "UBS Arena",
+    "city": "Elmont",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 3,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Anaheim Ducks",
+   "away": "Colorado Avalanche",
+   "kickoff": "2026-12-28T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 2.96,
+      "away": 3.67
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_90_ana_col",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 40.0,
+      "away": 59.9
+     }
+    }
+   ],
+   "venue": {
+    "name": "Honda Center",
+    "city": "Anaheim",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 4,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Atlanta Falcons",
+   "away": "Tampa Bay Buccaneers",
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 19.53,
+      "away": 22.01
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_atl_tb",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 37.5,
+      "away": 62.5
+     },
+     "score": {
+      "home": 19,
+      "away": 22
+     }
+    }
+   ],
+   "venue": {
+    "name": "Mercedes-Benz Stadium",
+    "city": "Atlanta",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 11,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Miami Dolphins",
+   "away": "Los Angeles Chargers",
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 19.02,
+      "away": 22.11
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_mia_lac",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 40.9,
+      "away": 59.1
+     },
+     "score": {
+      "home": 19,
+      "away": 22
+     }
+    }
+   ],
+   "venue": {
+    "name": "Hard Rock Stadium",
+    "city": "Miami Gardens",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 15,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "New Orleans Saints",
+   "away": "Arizona Cardinals",
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 24.36,
+      "away": 18.77
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_no_ari",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 72.3,
+      "away": 27.7
+     },
+     "score": {
+      "home": 26,
+      "away": 19
+     }
+    }
+   ],
+   "venue": {
+    "name": "Caesars Superdome",
+    "city": "New Orleans",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 14,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "New York Jets",
+   "away": "New England Patriots",
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 21.06,
+      "away": 17.73
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_nyj_ne",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 60.8,
+      "away": 39.2
+     },
+     "score": {
+      "home": 22,
+      "away": 19
+     }
+    }
+   ],
+   "venue": {
+    "name": "MetLife Stadium",
+    "city": "East Rutherford",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 7,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Pittsburgh Steelers",
+   "away": "Carolina Panthers",
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 18.5,
+      "away": 24.34
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_pit_car",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 39.3,
+      "away": 60.7
+     },
+     "score": {
+      "home": 20,
+      "away": 23
+     }
+    }
+   ],
+   "venue": {
+    "name": "Acrisure Stadium",
+    "city": "Pittsburgh",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 4,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Baltimore Ravens",
+   "away": "Cleveland Browns",
+   "kickoff": "2026-12-27T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 21.7,
+      "away": 19.75
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_bal_cle",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 62.1,
+      "away": 37.9
+     },
+     "score": {
+      "home": 22,
+      "away": 19
+     }
+    }
+   ],
+   "venue": {
+    "name": "M&T Bank Stadium",
+    "city": "Baltimore",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Las Vegas Raiders",
+   "away": "Tennessee Titans",
+   "kickoff": "2026-12-27T21:05:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 25.45,
+      "away": 23.91
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_lv_ten",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 56.5,
+      "away": 43.5
+     },
+     "score": {
+      "home": 26,
+      "away": 25
+     }
+    }
+   ],
+   "venue": {
+    "name": "Allegiant Stadium",
+    "city": "Las Vegas",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 14,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Kansas City Chiefs",
+   "away": "San Francisco 49ers",
+   "kickoff": "2026-12-27T21:25:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 24.3,
+      "away": 24.77
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_kc_sf",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 39.0,
+      "away": 61.0
+     },
+     "score": {
+      "home": 22,
+      "away": 25
+     }
+    }
+   ],
+   "venue": {
+    "name": "Arrowhead Stadium",
+    "city": "Kansas City",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 1,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nfl",
+   "competition": "NFL",
+   "home": "Dallas Cowboys",
+   "away": "Jacksonville Jaguars",
+   "kickoff": "2026-12-28T01:20:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nfl/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nfl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "score": {
+      "home": 27.76,
+      "away": 28.69
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nfl/predictions/2026_16_dal_jax",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 37.6,
+      "away": 62.4
+     },
+     "score": {
+      "home": 25,
+      "away": 29
+     }
+    }
+   ],
+   "venue": {
+    "name": "AT&T Stadium",
+    "city": "Arlington",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "National Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 3,
+     "league": "American Football Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Houston Rockets",
+   "away": "Oklahoma City Thunder",
+   "kickoff": "2026-12-27T20:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_hou_okc",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 88.6,
+      "away": 11.4
+     },
+     "score": {
+      "home": 116,
+      "away": 102
+     }
+    }
+   ],
+   "venue": {
+    "name": "Toyota Center (Houston)",
+    "city": "Houston"
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 9,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Cleveland Cavaliers",
+   "away": "Washington Wizards",
+   "kickoff": "2026-12-27T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_cle_was",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 80.3,
+      "away": 19.7
+     },
+     "score": {
+      "home": 119,
+      "away": 109
+     }
+    }
+   ],
+   "venue": {
+    "name": "Rocket Arena",
+    "city": "Cleveland"
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 14,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Miami Heat",
+   "away": "Charlotte Hornets",
+   "kickoff": "2026-12-27T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_mia_cha",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 79.1,
+      "away": 20.9
+     },
+     "score": {
+      "home": 115,
+      "away": 105
+     }
+    }
+   ],
+   "venue": {
+    "name": "Kaseya Center",
+    "city": "Miami"
+   },
+   "table": {
+    "home": {
+     "pos": 3,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 11,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "New York Knicks",
+   "away": "Brooklyn Nets",
+   "kickoff": "2026-12-27T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_nyk_bkn",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 80.5,
+      "away": 19.5
+     },
+     "score": {
+      "home": 112,
+      "away": 102
+     }
+    }
+   ],
+   "venue": {
+    "name": "Madison Square Garden",
+    "city": "New York"
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 13,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Orlando Magic",
+   "away": "Milwaukee Bucks",
+   "kickoff": "2026-12-27T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_orl_mil",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 72.1,
+      "away": 27.9
+     },
+     "score": {
+      "home": 114,
+      "away": 107
+     }
+    }
+   ],
+   "venue": {
+    "name": "Kia Center",
+    "city": "Orlando"
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 15,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Sacramento Kings",
+   "away": "Utah Jazz",
+   "kickoff": "2026-12-27T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_sac_uta",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 39.5,
+      "away": 60.5
+     },
+     "score": {
+      "home": 115,
+      "away": 118
+     }
+    }
+   ],
+   "venue": {
+    "name": "Golden 1 Center",
+    "city": "Sacramento"
+   },
+   "table": {
+    "home": {
+     "pos": 15,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 12,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Detroit Pistons",
+   "away": "Portland Trail Blazers",
+   "kickoff": "2026-12-28T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_det_por",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 63.2,
+      "away": 36.8
+     },
+     "score": {
+      "home": 111,
+      "away": 108
+     }
+    }
+   ],
+   "venue": {
+    "name": "Little Caesars Arena",
+    "city": "Detroit"
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 8,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "San Antonio Spurs",
+   "away": "Atlanta Hawks",
+   "kickoff": "2026-12-28T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_sas_atl",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 68.1,
+      "away": 31.9
+     },
+     "score": {
+      "home": 113,
+      "away": 108
+     }
+    }
+   ],
+   "venue": {
+    "name": "Frost Bank Center",
+    "city": "San Antonio"
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 4,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Denver Nuggets",
+   "away": "Indiana Pacers",
+   "kickoff": "2026-12-28T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_den_ind",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 77.5,
+      "away": 22.5
+     },
+     "score": {
+      "home": 120,
+      "away": 111
+     }
+    }
+   ],
+   "venue": {
+    "name": "Ball Arena",
+    "city": "Denver"
+   },
+   "table": {
+    "home": {
+     "pos": 7,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 9,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Golden State Warriors",
+   "away": "Minnesota Timberwolves",
+   "kickoff": "2026-12-28T01:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_gsw_min",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 43.8,
+      "away": 56.2
+     },
+     "score": {
+      "home": 113,
+      "away": 114
+     }
+    }
+   ],
+   "venue": {
+    "name": "Chase Center",
+    "city": "San Francisco"
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 5,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "LA Clippers",
+   "away": "Philadelphia 76ers",
+   "kickoff": "2026-12-28T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_lac_phi",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 26.1,
+      "away": 73.9
+     },
+     "score": {
+      "home": 106,
+      "away": 114
+     }
+    }
+   ],
+   "venue": {
+    "name": "Intuit Dome",
+    "city": "Inglewood"
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 2,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Los Angeles Lakers",
+   "away": "Memphis Grizzlies",
+   "kickoff": "2026-12-28T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_69_lal_mem",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "probs": {
+      "home": 59.3,
+      "away": 40.7
+     },
+     "score": {
+      "home": 112,
+      "away": 110
+     }
+    }
+   ],
+   "venue": {
+    "name": "crypto.com Arena",
+    "city": "Los Angeles"
+   },
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 4,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Duquesne Dukes",
+   "away": "Cleary University Cougars",
+   "kickoff": "2026-12-27T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261227"
+   ],
+   "models": [],
+   "venue": {
+    "name": "UPMC Cooper Fieldhouse",
+    "city": "Pittsburgh"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Saint Louis Billikens",
+   "away": "Missouri Baptist Spartans",
+   "kickoff": "2026-12-27T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261227"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Chaifetz Arena",
+    "city": "St. Louis"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Sam Houston Bearkats",
+   "away": "Our Lady of the Lake Saints",
+   "kickoff": "2026-12-27T20:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261227"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Bernard G. Johnson Coliseum",
+    "city": "Huntsville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "George Mason Patriots",
+   "away": "McDaniel Green Terror",
+   "kickoff": "2026-12-27T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261227"
+   ],
+   "models": [],
+   "venue": {
+    "name": "EagleBank Arena",
+    "city": "Fairfax"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "LSU Tigers",
+   "away": "Alcorn State Lady Braves",
+   "kickoff": "2026-12-27T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261227"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Pete Maravich Assembly Center",
+    "city": "Baton Rouge"
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Ole Miss Rebels",
+   "away": "Mississippi Valley State Devilettes",
+   "kickoff": "2026-12-27T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261227"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Sandy and John Black Pavilion at Ole Miss",
+    "city": "Oxford"
+   },
+   "table": {
+    "home": {
+     "pos": 21,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "Gallagher Prem",
+   "home": "Exeter Chiefs",
+   "away": "Saracens",
+   "kickoff": "2026-12-27T15:05:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Planet Rugby",
+     "kind": "human-pick",
+     "source": "planetrugby.com",
+     "url": "https://www.planetrugby.com/news/prem-rugby-round-eight-26-27-predictions-teams-kick-off-times-how-to-watch",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "pick": {
+      "winner": "home",
+      "margin": 5
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 57.0,
+      "away": 41.0
+     },
+     "score": {
+      "home": 28,
+      "away": 25
+     }
+    }
+   ],
+   "venue": {
+    "name": "Sandy Park",
+    "city": "Exeter"
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Gallagher Prem table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "Gallagher Prem table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "rugby_preview": {
+    "source": "planetrugby.com",
+    "url": "https://www.planetrugby.com/news/prem-rugby-round-eight-26-27-predictions-teams-kick-off-times-how-to-watch",
+    "title": "PREM Rugby, round eight: Predictions, teams, kick-off times, how to watch and referee appointments",
+    "author": "Louis Chapman Coombe",
+    "published": "2026-12-26T12:51:54+00:00",
+    "kind": "round",
+    "venue": "Sandy Park",
+    "kickoff": "15:05 (local)",
+    "referee": "Matthew Carley",
+    "broadcast": "TNT Sports 1, UHD and HBO Max",
+    "lineups": true,
+    "strengths": {
+     "home": "Harvey Skinner at 10, Henry Slade at 13, Stephen Varney at 9.",
+     "away": "Maro Itoje captains; Ben Earl at 8, Fergus Burke at 10, Elliot Daly at 15."
+    },
+    "synopsis": "Teams-only article (Prem round eight). Planet Rugby's pick is Exeter by 5. Sandy Park, 15:05, referee Matthew Carley, live on TNT Sports 1 and HBO Max."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "Gallagher Prem",
+   "home": "Bath Rugby",
+   "away": "Leicester Tigers",
+   "kickoff": "2026-12-27T17:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 63.0,
+      "away": 35.0
+     },
+     "score": {
+      "home": 30,
+      "away": 25
+     }
+    }
+   ],
+   "venue": {
+    "name": "Recreation Ground",
+    "city": "Bath"
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Gallagher Prem table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "Gallagher Prem table",
+     "short": "",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "French Top 14",
+   "home": "Pau",
+   "away": "Clermont Auvergne",
+   "kickoff": "2026-12-27T13:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Vibrez Rugby",
+     "kind": "human-pick",
+     "source": "vibrez-rugby.com",
+     "url": "https://vibrez-rugby.com/pau-clermont-analyse-des-statistiques-et-pronostics-3/",
+     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
+     "pick": {
+      "winner": "home",
+      "margin": null
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 86.0,
+      "away": 12.0
+     },
+     "score": {
+      "home": 35,
+      "away": 15
+     }
+    }
+   ],
+   "venue": {
+    "name": "Stade du Hameau",
+    "city": "Pau"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "vibrez_preview": {
+    "source": "vibrez-rugby.com",
+    "url": "https://vibrez-rugby.com/pau-clermont-analyse-des-statistiques-et-pronostics-3/",
+    "title": "Pau - Clermont: Analyse des statistiques et pronostics",
+    "published": "2026-12-25T14:03:49+0100",
+    "strengths": {
+     "home": "Leaders; six home wins; Rodrigo Marta seven tries, Joe Simmonds 103 points.",
+     "away": "Eighth; one away win; Harry Plummer 115 points; 24 tries conceded away."
+    },
+    "synopsis": "Statistics article for round 13. Its closing pronostic says Clermont face a real test at a solid Pau whose attack and defence could give them the edge; it leans to Pau."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "French Top 14",
+   "home": "Perpignan",
+   "away": "Lyon",
+   "kickoff": "2026-12-27T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Vibrez Rugby",
+     "kind": "human-pick",
+     "source": "vibrez-rugby.com",
+     "url": "https://vibrez-rugby.com/perpignan-lyon-analyse-des-statistiques-et-pronostics-3/",
+     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
+     "pick": {
+      "winner": "away",
+      "margin": null
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 46.0,
+      "away": 51.0
+     },
+     "score": {
+      "home": 24,
+      "away": 28
+     }
+    }
+   ],
+   "venue": {
+    "name": "Stade Aime Giral",
+    "city": "Perpignan"
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "vibrez_preview": {
+    "source": "vibrez-rugby.com",
+    "url": "https://vibrez-rugby.com/perpignan-lyon-analyse-des-statistiques-et-pronostics-3/",
+    "title": "Perpignan - Lyon: Analyse des statistiques et pronostics",
+    "published": "2026-12-25T16:03:38+0100",
+    "strengths": {
+     "home": "Theo Forner seven tries; Antoine Aucagne 78 points.",
+     "away": "Jiuta Wainiqolo and Gabin Lorre seven tries each; Leo Berdeu 83 points."
+    },
+    "synopsis": "Statistics article for round 13. Its closing pronostic has Lyon well placed to dominate with a sharp attack and fairly stable defence, though Perpignan could surprise if they tighten up; it leans to Lyon."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "French Top 14",
+   "home": "Vannes",
+   "away": "La Rochelle",
+   "kickoff": "2026-12-27T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Vibrez Rugby",
+     "kind": "human-pick",
+     "source": "vibrez-rugby.com",
+     "url": "https://vibrez-rugby.com/vannes-la-rochelle-analyse-des-statistiques-et-pronostics-2/",
+     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
+     "pick": {
+      "winner": "away",
+      "margin": null
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 68.0,
+      "away": 30.0
+     },
+     "score": {
+      "home": 30,
+      "away": 21
+     }
+    }
+   ],
+   "venue": {
+    "name": "Stade de la Rabine",
+    "city": "Vannes"
+   },
+   "table": {
+    "away": {
+     "pos": 2,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "vibrez_preview": {
+    "source": "vibrez-rugby.com",
+    "url": "https://vibrez-rugby.com/vannes-la-rochelle-analyse-des-statistiques-et-pronostics-2/",
+    "title": "Vannes - La Rochelle: Analyse des statistiques et pronostics",
+    "published": "2026-12-25T16:33:39+0100",
+    "strengths": {
+     "home": "Mills Sanerivi six tries; determined at home.",
+     "away": "Experienced and effective away."
+    },
+    "synopsis": "Statistics article for round 13. Its closing pronostic gives La Rochelle a slight edge on experience and away wins, saying discipline and taking chances will decide it; it leans to La Rochelle."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "French Top 14",
+   "home": "Castres Olympique",
+   "away": "Bordeaux Begles",
+   "kickoff": "2026-12-27T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Vibrez Rugby",
+     "kind": "human-pick",
+     "source": "vibrez-rugby.com",
+     "url": "https://vibrez-rugby.com/castres-bordeaux-begles-analyse-des-statistiques-et-pronostics-3/",
+     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
+     "pick": {
+      "winner": "away",
+      "margin": null
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 56.0,
+      "away": 42.0
+     },
+     "score": {
+      "home": 28,
+      "away": 26
+     }
+    }
+   ],
+   "venue": {
+    "name": "Stade Pierre Fabre",
+    "city": "Castres"
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "vibrez_preview": {
+    "source": "vibrez-rugby.com",
+    "url": "https://vibrez-rugby.com/castres-bordeaux-begles-analyse-des-statistiques-et-pronostics-3/",
+    "title": "Castres - Bordeaux-B\u00e8gles: Analyse des statistiques et pronostics",
+    "published": "2026-12-25T17:03:09+0100",
+    "strengths": {
+     "home": "Theo Vidal 43 points; backed by the home crowd.",
+     "away": "Thomas Willis six tries; Hugo Reus 69 points; fragile away."
+    },
+    "synopsis": "Statistics article for round 13. Its closing pronostic expects Bordeaux-Begles to prevail on league position and collective strength despite away fragility, with Castres able to trouble them; it leans to Bordeaux."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "French Top 14",
+   "home": "Montpellier Herault",
+   "away": "Bayonne",
+   "kickoff": "2026-12-27T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Vibrez Rugby",
+     "kind": "human-pick",
+     "source": "vibrez-rugby.com",
+     "url": "https://vibrez-rugby.com/montpellier-bayonne-analyse-des-statistiques-et-pronostics-3/",
+     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
+     "pick": {
+      "winner": "home",
+      "margin": null
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 83.0,
+      "away": 15.0
+     },
+     "score": {
+      "home": 33,
+      "away": 16
+     }
+    }
+   ],
+   "venue": {
+    "name": "Septeo Stadium",
+    "city": "Montpellier"
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "vibrez_preview": {
+    "source": "vibrez-rugby.com",
+    "url": "https://vibrez-rugby.com/montpellier-bayonne-analyse-des-statistiques-et-pronostics-3/",
+    "title": "Montpellier - Bayonne: Analyse des statistiques et pronostics",
+    "published": "2026-12-25T17:32:57+0100",
+    "strengths": {
+     "home": "Christopher Tolofua nine tries; Adam Hastings 62 points; efficient and solid defence at home.",
+     "away": "Madosh Tambwe five tries; Joris Segonds 75 points; dangerous attack."
+    },
+    "synopsis": "Statistics article for round 13. Its closing pronostic calls a very open game with Montpellier slight favourites on home efficiency and defence, Bayonne able to surprise; it leans to Montpellier."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "French Top 14",
+   "home": "Racing 92",
+   "away": "Stade Francais Paris",
+   "kickoff": "2026-12-27T17:05:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Vibrez Rugby",
+     "kind": "human-pick",
+     "source": "vibrez-rugby.com",
+     "url": "https://vibrez-rugby.com/racing-92-stade-francais-analyse-des-statistiques-et-pronostics-3/",
+     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
+     "pick": {
+      "winner": "home",
+      "margin": null
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 74.0,
+      "away": 24.0
+     },
+     "score": {
+      "home": 31,
+      "away": 20
+     }
+    }
+   ],
+   "venue": {
+    "name": "Paris La Defense Arena",
+    "city": "Nanterre"
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 4,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "vibrez_preview": {
+    "source": "vibrez-rugby.com",
+    "url": "https://vibrez-rugby.com/racing-92-stade-francais-analyse-des-statistiques-et-pronostics-3/",
+    "title": "Racing 92 - Stade Fran\u00e7ais: Analyse des statistiques et pronostics",
+    "published": "2026-12-25T18:33:07+0100",
+    "strengths": {
+     "home": "Antoine Gibert five tries and 93 points (fourth in the league).",
+     "away": "Louis Carbonel 81 points; weaker away."
+    },
+    "synopsis": "Statistics article for round 13. Its closing pronostic calls an even game between two inconsistent sides, with Racing slightly ahead through home advantage; it leans to Racing."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "French Top 14",
+   "home": "Stade Toulousain",
+   "away": "Toulon",
+   "kickoff": "2026-12-27T20:05:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Vibrez Rugby",
+     "kind": "human-pick",
+     "source": "vibrez-rugby.com",
+     "url": "https://vibrez-rugby.com/toulouse-toulon-analyse-des-statistiques-et-pronostics-2/",
+     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
+     "pick": {
+      "winner": "home",
+      "margin": null
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 82.0,
+      "away": 17.0
+     },
+     "score": {
+      "home": 35,
+      "away": 19
+     }
+    }
+   ],
+   "venue": {
+    "name": "Stadium de Toulouse",
+    "city": "Toulouse"
+   },
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "French Top 14 table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "vibrez_preview": {
+    "source": "vibrez-rugby.com",
+    "url": "https://vibrez-rugby.com/toulouse-toulon-analyse-des-statistiques-et-pronostics-2/",
+    "title": "Toulouse - Toulon: Analyse des statistiques et pronostics",
+    "published": "2026-12-26T07:03:51+0100",
+    "strengths": {
+     "home": "Teddy Thomas and Julien Marchand six tries each; strong at home with a solid defence.",
+     "away": "Melvyn Jaminet 98 points; Rayan Rebbadj five tries."
+    },
+    "synopsis": "Statistics article for round 13. Its closing pronostic gives Toulouse the edge on home form and defence, but says Toulon's individual quality could surprise; it leans to Toulouse."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "United Rugby Championship",
+   "home": "Benetton Treviso",
+   "away": "Zebre",
+   "kickoff": "2026-12-27T13:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Planet Rugby",
+     "kind": "human-pick",
+     "source": "planetrugby.com",
+     "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "pick": {
+      "winner": "home",
+      "margin": 7
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 89.0,
+      "away": 10.0
+     },
+     "score": {
+      "home": 35,
+      "away": 15
+     }
+    }
+   ],
+   "venue": {
+    "name": "Stadio Comunale di Monigo",
+    "city": "Treviso"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 16,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "rugby_preview": {
+    "source": "planetrugby.com",
+    "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
+    "title": "URC, Round Eight: Predictions, teams, kick-off times, how to watch and referee appointments",
+    "author": "David Skippers",
+    "published": "2026-12-23T15:26:14+00:00",
+    "kind": "round",
+    "venue": "Stadio Monigo, Treviso",
+    "kickoff": "13:30 IRE & UK / 14:30 ITA / 15:30 SA",
+    "referee": "Clara Munarini (FIR, 2nd league game)",
+    "broadcast": "Sky Italia, Premier Sports, SuperSport, Flo Rugby & URC.tv",
+    "lineups": true,
+    "strengths": {
+     "home": "Jacob Umaga at 10, Lorenzo Cannone at 8, Matt Gallagher at 15.",
+     "away": "Tommaso Allan at 10, Alessandro Fusco captains."
+    },
+    "synopsis": "Teams-only article (URC round eight). Planet Rugby's pick is Benetton by 7. Stadio Monigo, Treviso, 13:30, referee Clara Munarini (second league game), live on Sky Italia and Premier Sports."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "United Rugby Championship",
+   "home": "Edinburgh",
+   "away": "Glasgow Warriors",
+   "kickoff": "2026-12-27T15:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Planet Rugby",
+     "kind": "human-pick",
+     "source": "planetrugby.com",
+     "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "pick": {
+      "winner": "away",
+      "margin": 5
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 52.0,
+      "away": 46.0
+     },
+     "score": {
+      "home": 24,
+      "away": 23
+     }
+    }
+   ],
+   "venue": {
+    "name": "Scottish Gas Murrayfield",
+    "city": "Edinburgh"
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "rugby_preview": {
+    "source": "planetrugby.com",
+    "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
+    "title": "URC, Round Eight: Predictions, teams, kick-off times, how to watch and referee appointments",
+    "author": "David Skippers",
+    "published": "2026-12-23T15:26:14+00:00",
+    "kind": "round",
+    "venue": "Scottish Gas Murrayfield, Edinburgh",
+    "kickoff": "15:00 IRE & UK / 16:00 ITA / 17:00 SA",
+    "referee": "Mike Adamson (SRU, 100th league game)",
+    "broadcast": "Premier Sports, SuperSport, Flo Rugby & URC.tv",
+    "lineups": true,
+    "strengths": {
+     "home": "Magnus Bradbury captains; Darcy Graham and Duhan van der Merwe on the wings, James Grayson at 10.",
+     "away": "Kyle Steyn captains; Sione Tuipulotu at 12, Dan Lancaster at 10, Jamie Ritchie at 6."
+    },
+    "synopsis": "Teams-only article (URC round eight). Planet Rugby's pick is Glasgow by 5. Murrayfield, 15:00, referee Mike Adamson (his 100th league game), live on Premier Sports."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "United Rugby Championship",
+   "home": "Ulster",
+   "away": "Connacht",
+   "kickoff": "2026-12-27T17:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Planet Rugby",
+     "kind": "human-pick",
+     "source": "planetrugby.com",
+     "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "pick": {
+      "winner": "home",
+      "margin": 8
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 71.0,
+      "away": 27.0
+     },
+     "score": {
+      "home": 30,
+      "away": 21
+     }
+    }
+   ],
+   "venue": {
+    "name": "Affidea Stadium",
+    "city": "Belfast"
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "rugby_preview": {
+    "source": "planetrugby.com",
+    "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
+    "title": "URC, Round Eight: Predictions, teams, kick-off times, how to watch and referee appointments",
+    "author": "David Skippers",
+    "published": "2026-12-23T15:26:14+00:00",
+    "kind": "round",
+    "venue": "Affidea Stadium, Belfast",
+    "kickoff": "17:30 IRE & UK / 18:30 ITA / 19:30 SA",
+    "referee": "Andrew Brace (IRFU, 117th league game)",
+    "broadcast": "Premier Sports, SuperSport, Flo Rugby & URC.tv",
+    "lineups": true,
+    "strengths": {
+     "home": "Nick Timoney captains; Stuart McCloskey at 12, Jack Murphy at 10, Nathan Doak at 9.",
+     "away": "Cian Prendergast captains; Mack Hansen on the wing, Sean O'Brien at 7, Ciaran Frawley at 10."
+    },
+    "synopsis": "Teams-only article (URC round eight). Planet Rugby's pick is Ulster by 8. Affidea Stadium, Belfast, 17:30, referee Andrew Brace (117th league game), live on Premier Sports. The article headline notes Rob Baloucoune among Ulster injury concerns."
+   }
+  },
+  {
+   "sport": "rugby",
+   "competition": "United Rugby Championship",
+   "home": "Munster",
+   "away": "Leinster",
+   "kickoff": "2026-12-27T19:45:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/rugby/scoreboard/_/date/20261227"
+   ],
+   "models": [
+    {
+     "name": "Planet Rugby",
+     "kind": "human-pick",
+     "source": "planetrugby.com",
+     "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
+     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "pick": {
+      "winner": "away",
+      "margin": 5
+     }
+    },
+    {
+     "name": "Rugby4Cast",
+     "kind": "statistical-model",
+     "source": "rugby4cast.substack.com",
+     "url": "https://rugby4cast.substack.com/",
+     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "probs": {
+      "home": 33.0,
+      "away": 64.0
+     },
+     "score": {
+      "home": 20,
+      "away": 30
+     }
+    }
+   ],
+   "venue": {
+    "name": "Thomond Park",
+    "city": "Limerick"
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "United Rugby Championship table",
+     "short": "",
+     "labelled": false
+    }
+   },
+   "rugby_preview": {
+    "source": "planetrugby.com",
+    "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
+    "title": "URC, Round Eight: Predictions, teams, kick-off times, how to watch and referee appointments",
+    "author": "David Skippers",
+    "published": "2026-12-23T15:26:14+00:00",
+    "kind": "round",
+    "venue": "Thomond Park, Limerick",
+    "kickoff": "19:45 IRE & UK / 20:45 ITA / 21:45 SA",
+    "referee": "Peter Martin (IRFU, 18th league game)",
+    "broadcast": "TG4, Premier Sports, SuperSport, Flo Rugby & URC.tv",
+    "lineups": true,
+    "strengths": {
+     "home": "Tadhg Beirne captains; JJ Hanrahan at 10, Craig Casey at 9, Alex Nankivell at 12.",
+     "away": "Joey Carbery at 10, Hugo Keenan at 15, James Ryan at 5, Ryan Baird at 6."
+    },
+    "synopsis": "Teams-only article (URC round eight). Planet Rugby's pick is Leinster by 5. Thomond Park, Limerick, 19:45, referee Peter Martin, live on TG4 and Premier Sports."
+   }
+  }
+ ]
+}

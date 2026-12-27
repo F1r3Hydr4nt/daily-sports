@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-27T09:06:02.491435+00:00",
+ "generated_at": "2026-12-27T13:37:22.718291+00:00",
  "skipped": [
   "dimers.com NBA: 12 games listed, 12 inside the window, 12 attached to 12 ESPN NBA fixtures (12 with a projected score)",
   "dimers.com NHL: 7 games listed, 7 inside the window, 7 attached to 7 ESPN NHL fixtures (0 with a projected score)",
   "dimers.com NFL: 16 games listed, 9 inside the window, 9 attached to 9 ESPN NFL fixtures (9 with a projected score)",
   "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
-  "flashscore.com: 262 football matches in the feed; 19 modelled fixtures matched, 10 have a written preview, 3 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "flashscore.com: 263 football matches in the feed; 16 modelled fixtures matched, 8 have a written preview, 3 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
   "planetrugby.com: 2 prediction articles read (0 failed), 9 matches parsed, 5 attached to rugby fixtures; not matched to a fixture in the window: Bristol Bears v Newcastle Red Bulls, Sale Sharks v Gloucester Rugby, Dragons v Cardiff, Ospreys v Scarlets",
-  "vibrez-rugby.com: 7 recent Top 14 articles read (0 failed), 7 attached to fixtures",
+  "vibrez-rugby.com: listing HTTP 406, no Vibrez previews",
   "rugby4cast.substack.com: post 'Weekend Predictions' (2026-12-26), 12 prediction images saved to out/rugby4cast (read them and write rugby4cast/YYYY-MM-DD.json, prompt step 3f)",
-  "league tables: 19 football fixtures carry a Predicd league place for at least one team",
+  "league tables: 16 football fixtures carry a Predicd league place for at least one team",
   "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
   "darts: no collector yet, not covered in this run",
   "snooker: no collector yet, not covered in this run",
@@ -21,61 +21,6 @@
  "fixtures": [
   {
    "sport": "football",
-   "competition": "A-League Men",
-   "home": "Adelaide United",
-   "away": "Central Coast Mariners",
-   "kickoff": "2026-12-27T09:00:00+00:00",
-   "sources": [
-    "https://www.live-footballontv.com/"
-   ],
-   "status": "live",
-   "models": []
-  },
-  {
-   "sport": "football",
-   "competition": "Serie B",
-   "home": "Modena",
-   "away": "Palermo",
-   "kickoff": "2026-12-27T11:30:00+00:00",
-   "sources": [
-    "https://www.live-footballontv.com/"
-   ],
-   "positions": {
-    "home": 2,
-    "away": 1
-   },
-   "status": "scheduled",
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
-     "probs": {
-      "home": 43,
-      "draw": 29,
-      "away": 28
-     }
-    }
-   ],
-   "table": {
-    "home": {
-     "pos": 2,
-     "league": "Serie B",
-     "short": "SB",
-     "labelled": false
-    },
-    "away": {
-     "pos": 1,
-     "league": "Serie B",
-     "short": "SB",
-     "labelled": false
-    }
-   }
-  },
-  {
-   "sport": "football",
    "competition": "Scottish Premiership",
    "home": "Hearts",
    "away": "Hibernian",
@@ -83,53 +28,8 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "positions": {
-    "home": 3,
-    "away": 11
-   },
-   "status": "scheduled",
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
-     "probs": {
-      "home": 59,
-      "draw": 23,
-      "away": 18
-     }
-    }
-   ],
-   "preview": {
-    "source": "flashscore.com",
-    "match_id": "dp6H64CE",
-    "url": "https://www.flashscore.com/match/dp6H64CE/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
-    "author": "",
-    "home": "Hearts",
-    "away": "Hibernian",
-    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Hearts have won four of the last five meetings, including the last three, and sit seven places higher.",
-    "strengths": {
-     "home": "Third on 35 points (W11 D2 L5, 50-28); four wins in five but lost 4-1 at Rangers last time; Claudio Braga 11 goals; Blair Spittal a doubt, Ageu and Calvin Miller out.",
-     "away": "10th on 18 points (W5 D3 L10, 22-30); drew 2-2 with St Johnstone, two wins in five."
-    }
-   },
-   "table": {
-    "home": {
-     "pos": 3,
-     "league": "Scottish Premiership",
-     "short": "SP",
-     "labelled": false
-    },
-    "away": {
-     "pos": 11,
-     "league": "Scottish Premiership",
-     "short": "SP",
-     "labelled": false
-    }
-   }
+   "status": "live",
+   "models": []
   },
   {
    "sport": "football",
@@ -140,53 +40,8 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "positions": {
-    "home": 3,
-    "away": 13
-   },
-   "status": "scheduled",
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
-     "probs": {
-      "home": 52,
-      "draw": 26,
-      "away": 22
-     }
-    }
-   ],
-   "preview": {
-    "source": "flashscore.com",
-    "match_id": "zJNuNjNa",
-    "url": "https://www.flashscore.com/match/zJNuNjNa/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
-    "author": "",
-    "home": "Anderlecht",
-    "away": "St. Truiden",
-    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Anderlecht have won their last eight home meetings with St Truiden (3-1 in the last) and are the better-placed side; St Truiden score freely.",
-    "strengths": {
-     "home": "Third on 31 points after 15 games (21-12); four wins and a draw in five, won 2-0 away to Standard last time; Tawfik Bentayeb out.",
-     "away": "12th on 17 points (34 scored, 30 conceded); won 5-1 over Kortrijk, two wins and three draws in five."
-    }
-   },
-   "table": {
-    "home": {
-     "pos": 3,
-     "league": "Belgian Jupiler Pro League",
-     "short": "BJPL",
-     "labelled": false
-    },
-    "away": {
-     "pos": 13,
-     "league": "Belgian Jupiler Pro League",
-     "short": "BJPL",
-     "labelled": false
-    }
-   }
+   "status": "live",
+   "models": []
   },
   {
    "sport": "football",
@@ -208,7 +63,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 22,
       "draw": 25,
@@ -220,7 +75,7 @@
     "source": "flashscore.com",
     "match_id": "8lNUAUy9",
     "url": "https://www.flashscore.com/match/8lNUAUy9/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "fetched_at": "2026-12-27T13:37:22.718291+00:00",
     "author": "Chris Wilson",
     "home": "Coventry",
     "away": "Chelsea",
@@ -269,11 +124,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 42,
-      "draw": 28,
-      "away": 30
+      "draw": 29,
+      "away": 29
      }
     }
    ],
@@ -312,11 +167,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 33,
-      "draw": 28,
-      "away": 39
+      "home": 30,
+      "draw": 29,
+      "away": 41
      }
     }
    ],
@@ -355,11 +210,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 59,
+      "home": 61,
       "draw": 23,
-      "away": 18
+      "away": 16
      }
     }
    ],
@@ -398,11 +253,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 50,
+      "home": 51,
       "draw": 27,
-      "away": 23
+      "away": 22
      }
     }
    ],
@@ -441,11 +296,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 43,
-      "draw": 28,
-      "away": 29
+      "home": 45,
+      "draw": 29,
+      "away": 26
      }
     }
    ],
@@ -484,11 +339,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 31,
-      "draw": 29,
-      "away": 40
+      "home": 34,
+      "draw": 28,
+      "away": 38
      }
     }
    ],
@@ -539,11 +394,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 65,
-      "draw": 21,
-      "away": 14
+      "home": 66,
+      "draw": 19,
+      "away": 15
      }
     }
    ],
@@ -555,7 +410,7 @@
     "source": "flashscore.com",
     "match_id": "rqRmLUiC",
     "url": "https://www.flashscore.com/match/rqRmLUiC/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "fetched_at": "2026-12-27T13:37:22.718291+00:00",
     "author": "",
     "home": "Genk",
     "away": "Lommel SK",
@@ -596,11 +451,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 50,
-      "draw": 27,
-      "away": 23
+      "home": 49,
+      "draw": 29,
+      "away": 22
      }
     }
    ],
@@ -612,7 +467,7 @@
     "source": "flashscore.com",
     "match_id": "QomInc6c",
     "url": "https://www.flashscore.com/match/QomInc6c/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "fetched_at": "2026-12-27T13:37:22.718291+00:00",
     "author": "",
     "home": "Santa Clara",
     "away": "Estrela",
@@ -669,7 +524,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 31,
       "draw": 29,
@@ -712,7 +567,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 46,
       "draw": 29,
@@ -724,7 +579,7 @@
     "source": "flashscore.com",
     "match_id": "hdJHLojR",
     "url": "https://www.flashscore.com/match/hdJHLojR/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "fetched_at": "2026-12-27T13:37:22.718291+00:00",
     "author": "Ryan Fisher",
     "home": "Manchester Utd",
     "away": "Nottingham",
@@ -775,11 +630,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 54,
-      "draw": 25,
-      "away": 21
+      "home": 53,
+      "draw": 27,
+      "away": 20
      }
     }
    ],
@@ -787,7 +642,7 @@
     "source": "flashscore.com",
     "match_id": "jBRhCZ8s",
     "url": "https://www.flashscore.com/match/jBRhCZ8s/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "fetched_at": "2026-12-27T13:37:22.718291+00:00",
     "author": "",
     "home": "Gent",
     "away": "Antwerp",
@@ -828,11 +683,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 30,
-      "draw": 29,
-      "away": 41
+      "draw": 28,
+      "away": 42
      }
     }
    ],
@@ -844,7 +699,7 @@
     "source": "flashscore.com",
     "match_id": "vFWG6VxJ",
     "url": "https://www.flashscore.com/match/vFWG6VxJ/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "fetched_at": "2026-12-27T13:37:22.718291+00:00",
     "author": "",
     "home": "KV Mechelen",
     "away": "Waregem",
@@ -889,7 +744,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 32,
       "draw": 29,
@@ -932,10 +787,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 15,
-      "draw": 23,
+      "home": 16,
+      "draw": 22,
       "away": 62
      }
     }
@@ -944,7 +799,7 @@
     "source": "flashscore.com",
     "match_id": "GEQx986L",
     "url": "https://www.flashscore.com/match/GEQx986L/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "fetched_at": "2026-12-27T13:37:22.718291+00:00",
     "author": "John Pennington",
     "home": "Crystal Palace",
     "away": "Arsenal",
@@ -1007,7 +862,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 46,
       "draw": 28,
@@ -1019,7 +874,7 @@
     "source": "flashscore.com",
     "match_id": "04aRgYaC",
     "url": "https://www.flashscore.com/match/04aRgYaC/",
-    "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+    "fetched_at": "2026-12-27T13:37:22.718291+00:00",
     "author": "",
     "home": "Sydney FC",
     "away": "Macarthur FC",
@@ -1060,7 +915,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 2.72,
       "away": 3.23
@@ -1071,10 +926,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_90_chi_phi",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 42.5,
-      "away": 57.5
+      "home": 43.1,
+      "away": 56.9
      }
     }
    ],
@@ -1114,7 +969,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 3.22,
       "away": 2.97
@@ -1125,10 +980,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_90_stl_nyr",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 54.9,
-      "away": 45.0
+      "home": 55.2,
+      "away": 44.8
      }
     }
    ],
@@ -1168,7 +1023,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 3.02,
       "away": 3.21
@@ -1179,10 +1034,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_90_cbj_edm",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 42.0,
-      "away": 58.0
+      "home": 41.9,
+      "away": 58.1
      }
     }
    ],
@@ -1222,7 +1077,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 2.86,
       "away": 2.8
@@ -1233,10 +1088,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_90_mtl_dal",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 50.2,
-      "away": 49.7
+      "home": 50.8,
+      "away": 49.2
      }
     }
    ],
@@ -1276,7 +1131,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 3.77,
       "away": 2.86
@@ -1287,10 +1142,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_90_nj_bos",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 61.6,
-      "away": 38.4
+      "home": 61.5,
+      "away": 38.5
      }
     }
    ],
@@ -1330,7 +1185,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 2.41,
       "away": 3.47
@@ -1341,10 +1196,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_90_nyi_ott",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 40.6,
-      "away": 59.4
+      "home": 40.5,
+      "away": 59.5
      }
     }
    ],
@@ -1384,7 +1239,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 2.96,
       "away": 3.67
@@ -1395,10 +1250,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_90_ana_col",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 40.0,
-      "away": 59.9
+      "home": 39.9,
+      "away": 60.0
      }
     }
    ],
@@ -1438,7 +1293,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 19.53,
       "away": 22.01
@@ -1449,14 +1304,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_atl_tb",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 37.5,
-      "away": 62.5
+      "home": 35.9,
+      "away": 64.1
      },
      "score": {
       "home": 19,
-      "away": 22
+      "away": 23
      }
     }
    ],
@@ -1496,7 +1351,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 19.02,
       "away": 22.11
@@ -1507,7 +1362,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_mia_lac",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 40.9,
       "away": 59.1
@@ -1554,7 +1409,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 24.36,
       "away": 18.77
@@ -1565,7 +1420,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_no_ari",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 72.3,
       "away": 27.7
@@ -1612,7 +1467,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 21.06,
       "away": 17.73
@@ -1623,7 +1478,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_nyj_ne",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 60.8,
       "away": 39.2
@@ -1670,7 +1525,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 18.5,
       "away": 24.34
@@ -1681,10 +1536,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_pit_car",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 39.3,
-      "away": 60.7
+      "home": 40.7,
+      "away": 59.3
      },
      "score": {
       "home": 20,
@@ -1728,7 +1583,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 21.7,
       "away": 19.75
@@ -1739,7 +1594,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_bal_cle",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 62.1,
       "away": 37.9
@@ -1786,7 +1641,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 25.45,
       "away": 23.91
@@ -1797,7 +1652,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_lv_ten",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 56.5,
       "away": 43.5
@@ -1844,7 +1699,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 24.3,
       "away": 24.77
@@ -1855,7 +1710,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_kc_sf",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 39.0,
       "away": 61.0
@@ -1902,7 +1757,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "score": {
       "home": 27.76,
       "away": 28.69
@@ -1913,13 +1768,13 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_16_dal_jax",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 37.6,
       "away": 62.4
      },
      "score": {
-      "home": 25,
+      "home": 26,
       "away": 29
      }
     }
@@ -1960,14 +1815,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_hou_okc",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 88.6,
-      "away": 11.4
+      "home": 88.9,
+      "away": 11.1
      },
      "score": {
-      "home": 116,
-      "away": 102
+      "home": 117,
+      "away": 103
      }
     }
    ],
@@ -2006,7 +1861,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_cle_was",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 80.3,
       "away": 19.7
@@ -2052,7 +1907,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_mia_cha",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 79.1,
       "away": 20.9
@@ -2098,10 +1953,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_nyk_bkn",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 80.5,
-      "away": 19.5
+      "home": 81.7,
+      "away": 18.3
      },
      "score": {
       "home": 112,
@@ -2144,10 +1999,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_orl_mil",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 72.1,
-      "away": 27.9
+      "home": 73.4,
+      "away": 26.6
      },
      "score": {
       "home": 114,
@@ -2190,10 +2045,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_sac_uta",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 39.5,
-      "away": 60.5
+      "home": 41.0,
+      "away": 59.0
      },
      "score": {
       "home": 115,
@@ -2236,7 +2091,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_det_por",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 63.2,
       "away": 36.8
@@ -2282,14 +2137,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_sas_atl",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 68.1,
-      "away": 31.9
+      "home": 65.8,
+      "away": 34.2
      },
      "score": {
       "home": 113,
-      "away": 108
+      "away": 109
      }
     }
    ],
@@ -2328,14 +2183,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_den_ind",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 77.5,
       "away": 22.5
      },
      "score": {
       "home": 120,
-      "away": 111
+      "away": 112
      }
     }
    ],
@@ -2374,13 +2229,13 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_gsw_min",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 43.8,
-      "away": 56.2
+      "home": 43.7,
+      "away": 56.3
      },
      "score": {
-      "home": 113,
+      "home": 112,
       "away": 114
      }
     }
@@ -2420,7 +2275,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_lac_phi",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
       "home": 26.1,
       "away": 73.9
@@ -2466,14 +2321,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_69_lal_mem",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "probs": {
-      "home": 59.3,
-      "away": 40.7
+      "home": 60.2,
+      "away": 39.8
      },
      "score": {
       "home": 112,
-      "away": 110
+      "away": 109
      }
     }
    ],
@@ -2624,7 +2479,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/prem-rugby-round-eight-26-27-predictions-teams-kick-off-times-how-to-watch",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "pick": {
       "winner": "home",
       "margin": 5
@@ -2635,7 +2490,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 57.0,
       "away": 41.0
@@ -2699,7 +2554,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 63.0,
       "away": 35.0
@@ -2735,28 +2590,17 @@
    "home": "Pau",
    "away": "Clermont Auvergne",
    "kickoff": "2026-12-27T13:00:00+00:00",
-   "status": "scheduled",
+   "status": "live",
    "sources": [
     "https://www.espn.com/rugby/scoreboard/_/date/20261227"
    ],
    "models": [
     {
-     "name": "Vibrez Rugby",
-     "kind": "human-pick",
-     "source": "vibrez-rugby.com",
-     "url": "https://vibrez-rugby.com/pau-clermont-analyse-des-statistiques-et-pronostics-3/",
-     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
-     "pick": {
-      "winner": "home",
-      "margin": null
-     }
-    },
-    {
      "name": "Rugby4Cast",
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 86.0,
       "away": 12.0
@@ -2784,17 +2628,6 @@
      "short": "",
      "labelled": false
     }
-   },
-   "vibrez_preview": {
-    "source": "vibrez-rugby.com",
-    "url": "https://vibrez-rugby.com/pau-clermont-analyse-des-statistiques-et-pronostics-3/",
-    "title": "Pau - Clermont: Analyse des statistiques et pronostics",
-    "published": "2026-12-25T14:03:49+0100",
-    "strengths": {
-     "home": "Leaders; six home wins; Rodrigo Marta seven tries, Joe Simmonds 103 points.",
-     "away": "Eighth; one away win; Harry Plummer 115 points; 24 tries conceded away."
-    },
-    "synopsis": "Statistics article for round 13. Its closing pronostic says Clermont face a real test at a solid Pau whose attack and defence could give them the edge; it leans to Pau."
    }
   },
   {
@@ -2809,22 +2642,11 @@
    ],
    "models": [
     {
-     "name": "Vibrez Rugby",
-     "kind": "human-pick",
-     "source": "vibrez-rugby.com",
-     "url": "https://vibrez-rugby.com/perpignan-lyon-analyse-des-statistiques-et-pronostics-3/",
-     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
-     "pick": {
-      "winner": "away",
-      "margin": null
-     }
-    },
-    {
      "name": "Rugby4Cast",
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 46.0,
       "away": 51.0
@@ -2852,17 +2674,6 @@
      "short": "",
      "labelled": false
     }
-   },
-   "vibrez_preview": {
-    "source": "vibrez-rugby.com",
-    "url": "https://vibrez-rugby.com/perpignan-lyon-analyse-des-statistiques-et-pronostics-3/",
-    "title": "Perpignan - Lyon: Analyse des statistiques et pronostics",
-    "published": "2026-12-25T16:03:38+0100",
-    "strengths": {
-     "home": "Theo Forner seven tries; Antoine Aucagne 78 points.",
-     "away": "Jiuta Wainiqolo and Gabin Lorre seven tries each; Leo Berdeu 83 points."
-    },
-    "synopsis": "Statistics article for round 13. Its closing pronostic has Lyon well placed to dominate with a sharp attack and fairly stable defence, though Perpignan could surprise if they tighten up; it leans to Lyon."
    }
   },
   {
@@ -2877,22 +2688,11 @@
    ],
    "models": [
     {
-     "name": "Vibrez Rugby",
-     "kind": "human-pick",
-     "source": "vibrez-rugby.com",
-     "url": "https://vibrez-rugby.com/vannes-la-rochelle-analyse-des-statistiques-et-pronostics-2/",
-     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
-     "pick": {
-      "winner": "away",
-      "margin": null
-     }
-    },
-    {
      "name": "Rugby4Cast",
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 68.0,
       "away": 30.0
@@ -2914,17 +2714,6 @@
      "short": "",
      "labelled": false
     }
-   },
-   "vibrez_preview": {
-    "source": "vibrez-rugby.com",
-    "url": "https://vibrez-rugby.com/vannes-la-rochelle-analyse-des-statistiques-et-pronostics-2/",
-    "title": "Vannes - La Rochelle: Analyse des statistiques et pronostics",
-    "published": "2026-12-25T16:33:39+0100",
-    "strengths": {
-     "home": "Mills Sanerivi six tries; determined at home.",
-     "away": "Experienced and effective away."
-    },
-    "synopsis": "Statistics article for round 13. Its closing pronostic gives La Rochelle a slight edge on experience and away wins, saying discipline and taking chances will decide it; it leans to La Rochelle."
    }
   },
   {
@@ -2939,22 +2728,11 @@
    ],
    "models": [
     {
-     "name": "Vibrez Rugby",
-     "kind": "human-pick",
-     "source": "vibrez-rugby.com",
-     "url": "https://vibrez-rugby.com/castres-bordeaux-begles-analyse-des-statistiques-et-pronostics-3/",
-     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
-     "pick": {
-      "winner": "away",
-      "margin": null
-     }
-    },
-    {
      "name": "Rugby4Cast",
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 56.0,
       "away": 42.0
@@ -2982,17 +2760,6 @@
      "short": "",
      "labelled": false
     }
-   },
-   "vibrez_preview": {
-    "source": "vibrez-rugby.com",
-    "url": "https://vibrez-rugby.com/castres-bordeaux-begles-analyse-des-statistiques-et-pronostics-3/",
-    "title": "Castres - Bordeaux-B\u00e8gles: Analyse des statistiques et pronostics",
-    "published": "2026-12-25T17:03:09+0100",
-    "strengths": {
-     "home": "Theo Vidal 43 points; backed by the home crowd.",
-     "away": "Thomas Willis six tries; Hugo Reus 69 points; fragile away."
-    },
-    "synopsis": "Statistics article for round 13. Its closing pronostic expects Bordeaux-Begles to prevail on league position and collective strength despite away fragility, with Castres able to trouble them; it leans to Bordeaux."
    }
   },
   {
@@ -3007,22 +2774,11 @@
    ],
    "models": [
     {
-     "name": "Vibrez Rugby",
-     "kind": "human-pick",
-     "source": "vibrez-rugby.com",
-     "url": "https://vibrez-rugby.com/montpellier-bayonne-analyse-des-statistiques-et-pronostics-3/",
-     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
-     "pick": {
-      "winner": "home",
-      "margin": null
-     }
-    },
-    {
      "name": "Rugby4Cast",
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 83.0,
       "away": 15.0
@@ -3050,17 +2806,6 @@
      "short": "",
      "labelled": false
     }
-   },
-   "vibrez_preview": {
-    "source": "vibrez-rugby.com",
-    "url": "https://vibrez-rugby.com/montpellier-bayonne-analyse-des-statistiques-et-pronostics-3/",
-    "title": "Montpellier - Bayonne: Analyse des statistiques et pronostics",
-    "published": "2026-12-25T17:32:57+0100",
-    "strengths": {
-     "home": "Christopher Tolofua nine tries; Adam Hastings 62 points; efficient and solid defence at home.",
-     "away": "Madosh Tambwe five tries; Joris Segonds 75 points; dangerous attack."
-    },
-    "synopsis": "Statistics article for round 13. Its closing pronostic calls a very open game with Montpellier slight favourites on home efficiency and defence, Bayonne able to surprise; it leans to Montpellier."
    }
   },
   {
@@ -3075,22 +2820,11 @@
    ],
    "models": [
     {
-     "name": "Vibrez Rugby",
-     "kind": "human-pick",
-     "source": "vibrez-rugby.com",
-     "url": "https://vibrez-rugby.com/racing-92-stade-francais-analyse-des-statistiques-et-pronostics-3/",
-     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
-     "pick": {
-      "winner": "home",
-      "margin": null
-     }
-    },
-    {
      "name": "Rugby4Cast",
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 74.0,
       "away": 24.0
@@ -3118,17 +2852,6 @@
      "short": "",
      "labelled": false
     }
-   },
-   "vibrez_preview": {
-    "source": "vibrez-rugby.com",
-    "url": "https://vibrez-rugby.com/racing-92-stade-francais-analyse-des-statistiques-et-pronostics-3/",
-    "title": "Racing 92 - Stade Fran\u00e7ais: Analyse des statistiques et pronostics",
-    "published": "2026-12-25T18:33:07+0100",
-    "strengths": {
-     "home": "Antoine Gibert five tries and 93 points (fourth in the league).",
-     "away": "Louis Carbonel 81 points; weaker away."
-    },
-    "synopsis": "Statistics article for round 13. Its closing pronostic calls an even game between two inconsistent sides, with Racing slightly ahead through home advantage; it leans to Racing."
    }
   },
   {
@@ -3143,22 +2866,11 @@
    ],
    "models": [
     {
-     "name": "Vibrez Rugby",
-     "kind": "human-pick",
-     "source": "vibrez-rugby.com",
-     "url": "https://vibrez-rugby.com/toulouse-toulon-analyse-des-statistiques-et-pronostics-2/",
-     "fetched_at": "2026-12-27T09:07:34.997983+00:00",
-     "pick": {
-      "winner": "home",
-      "margin": null
-     }
-    },
-    {
      "name": "Rugby4Cast",
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 82.0,
       "away": 17.0
@@ -3186,17 +2898,6 @@
      "short": "",
      "labelled": false
     }
-   },
-   "vibrez_preview": {
-    "source": "vibrez-rugby.com",
-    "url": "https://vibrez-rugby.com/toulouse-toulon-analyse-des-statistiques-et-pronostics-2/",
-    "title": "Toulouse - Toulon: Analyse des statistiques et pronostics",
-    "published": "2026-12-26T07:03:51+0100",
-    "strengths": {
-     "home": "Teddy Thomas and Julien Marchand six tries each; strong at home with a solid defence.",
-     "away": "Melvyn Jaminet 98 points; Rayan Rebbadj five tries."
-    },
-    "synopsis": "Statistics article for round 13. Its closing pronostic gives Toulouse the edge on home form and defence, but says Toulon's individual quality could surprise; it leans to Toulouse."
    }
   },
   {
@@ -3205,7 +2906,7 @@
    "home": "Benetton Treviso",
    "away": "Zebre",
    "kickoff": "2026-12-27T13:30:00+00:00",
-   "status": "scheduled",
+   "status": "live",
    "sources": [
     "https://www.espn.com/rugby/scoreboard/_/date/20261227"
    ],
@@ -3215,7 +2916,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "pick": {
       "winner": "home",
       "margin": 7
@@ -3226,7 +2927,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 89.0,
       "away": 10.0
@@ -3290,7 +2991,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "pick": {
       "winner": "away",
       "margin": 5
@@ -3301,7 +3002,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 52.0,
       "away": 46.0
@@ -3365,7 +3066,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "pick": {
       "winner": "home",
       "margin": 8
@@ -3376,7 +3077,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 71.0,
       "away": 27.0
@@ -3440,7 +3141,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-round-eight-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
-     "fetched_at": "2026-12-27T09:06:02.491435+00:00",
+     "fetched_at": "2026-12-27T13:37:22.718291+00:00",
      "pick": {
       "winner": "away",
       "margin": 5
@@ -3451,7 +3152,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2026-12-27T09:07:41.200476+00:00",
+     "fetched_at": "2026-12-27T13:38:09.389785+00:00",
      "probs": {
       "home": 33.0,
       "away": 64.0

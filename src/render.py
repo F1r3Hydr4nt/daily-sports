@@ -419,7 +419,9 @@ def _score_cell(f):
         gap = win_gap(f)
         pm = next((m for m in f.get("models") or [] if m.get("pick")), None)
         if gap is None and pm:
-            return (f'<div class="scorebox"><div class="score">{escape(_pick_text(f, pm["pick"]))}</div></div>'
+            mg = pm["pick"].get("margin")
+            ml = f'<div class="marginline"><strong>Margin: {_pts(mg)}</strong></div>' if mg is not None and pm["pick"].get("winner") != "draw" else ""
+            return (f'<div class="scorebox"><div class="score">{escape(_pick_text(f, pm["pick"]))}</div></div>{ml}'
                     f'<div class="muted">pick published by {escape(pm.get("name", "the source"))}; no score</div>')
         if gap is None:
             return '<span class="muted">&ndash;</span>'
@@ -427,7 +429,7 @@ def _score_cell(f):
         fav_home = m["probs"]["home"] >= m["probs"]["away"]
         pct = max(m["probs"]["home"], m["probs"]["away"]) / (m["probs"]["home"] + m["probs"]["away"]) * 100
         return (f'<div class="scorebox"><div class="score">{pct:.0f}%</div></div>'
-                f'<div class="marginline"><strong>MARGIN: {gap:.0f} pts</strong></div>'
+                f'<div class="marginline"><strong>Margin: {gap:.0f}</strong></div>'
                 f'<div class="muted">win probability published by {escape(m.get("name", "the source"))}; no score</div>')
     src = next((m for m in f.get("models", []) if m.get("score" if not ps["derived"] else "probs")), {})
     if ps["derived"]:
@@ -439,9 +441,9 @@ def _score_cell(f):
     cls = "scorebox derived" if ps["derived"] else "scorebox"
     if f.get("sport") == "rugby":
         return (f'<div class="{cls}"><div class="score">{_pts(ps["home"])} - {_pts(ps["away"])}</div></div>'
-                f'<div class="marginline"><strong>MARGIN: {_pts(abs(ps["margin"]))}</strong>{lead}</div><div class="muted">{note}</div>')
+                f'<div class="marginline"><strong>Margin: {_pts(abs(ps["margin"]))}</strong>{lead}</div><div class="muted">{note}</div>')
     return (f'<div class="{cls}"><div class="score">{ps["home"]:.1f} - {ps["away"]:.1f}</div></div>'
-            f'<div class="marginline"><strong>MARGIN: {abs(ps["margin"]):.1f}</strong>{lead}</div><div class="muted">{note}</div>')
+            f'<div class="marginline"><strong>Margin: {abs(ps["margin"]):.1f}</strong>{lead}</div><div class="muted">{note}</div>')
 
 
 def _legend(rows):

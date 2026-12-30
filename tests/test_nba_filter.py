@@ -31,3 +31,13 @@ def test_nba_has_margin_filter_default_5_and_hides_close_games(tmp_path):
 def test_show_all_button_present_and_script_valid(tmp_path):
     html = page(tmp_path, [nba("Boston Celtics", "Chicago Bulls", 120, 105)])
     assert 'data-showall="nba"' in html and "min-nba" in html
+
+
+def test_every_sport_uses_the_same_margin_line(tmp_path):
+    html = page(tmp_path, [nba("Boston Celtics", "Chicago Bulls", 125, 105)])
+    assert 'class="marginline"><strong>Margin: 20.0</strong>' in html
+    rg = {"sport": "rugby", "competition": "Premiership", "home": "Bath", "away": "Leicester", "status": "scheduled",
+          "kickoff": "2026-12-31T10:00:00+00:00", "sources": [],
+          "models": [{"name": "Planet Rugby", "kind": "human-pick", "source": "planetrugby.com", "url": "https://x/",
+                      "fetched_at": "2026-12-30T08:00:00+00:00", "pick": {"winner": "home", "margin": 5}}]}
+    assert 'class="marginline"><strong>Margin: 5</strong>' in page(tmp_path, [rg])

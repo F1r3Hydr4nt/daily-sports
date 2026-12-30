@@ -67,7 +67,7 @@ def test_score_is_its_own_prominent_column(tmp_path):
     html = out.read_text()
     assert "<th>Predicted score</th>" in html
     assert '<div class="score">3.7 - 2.2</div>' in html
-    assert "MARGIN: 1.5" in html
+    assert "Margin: 1.5" in html
 
 
 def test_rows_default_to_largest_margin_first(tmp_path):

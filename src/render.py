@@ -108,7 +108,7 @@ details.acc .wrapt{border:0;border-radius:0 0 10px 10px}
 """
 
 
-DEFAULT_MIN = {"football": 2.0, "nhl": 0.75, "nfl": 6.5, "nba": 5.0, "tennis": 50.0}
+DEFAULT_MIN = {"football": 2.0, "nhl": 0.75, "nfl": 6.5, "nba": 10.0, "tennis": 50.0}
 NUM = lambda v: f"{v:g}"
 
 SEC_CONTROL = {
@@ -118,6 +118,11 @@ SEC_CONTROL = {
     "nba": ("min-nba", "NBA: only show games with a predicted margin of at least", "points"),
     "tennis": ("min-tennis", "Tennis: only show matches where the difference between the two players' win probabilities is at least", "percentage points (75% v 25% = 50)"),
 }
+
+
+def _show_all_btn(sport):
+    return (f'<button type="button" class="showall" data-showall="{escape(sport)}" '
+            'title="Set this sport\'s filter to 0 so every modelled game shows; click again to restore the default">Show all</button>')
 
 
 def _sec_control(sport):
@@ -130,11 +135,12 @@ def _sec_control(sport):
                 f'<label for="{box}-slider">{escape(text)}</label>'
                 f'<input id="{box}-slider" type="range" min="0" max="100" step="1" value="{v}" style="flex:1 1 220px;width:auto">'
                 f'<input id="{box}" type="number" min="0" max="100" step="1" value="{v}"> <span>{escape(unit)}</span>'
-                '<span class="muted">(0 = show every modelled match; drag the slider or type a number)</span></div>')
+                '<span class="muted">(0 = show every modelled match; drag the slider or type a number)</span>'
+                f'{_show_all_btn(sport)}</div>')
     return (f'<div class="seccontrol" role="group" aria-label="{escape(sport)} filter">'
             f'<label for="{box}">{escape(text)}'
             f'<input id="{box}" type="number" min="0" step="{"1" if sport == "tennis" else "0.25"}" value="{NUM(DEFAULT_MIN[sport])}"> {unit}</label>'
-            f'<span class="muted">(0 = show every modelled game)</span></div>')
+            f'<span class="muted">(0 = show every modelled game)</span>{_show_all_btn(sport)}</div>')
 
 
 CONTROLS = (
@@ -144,12 +150,11 @@ CONTROLS = (
     '<label for="sort-by">Sort'
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
-    '<button id="show-all" type="button" title="Set every margin filter to 0 so every modelled game shows; click again to restore the defaults">Show all</button>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v19 (NBA margin filter and Show all button, Flashscore NBA/NHL/NFL previews with injury-report absences, Dimers win % and projected scores on NBA, NHL and NFL (second model beside Odds Shark; a flag when the models favour different sides), Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v19 (NBA margin filter and a Show all button on each sport filter, Flashscore NBA/NHL/NFL previews with injury-report absences, Dimers win % and projected scores on NBA, NHL and NFL (second model beside Odds Shark; a flag when the models favour different sides), Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
-    '(solid box); NBA uses the Dimers projected score. Other sports are not filtered. Show all sets every filter to 0.</span></div>')
+    '(solid box); NBA uses the Dimers projected score. Other sports are not filtered. Each sport has its own Show all button that sets only that filter to 0.</span></div>')
 
 SPORT_ICON = {"football": "\u26BD", "tennis": "\U0001F3BE", "nhl": "\U0001F3D2", "nfl": "\U0001F3C8", "nba": "\U0001F3C0",
               "wnba": "\U0001F3C0", "ncaa": "\U0001F3C0", "mlb": "\u26BE", "rugby": "\U0001F3C9", "mma": "\U0001F94A",
@@ -190,10 +195,10 @@ SCRIPT = (
     "if(allBox){allBox.classList.toggle('off',!all);if(all)buildAll();}}"
     "if(viewSel){viewSel.addEventListener('change',setView);}"
     "function refreshAll(){if(viewSel&&viewSel.value==='all')setView();}"
-    "var sa=document.getElementById('show-all'),defs={},showing=false;"
-    "Object.keys(inputs).forEach(function(k){if(inputs[k])defs[k]=inputs[k].value;});"
-    "if(sa){sa.addEventListener('click',function(){showing=!showing;Object.keys(inputs).forEach(function(k){if(inputs[k])inputs[k].value=showing?'0':defs[k];});"
-    "if(ts&&inputs.tennis)ts.value=inputs.tennis.value;sa.textContent=showing?'Restore default filters':'Show all';apply();});}"
+    "document.querySelectorAll('button[data-showall]').forEach(function(btn){var k=btn.getAttribute('data-showall'),box=inputs[k];if(!box)return;"
+    "var def=box.value,on=false;btn.addEventListener('click',function(){on=!on;box.value=on?'0':def;"
+    "if(k==='tennis'&&ts)ts.value=box.value;btn.textContent=on?'Restore default':'Show all';apply();});"
+    "box.addEventListener('input',function(){on=parseFloat(box.value)===0;btn.textContent=on?'Restore default':'Show all';});});"
     "sortBy.addEventListener('change',apply);apply();})();</script>")
 
 

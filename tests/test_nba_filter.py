@@ -22,12 +22,12 @@ def page(tmp_path, fx):
 
 
 def test_nba_has_margin_filter_default_5_and_hides_close_games(tmp_path):
-    html = page(tmp_path, [nba("Boston Celtics", "Chicago Bulls", 120, 105), nba("Utah Jazz", "New York Knicks", 112, 110)])
-    assert 'id="min-nba"' in html and 'value="5"' in html
+    html = page(tmp_path, [nba("Boston Celtics", "Chicago Bulls", 125, 105), nba("Utah Jazz", "New York Knicks", 112, 110)])
+    assert 'id="min-nba"' in html and 'value="10"' in html
     assert html.count('class="off"') + html.count('class="off ') >= 1          # the 2-point game is hidden in the HTML itself
     assert "Utah Jazz" in html                                                   # but still present for the browser filter
 
 
 def test_show_all_button_present_and_script_valid(tmp_path):
     html = page(tmp_path, [nba("Boston Celtics", "Chicago Bulls", 120, 105)])
-    assert 'id="show-all"' in html and "min-nba" in html
+    assert 'data-showall="nba"' in html and "min-nba" in html

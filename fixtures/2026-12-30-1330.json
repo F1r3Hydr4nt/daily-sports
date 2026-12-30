@@ -1,0 +1,3459 @@
+{
+ "generated_at": "2026-12-30T13:33:31.547285+00:00",
+ "skipped": [
+  "dimers.com NBA: 6 games listed, 6 inside the window, 6 attached to 6 ESPN NBA fixtures (6 with a projected score)",
+  "dimers.com NHL: 5 games listed, 5 inside the window, 5 attached to 5 ESPN NHL fixtures (0 with a projected score)",
+  "dimers.com NFL: 16 games listed, 0 inside the window, 0 attached to 0 ESPN NFL fixtures (0 with a projected score)",
+  "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
+  "flashscore.com: 167 football matches in the feed; 16 modelled fixtures matched, 14 have a written preview, 6 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "planetrugby.com: no rugby fixtures in the window, nothing to look up",
+  "league tables: 15 football fixtures carry a Predicd league place for at least one team",
+  "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
+  "darts: no collector yet, not covered in this run",
+  "snooker: no collector yet, not covered in this run",
+  "boxing: no collector yet, not covered in this run",
+  "GAA: no collector yet, not covered in this run",
+  "horse and greyhound racing: no collector yet, not covered in this run",
+  "esports: no collector yet, not covered in this run"
+ ],
+ "fixtures": [
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Coventry City",
+   "away": "Brentford",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 16,
+    "away": 7
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 22,
+      "draw": 27,
+      "away": 51
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "Ue3kzo5K",
+    "url": "https://www.flashscore.com/match/Ue3kzo5K/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "Tom Penn",
+    "home": "Coventry",
+    "away": "Brentford",
+    "pick": {
+     "market": "Match result",
+     "selection": "Draw",
+     "covers": [
+      "draw"
+     ],
+     "text": "With both sides struggling for wins recently, backing a draw looks like a sensible approach."
+    },
+    "synopsis": "Writer preview. First meeting since the 2020/21 Championship. The writer's pick is the draw.",
+    "strengths": {
+     "home": "Winless in four (D1 L3) after a 3-1 home loss to Chelsea; Tatsuhiro Sakamoto has scored in nine of their last eleven wins; Caleb Yirenkyi suspended; have drawn only two of their last 27 home games.",
+     "away": "Lost just one of the last seven league meetings with Coventry; Keane Lewis-Potter has five goals and one assist and often scores or assists first."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Crystal Palace",
+   "away": "AFC Bournemouth",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 19,
+    "away": 12
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 27,
+      "draw": 28,
+      "away": 45
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "QRlLUOSs",
+    "url": "https://www.flashscore.com/match/QRlLUOSs/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "Matt Jones",
+    "home": "Crystal Palace",
+    "away": "Bournemouth",
+    "pick": {
+     "market": "Both teams to score",
+     "selection": "",
+     "covers": null,
+     "text": "It is hard to see either of these teams keeping a clean sheet, so both teams to score seems a good choice."
+    },
+    "synopsis": "Writer preview. Palace are winless in six against the Cherries. The writer's pick is both teams to score, which covers no outcome.",
+    "strengths": {
+     "home": "Under Thomas Frank, drew 1-1 with Arsenal and could leave the relegation zone with a win; Jorgen Strand Larsen three goals in eight; both teams scored in each of their last eight league games.",
+     "away": "Bournemouth won 3-0 in May and have kept five clean sheets in the last six meetings; Marcus Tavernier is unbeaten in six career meetings (W4 D2)."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 19,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 12,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Fulham",
+   "away": "Arsenal",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 18,
+    "away": 1
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 18,
+      "draw": 23,
+      "away": 59
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "K8jyRtS6",
+    "url": "https://www.flashscore.com/match/K8jyRtS6/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "Matthew Billon",
+    "home": "Fulham",
+    "away": "Arsenal",
+    "pick": {
+     "market": "Handicap -1",
+     "selection": "Arsenal -1",
+     "covers": [
+      "away"
+     ],
+     "text": "Fulham\u2019s current slide leaves them extremely vulnerable, so backing an Arsenal win at a -1 handicap could provide value."
+    },
+    "synopsis": "Writer preview. Heavy Arsenal lean. The writer's pick is an Arsenal win at a -1 handicap (counted as covering an Arsenal win).",
+    "strengths": {
+     "home": "Bottom three after a 4-0 loss at Brighton (third defeat in a row without scoring, the first run of four since 1971 is possible); scored more than once in one of their last 14; Rodrigo Muniz involved in five of their six recent goals.",
+     "away": "Arsenal: won six of their last eight visits to Craven Cottage; Kai Havertz scored in three straight league games; only one Fulham win in the last 16 meetings."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 18,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 1,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Manchester United",
+   "away": "Sunderland",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 17,
+    "away": 15
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 54,
+      "draw": 26,
+      "away": 20
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "zgn0s2Cm",
+    "url": "https://www.flashscore.com/match/zgn0s2Cm/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "Ryan Fisher",
+    "home": "Manchester Utd",
+    "away": "Sunderland",
+    "pick": {
+     "market": null,
+     "selection": "",
+     "covers": null,
+     "text": "After a morale-raising win, backing United to win without conceding finally looks to hold value given Sunderland's availability issues up front."
+    },
+    "synopsis": "Writer preview. The writer's pick is United to win without conceding (Win to nil).",
+    "strengths": {
+     "home": "Beat Forest 2-0 for a first clean sheet of the season and left the relegation zone; two wins in the last four; Marcus Rashford ended a goal drought of over two years.",
+     "away": "Sunderland have won only three of 34 league meetings with United (D7 L24); availability problems up front; 63% of their goals come from set pieces."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 15,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Newcastle United",
+   "away": "Nottingham Forest",
+   "kickoff": "2026-12-30T19:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 9,
+    "away": 14
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 41,
+      "draw": 28,
+      "away": 31
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "86p8uts0",
+    "url": "https://www.flashscore.com/match/86p8uts0/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "Ben Olawumi",
+    "home": "Newcastle",
+    "away": "Nottingham",
+    "pick": {
+     "market": "Win + Both teams to score",
+     "selection": "Newcastle to win and BTTS",
+     "covers": [
+      "home"
+     ],
+     "text": "Given Newcastle\u2019s recent form and their home advantage here amid a busy festive period, backing Newcastle to win and both teams to score could bear fruit."
+    },
+    "synopsis": "Writer preview. Newcastle have lost one of nine meetings (W7 D1). The writer's pick is Newcastle to win and both teams to score.",
+    "strengths": {
+     "home": "Lost 2-1 to City on Boxing Day, only a second defeat in eight (W4 D2); Dan Burn lost just three of 14 against Forest but has no goal against them; Malick Thiaw a concern.",
+     "away": "Forest: lost at St James' 5-0 the one time Daniel Munoz played there; under 4.5 corners in each of their last five games."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 14,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Premiership",
+   "home": "Carrick Rangers",
+   "away": "Glentoran",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "Aberdeen",
+   "away": "Motherwell",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 9,
+    "away": 7
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 39,
+      "draw": 29,
+      "away": 32
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "Y782c0Z0",
+    "url": "https://www.flashscore.com/match/Y782c0Z0/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "",
+    "home": "Aberdeen",
+    "away": "Motherwell",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Level on points. Aberdeen won 4-0 earlier this season; Motherwell are winless in nine away games.",
+    "strengths": {
+     "home": "Ninth on 21 points (W6 D3 L11, 25-34); won 3-2 at St Johnstone, one win in five; Kevin Nisbet eight goals; Lewis Mayo out with a broken bone.",
+     "away": "Seventh on 21 points (W5 D6 L9, 23-29); drew 1-1 with Celtic; winless in nine away."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 9,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    },
+    "away": {
+     "pos": 7,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "Dundee United",
+   "away": "Celtic",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 4,
+    "away": 2
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 19,
+      "draw": 25,
+      "away": 56
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "tYBAev4D",
+    "url": "https://www.flashscore.com/match/tYBAev4D/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "",
+    "home": "Dundee Utd",
+    "away": "Celtic",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Celtic are far better on paper, but Dundee United have two wins, one draw and two losses in the last five meetings and are unbeaten against them since March 2026.",
+    "strengths": {
+     "home": "Fourth on 29 points (W8 D5 L6, 27-30); won 1-0 at Falkirk, three wins in five; Zachary Sapsford six goals; Lyall Cameron out.",
+     "away": "Second on 44 points (W14 D2 L3, 45-17); drew 1-1 with Motherwell, unbeaten in four."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    },
+    "away": {
+     "pos": 2,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "Hibernian",
+   "away": "St Mirren",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 11,
+    "away": 10
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 47,
+      "draw": 28,
+      "away": 25
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "6B3dJsdK",
+    "url": "https://www.flashscore.com/match/6B3dJsdK/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "",
+    "home": "Hibernian",
+    "away": "St. Mirren",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Hibernian have been unbeaten against St Mirren since February 2025 (two wins, four draws).",
+    "strengths": {
+     "home": "11th on 18 points (22-31); lost 1-0 at Hearts, three without a win; Owen Elding six goals, four in four games; Felix Passlack a doubt.",
+     "away": "10th on 21 points (24-41); lost 3-2 at Dundee, two wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    },
+    "away": {
+     "pos": 10,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "Kilmarnock",
+   "away": "Falkirk",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 12,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 42,
+      "draw": 28,
+      "away": 30
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "2skSDLJs",
+    "url": "https://www.flashscore.com/match/2skSDLJs/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "",
+    "home": "Kilmarnock",
+    "away": "Falkirk",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Falkirk have won the last four meetings (3.6 goals a game) and are seven places higher, but are winless in six.",
+    "strengths": {
+     "home": "12th on 18 points (W5 D3 L12, 25-42); lost 4-1 to Rangers; Greg Kiltie eight goals; Max Stryjek out.",
+     "away": "Fifth on 27 points (W7 D6 L7, 26-22); lost 1-0 to Dundee Utd, winless in six."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "Rangers",
+   "away": "Dundee",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 1,
+    "away": 6
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 87,
+      "draw": 9,
+      "away": 4
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 1,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    },
+    "away": {
+     "pos": 6,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "St Johnstone",
+   "away": "Hearts",
+   "kickoff": "2026-12-30T19:45:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 8,
+    "away": 3
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 21,
+      "draw": 26,
+      "away": 53
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "IXerAwJ6",
+    "url": "https://www.flashscore.com/match/IXerAwJ6/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "",
+    "home": "St Johnstone",
+    "away": "Hearts",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Hearts have won the last 11 meetings with St Johnstone (3.0 goals a game).",
+    "strengths": {
+     "home": "Eighth on 21 points (5-6-8, 31-38); lost 3-2 to Aberdeen, winless in four; Cheick Diabate three goals; Sam Stanton out.",
+     "away": "Third on 38 points (W12 D2 L5, 51-28); beat Hibernian 1-0, four wins in five."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    },
+    "away": {
+     "pos": 3,
+     "league": "Scottish Premiership",
+     "short": "SP",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Aston Villa",
+   "away": "Liverpool",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 6,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 39,
+      "draw": 28,
+      "away": 33
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "2kB3CsDD",
+    "url": "https://www.flashscore.com/match/2kB3CsDD/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "Peter Stavrinou",
+    "home": "Aston Villa",
+    "away": "Liverpool",
+    "pick": {
+     "market": "Over 3.5 goals",
+     "selection": "",
+     "covers": null,
+     "text": "The last nine Premier League H2Hs at Aston Villa Park have produced 4.8 goals per game, making the over 3.5 goals market appealing."
+    },
+    "synopsis": "Writer preview. The last nine league games at Villa Park averaged 4.8 goals. The writer's pick is over 3.5 goals, which covers no outcome.",
+    "strengths": {
+     "home": "Unbeaten in 13 league games (W7 D6) with three straight clean-sheet wins; just two points behind Liverpool; eight of the last 11 home games had both teams scoring; John McGinn eight of ten goals at home.",
+     "away": "Liverpool have scored 2+ in each of their last nine visits (to Villa Park); Alexis Mac Allister scored the opener in three of his last four scoring games."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 6,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Premier League",
+   "home": "Ipswich Town",
+   "away": "Chelsea",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 20,
+    "away": 8
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 23,
+      "draw": 25,
+      "away": 52
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "KStVnOlQ",
+    "url": "https://www.flashscore.com/match/KStVnOlQ/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "John Pennington",
+    "home": "Ipswich",
+    "away": "Chelsea",
+    "pick": {
+     "market": "Away win + Over 2.5 goals",
+     "selection": "",
+     "covers": [
+      "away"
+     ],
+     "text": "Chelsea\u2019s fine attacking form makes an away win and over 2.5 goals combination look tempting."
+    },
+    "synopsis": "Writer preview. Ipswich have never lost a home league game against Chelsea (W2 D4). The writer's pick is a Chelsea win and over 2.5 goals (covers a Chelsea win).",
+    "strengths": {
+     "home": "Managerless, drew 0-0 with Brentford under caretaker Sone Aluko for a first clean sheet in 36 league games; worst first-half record in the league (W2 D5 L10); Julio Enciso has the most goal contributions (G2 A3).",
+     "away": "Chelsea: Cole Palmer has eight goal involvements this season; good attacking form; unbeaten in recent midweek away games per the writer."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 20,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    },
+    "away": {
+     "pos": 8,
+     "league": "Premier League",
+     "short": "PL",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Primeira Liga",
+   "home": "GD Estoril Praia",
+   "away": "FC Alverca",
+   "kickoff": "2026-12-30T20:15:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 32,
+      "draw": 29,
+      "away": 39
+     }
+    }
+   ],
+   "positions": {
+    "home": 18,
+    "away": 9
+   },
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "zF9xzKMi",
+    "url": "https://www.flashscore.com/match/zF9xzKMi/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "",
+    "home": "Estoril",
+    "away": "Alverca",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Alverca are far higher; Estoril have won one and drawn one of two meetings.",
+    "strengths": {
+     "home": "18th on six points (W1 D3 L10, 9-26); lost 3-1 at Sporting, one win in five; Yanis Begraoui four goals; Ferro out.",
+     "away": "Ninth on 18 points (W5 D3 L7, 21-21); lost 1-0 to Gil Vicente."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 18,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    },
+    "away": {
+     "pos": 9,
+     "league": "Primeira Liga",
+     "short": "PL PT",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Women",
+   "home": "Central Coast Mariners Women",
+   "away": "Melbourne City Women",
+   "kickoff": "2026-12-31T05:15:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "A-League Men",
+   "home": "Central Coast Mariners",
+   "away": "Melbourne City",
+   "kickoff": "2026-12-31T08:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "positions": {
+    "home": 10,
+    "away": 5
+   },
+   "status": "scheduled",
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 21,
+      "draw": 26,
+      "away": 53
+     }
+    }
+   ],
+   "preview": {
+    "source": "flashscore.com",
+    "match_id": "d8jjAgpg",
+    "url": "https://www.flashscore.com/match/d8jjAgpg/",
+    "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+    "author": "",
+    "home": "Central Coast Mariners",
+    "away": "Melbourne City",
+    "synopsis": "AI stats preview with no writer's pick (bookmaker-implied figures ignored). Central Coast were unbeaten in their last five home meetings with Melbourne City (one win, two draws and two defeats in the last five overall).",
+    "strengths": {
+     "home": "10th on six points after nine games (W1 D3 L5, 9-18); lost 3-0 at Adelaide, winless in four at home; Oli Lavale six goals.",
+     "away": "Fifth on 14 points (W4 D2 L2, 10-8); beat Auckland 3-0, unbeaten in three."
+    }
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "A-League Men",
+     "short": "ALM",
+     "labelled": false
+    },
+    "away": {
+     "pos": 5,
+     "league": "A-League Men",
+     "short": "ALM",
+     "labelled": false
+    }
+   }
+  },
+  {
+   "sport": "football",
+   "competition": "Ta\u00e7a de Portugal",
+   "home": "Felgueiras",
+   "away": "CF Estrela Amadora",
+   "kickoff": "2026-12-31T11:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.predicd.com/en/football/"
+   ],
+   "models": [
+    {
+     "name": "Predicd",
+     "kind": "statistical-model",
+     "source": "predicd.com",
+     "url": "https://www.predicd.com/en/football/",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 32,
+      "draw": 29,
+      "away": 39
+     }
+    }
+   ]
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Airbus UK Broughton",
+   "away": "Connah's Quay Nomads",
+   "kickoff": "2026-12-31T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "Cardiff Met University",
+   "away": "Barry Town United",
+   "kickoff": "2026-12-31T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Cymru Premier",
+   "home": "The New Saints",
+   "away": "Holywell Town",
+   "kickoff": "2026-12-31T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "New York Islanders",
+   "away": "Washington Capitals",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "score": {
+      "home": 2.94,
+      "away": 3.29
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_93_nyi_wsh",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 44.9,
+      "away": 55.1
+     }
+    }
+   ],
+   "venue": {
+    "name": "UBS Arena",
+    "city": "Elmont",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 8,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 11,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Florida Panthers",
+   "away": "Buffalo Sabres",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "score": {
+      "home": 3.59,
+      "away": 2.87
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_93_fla_buf",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 57.3,
+      "away": 42.7
+     }
+    }
+   ],
+   "venue": {
+    "name": "Amerant Bank Arena",
+    "city": "Sunrise",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 4,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 7,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Boston Bruins",
+   "away": "Edmonton Oilers",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Odds Shark computer pick",
+     "kind": "statistical-model",
+     "source": "covers.com",
+     "url": "https://www.covers.com/picks/nhl",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "score": {
+      "home": 2.93,
+      "away": 3.27
+     }
+    },
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_93_bos_edm",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 46.5,
+      "away": 53.5
+     }
+    }
+   ],
+   "venue": {
+    "name": "TD Garden",
+    "city": "Boston",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 1,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Vancouver Canucks",
+   "away": "Seattle Kraken",
+   "kickoff": "2026-12-31T02:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_93_van_sea",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 46.3,
+      "away": 53.6
+     }
+    }
+   ],
+   "venue": {
+    "name": "Rogers Arena",
+    "city": "Vancouver",
+    "country": "Canada"
+   },
+   "table": {
+    "home": {
+     "pos": 16,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 12,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nhl",
+   "competition": "NHL",
+   "home": "Los Angeles Kings",
+   "away": "Toronto Maple Leafs",
+   "kickoff": "2026-12-31T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nhl/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nhl/predictions/2026_93_la_tor",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 59.0,
+      "away": 40.9
+     }
+    }
+   ],
+   "venue": {
+    "name": "crypto.com Arena",
+    "city": "Los Angeles",
+    "country": "USA"
+   },
+   "table": {
+    "home": {
+     "pos": 13,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 16,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Detroit Pistons",
+   "away": "New Orleans Pelicans",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_72_det_nop",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 77.2,
+      "away": 22.8
+     },
+     "score": {
+      "home": 115,
+      "away": 107
+     }
+    }
+   ],
+   "venue": {
+    "name": "Little Caesars Arena",
+    "city": "Detroit"
+   },
+   "table": {
+    "home": {
+     "pos": 5,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 13,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Toronto Raptors",
+   "away": "Washington Wizards",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_72_tor_was",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 74.4,
+      "away": 25.6
+     },
+     "score": {
+      "home": 114,
+      "away": 106
+     }
+    }
+   ],
+   "venue": {
+    "name": "Scotiabank Arena",
+    "city": "Toronto"
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 14,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Chicago Bulls",
+   "away": "Boston Celtics",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_72_chi_bos",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 18.8,
+      "away": 81.2
+     },
+     "score": {
+      "home": 108,
+      "away": 118
+     }
+    }
+   ],
+   "venue": {
+    "name": "United Center",
+    "city": "Chicago"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 1,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Phoenix Suns",
+   "away": "Philadelphia 76ers",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_72_phx_phi",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 62.4,
+      "away": 37.6
+     },
+     "score": {
+      "home": 112,
+      "away": 108
+     }
+    }
+   ],
+   "venue": {
+    "name": "Mortgage Matchup Center",
+    "city": "Phoenix"
+   },
+   "table": {
+    "home": {
+     "pos": 10,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 2,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Utah Jazz",
+   "away": "New York Knicks",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_72_uta_nyk",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 29.3,
+      "away": 70.7
+     },
+     "score": {
+      "home": 110,
+      "away": 116
+     }
+    }
+   ],
+   "venue": {
+    "name": "Delta Center",
+    "city": "Salt Lake City"
+   },
+   "table": {
+    "home": {
+     "pos": 12,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 7,
+     "league": "Eastern Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "nba",
+   "competition": "NBA",
+   "home": "Golden State Warriors",
+   "away": "Houston Rockets",
+   "kickoff": "2026-12-31T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/nba/schedule/_/date/20261230"
+   ],
+   "models": [
+    {
+     "name": "Dimers",
+     "kind": "statistical-model",
+     "source": "dimers.com",
+     "url": "https://www.dimers.com/nba/predictions/2026_72_gsw_hou",
+     "fetched_at": "2026-12-30T13:33:31.547285+00:00",
+     "probs": {
+      "home": 28.4,
+      "away": 71.6
+     },
+     "score": {
+      "home": 108,
+      "away": 115
+     }
+    }
+   ],
+   "venue": {
+    "name": "Chase Center",
+    "city": "San Francisco"
+   },
+   "table": {
+    "home": {
+     "pos": 11,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    },
+    "away": {
+     "pos": 3,
+     "league": "Western Conference playoff seed",
+     "short": "seed",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Auburn Tigers",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-30T16:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "EverBank Stadium",
+    "city": "Jacksonville",
+    "country": "USA"
+   },
+   "neutral": true,
+   "table": {
+    "home": {
+     "pos": 23,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Kentucky Wildcats",
+   "away": "Penn State Nittany Lions",
+   "kickoff": "2026-12-30T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Nissan Stadium",
+    "city": "Nashville",
+    "country": "USA"
+   },
+   "neutral": true,
+   "table": {
+    "home": {
+     "pos": 24,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Football",
+   "home": "Utah Utes",
+   "away": "Miami Hurricanes",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/college-football/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "State Farm Stadium",
+    "city": "Glendale",
+    "country": "USA"
+   },
+   "neutral": true,
+   "table": {
+    "home": {
+     "pos": 2,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    },
+    "away": {
+     "pos": 7,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Michigan Wolverines",
+   "away": "Toledo Rockets",
+   "kickoff": "2026-12-30T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Crisler Center",
+    "city": "Ann Arbor"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Western Carolina Catamounts",
+   "away": "Chattanooga Mocs",
+   "kickoff": "2026-12-30T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Ramsey Center",
+    "city": "Cullowhee"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Nebraska Cornhuskers",
+   "away": "New Haven Chargers",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Pinnacle Bank Arena",
+    "city": "Lincoln"
+   },
+   "table": {
+    "home": {
+     "pos": 20,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Western Illinois Leathernecks",
+   "away": "Culver Stockton Wildcats",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Western Hall",
+    "city": "Macomb"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Rice Owls",
+   "away": "Temple Owls",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Tudor Fieldhouse",
+    "city": "Houston"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Holy Cross Crusaders",
+   "away": "Army Black Knights",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hart Center Arena",
+    "city": "Worcester"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Loyola Maryland Greyhounds",
+   "away": "Boston University Terriers",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Reitz Arena",
+    "city": "Baltimore"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Notre Dame Fighting Irish",
+   "away": "Stanford Cardinal",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Purcell Pavilion",
+    "city": "South Bend"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Ohio State Buckeyes",
+   "away": "Oregon Ducks",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Schottenstein Center",
+    "city": "Columbus"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Navy Midshipmen",
+   "away": "Lafayette Leopards",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Alumni Hall (Navy)",
+    "city": "Annapolis"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "DePaul Blue Demons",
+   "away": "Seton Hall Pirates",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Wintrust Arena",
+    "city": "Chicago"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "North Carolina Tar Heels",
+   "away": "California Golden Bears",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Dean E. Smith Center",
+    "city": "Chapel Hill"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Lehigh Mountain Hawks",
+   "away": "American University Eagles",
+   "kickoff": "2026-12-30T21:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Stabler Arena",
+    "city": "Bethlehem"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Providence Friars",
+   "away": "St. John's Red Storm",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Amica Mutual Pavilion",
+    "city": "Providence"
+   },
+   "table": {
+    "away": {
+     "pos": 14,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Purdue Boilermakers",
+   "away": "USC Trojans",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Mackey Arena",
+    "city": "West Lafayette"
+   },
+   "table": {
+    "away": {
+     "pos": 15,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Youngstown State Penguins",
+   "away": "Northern Illinois Huskies",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Zidian Family Arena at Beeghly Center",
+    "city": "Youngstown"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Wofford Terriers",
+   "away": "Tennessee Tech Golden Eagles",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Jerry Richardson Indoor Stadium",
+    "city": "Spartanburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "VMI Keydets",
+   "away": "Furman Paladins",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Cameron Hall",
+    "city": "Lexington"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Mercer Bears",
+   "away": "East Tennessee State Buccaneers",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hawkins Arena",
+    "city": "Macon"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Massachusetts Minutemen",
+   "away": "Akron Zips",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Mullins Center",
+    "city": "Amherst"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Florida A&M Rattlers",
+   "away": "Thomas Night Hawks",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Al Lawson Center",
+    "city": "Tallahassee"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Fordham Rams",
+   "away": "Saint Louis Billikens",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Rose Hill Gym",
+    "city": "Bronx"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "George Mason Patriots",
+   "away": "Richmond Spiders",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "EagleBank Arena",
+    "city": "Fairfax"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Saint Joseph's Hawks",
+   "away": "Rhode Island Rams",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Michael J. Hagan '85 Arena",
+    "city": "Philadelphia"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Dayton Flyers",
+   "away": "La Salle Explorers",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "UD Arena",
+    "city": "Dayton"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Duquesne Dukes",
+   "away": "Davidson Wildcats",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "UPMC Cooper Fieldhouse",
+    "city": "Pittsburgh"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Alabama State Hornets",
+   "away": "Talladega Tornadoes",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Dunn-Oliver Acadome",
+    "city": "Montgomery"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Bucknell Bison",
+   "away": "Colgate Raiders",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Sojka Pavilion",
+    "city": "Lewisburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Purdue Fort Wayne Mastodons",
+   "away": "Robert Morris Colonials",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Memorial Coliseum (IN)",
+    "city": "Fort Wayne"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Cleveland State Vikings",
+   "away": "Wright State Raiders",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Wolstein Center",
+    "city": "Cleveland"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Northern Kentucky Norse",
+   "away": "IU Indianapolis Jaguars",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Truist Arena",
+    "city": "Highland Heights"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Detroit Mercy Titans",
+   "away": "Milwaukee Panthers",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Calihan Hall",
+    "city": "Detroit"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Oakland Golden Grizzlies",
+   "away": "Green Bay Phoenix",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "OU Credit Union O'rena",
+    "city": "Rochester"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "UNC Greensboro Spartans",
+   "away": "The Citadel Bulldogs",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Bodford Arena",
+    "city": "Greensboro"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Georgia Tech Yellow Jackets",
+   "away": "Duke Blue Devils",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "McCamish Pavilion",
+    "city": "Atlanta"
+   },
+   "table": {
+    "away": {
+     "pos": 6,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "UAB Blazers",
+   "away": "Tulane Green Wave",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Bartow Arena",
+    "city": "Birmingham"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Samford Bulldogs",
+   "away": "Covenant Fighting Scots",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Pete Hanna Center",
+    "city": "Homewood"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Tulsa Golden Hurricane",
+   "away": "South Florida Bulls",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Reynolds Center",
+    "city": "Tulsa"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "St. Bonaventure Bonnies",
+   "away": "VCU Rams",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Reilly Center",
+    "city": "Saint Bonaventure"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Loyola Chicago Ramblers",
+   "away": "George Washington Revolutionaries",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Gentile Arena",
+    "city": "Chicago"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Alabama A&M Bulldogs",
+   "away": "William Carey Crusaders",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Event Center",
+    "city": "Huntsville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Little Rock Trojans",
+   "away": "Stetson Hatters",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Jack Stephens Center",
+    "city": "Little Rock"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Wisconsin Badgers",
+   "away": "Colorado State Rams",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Kohl Center",
+    "city": "Madison"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Georgetown Hoyas",
+   "away": "Xavier Musketeers",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Capital One Arena",
+    "city": "Washington"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Virginia Tech Hokies",
+   "away": "Louisville Cardinals",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Cassell Coliseum",
+    "city": "Blacksburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Kansas City Roos",
+   "away": "Lincoln (MO) Blue Tigers",
+   "kickoff": "2026-12-31T01:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Swinney Center",
+    "city": "Kansas City"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "North Dakota Fighting Hawks",
+   "away": "Minnesota Morris Cougars",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Betty Engelstad Sioux Center",
+    "city": "Grand Forks"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "UT Martin Skyhawks",
+   "away": "Morehead State Eagles",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Kathleen and Tom Elam Center",
+    "city": "Martin"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "SIU Edwardsville Cougars",
+   "away": "Lindenwood Lions",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "First Community Arena",
+    "city": "Edwardsville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Memphis Tigers",
+   "away": "East Carolina Pirates",
+   "kickoff": "2026-12-31T02:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "FedExForum",
+    "city": "Memphis"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Men's Basketball",
+   "home": "Oregon State Beavers",
+   "away": "Western Oregon Wolves",
+   "kickoff": "2026-12-31T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/mens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Gill Coliseum",
+    "city": "Corvallis"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "George Mason Patriots",
+   "away": "Dayton Flyers",
+   "kickoff": "2026-12-30T17:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "EagleBank Arena",
+    "city": "Fairfax"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Temple Owls",
+   "away": "Charlotte 49ers",
+   "kickoff": "2026-12-30T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Liacouras Center",
+    "city": "Philadelphia"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Lafayette Leopards",
+   "away": "Navy Midshipmen",
+   "kickoff": "2026-12-30T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Kirby Sports Center",
+    "city": "Easton"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Seton Hall Pirates",
+   "away": "Creighton Bluejays",
+   "kickoff": "2026-12-30T18:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Walsh Gymnasium",
+    "city": "South Orange"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Delaware Blue Hens",
+   "away": "Saint Francis Red Wolves",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Bob Carpenter Center",
+    "city": "Newark"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Longwood Lancers",
+   "away": "Presbyterian Blue Hose",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Joan Perry Brock Center",
+    "city": "Farmville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Wagner Seahawks",
+   "away": "SUNY New Paltz Hawks",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Spiro Sports Center",
+    "city": "Staten Island"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Colgate Raiders",
+   "away": "Bucknell Bison",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Cotterell Court",
+    "city": "Hamilton"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Lehigh Mountain Hawks",
+   "away": "American University Eagles",
+   "kickoff": "2026-12-30T19:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Stabler Arena",
+    "city": "Bethlehem"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Colorado State Rams",
+   "away": "South Dakota Mines Hardrockers",
+   "kickoff": "2026-12-30T20:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Moby Arena",
+    "city": "Fort Collins"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Maryland Terrapins",
+   "away": "Minnesota Golden Gophers",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "XFINITY Center",
+    "city": "College Park"
+   },
+   "table": {
+    "home": {
+     "pos": 20,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    },
+    "away": {
+     "pos": 12,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Florida A&M Rattlers",
+   "away": "Fort Lauderdale Eagles",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Al Lawson Center",
+    "city": "Tallahassee"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Western Illinois Leathernecks",
+   "away": "Culver Stockton Wildcats",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Western Hall",
+    "city": "Macomb"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Utah Utes",
+   "away": "Houston Cougars",
+   "kickoff": "2026-12-30T21:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Jon M. Huntsman Center",
+    "city": "Salt Lake City"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Yale Bulldogs",
+   "away": "New Haven Chargers",
+   "kickoff": "2026-12-30T22:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "John J. Lee Amphitheater",
+    "city": "New Haven"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "VCU Rams",
+   "away": "St. Bonaventure Bonnies",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Siegel Center",
+    "city": "Richmond"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Rhode Island Rams",
+   "away": "Fordham Rams",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Thomas M. Ryan Center",
+    "city": "Kingston"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Richmond Spiders",
+   "away": "Duquesne Dukes",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Robins Center",
+    "city": "Richmond"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "East Carolina Pirates",
+   "away": "Rice Owls",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Williams Arena at Minges Coliseum",
+    "city": "Greenville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Winthrop Eagles",
+   "away": "High Point Panthers",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Winthrop Coliseum",
+    "city": "Rock Hill"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Butler Bulldogs",
+   "away": "St. John's Red Storm",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hinkle Fieldhouse",
+    "city": "Indianapolis"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Le Moyne Dolphins",
+   "away": "Marywood Pacers",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Ted Grant Court",
+    "city": "Syracuse"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Boston University Terriers",
+   "away": "Loyola Maryland Greyhounds",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Case Gym",
+    "city": "Boston"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Army Black Knights",
+   "away": "Holy Cross Crusaders",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Christl Arena",
+    "city": "West Point"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "SIU Edwardsville Cougars",
+   "away": "Lindenwood Lions",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "First Community Arena",
+    "city": "Edwardsville"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "North Dakota State Bison",
+   "away": "Dordt Defenders",
+   "kickoff": "2026-12-30T23:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Scheels Center",
+    "city": "Fargo"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "La Salle Explorers",
+   "away": "George Washington Revolutionaries",
+   "kickoff": "2026-12-30T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "John Glaser Arena",
+    "city": "Philadelphia"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Ball State Cardinals",
+   "away": "Fresno State Bulldogs",
+   "kickoff": "2026-12-30T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Worthen Arena",
+    "city": "Muncie"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "South Carolina Upstate Spartans",
+   "away": "UNC Asheville Bulldogs",
+   "kickoff": "2026-12-30T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "G.B. Hodge Center",
+    "city": "Spartanburg"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Cincinnati Bearcats",
+   "away": "UCF Knights",
+   "kickoff": "2026-12-30T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Fifth Third Arena (OH)",
+    "city": "Cincinnati"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "UT Martin Skyhawks",
+   "away": "Morehead State Eagles",
+   "kickoff": "2026-12-30T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Kathleen and Tom Elam Center",
+    "city": "Martin"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Kansas City Roos",
+   "away": "Saint Mary (KS) Spires",
+   "kickoff": "2026-12-30T23:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Swinney Center",
+    "city": "Kansas City"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "West Virginia Mountaineers",
+   "away": "Kansas Jayhawks",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hope Coliseum",
+    "city": "Morgantown"
+   },
+   "table": {
+    "home": {
+     "pos": 23,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Davidson Wildcats",
+   "away": "Loyola Chicago Ramblers",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "John M. Belk Arena",
+    "city": "Davidson"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Florida Atlantic Owls",
+   "away": "UTSA Roadrunners",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Abessinio Court at Eleanor R. Baldwin Arena",
+    "city": "Boca Raton"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Radford Highlanders",
+   "away": "Gardner-Webb Runnin' Bulldogs",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Dedmon Center",
+    "city": "Radford"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Villanova Wildcats",
+   "away": "Georgetown Hoyas",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Finneran Pavilion",
+    "city": "Villanova"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Baylor Bears",
+   "away": "Texas Tech Lady Raiders",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Foster Pavilion",
+    "city": "Waco"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Oklahoma State Cowgirls",
+   "away": "Arizona Wildcats",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Gallagher-Iba Arena",
+    "city": "Stillwater"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Bradley Braves",
+   "away": "Drake Bulldogs",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Renaissance Coliseum",
+    "city": "Peoria"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "North Dakota Fighting Hawks",
+   "away": "Buena Vista Beavers",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Betty Engelstad Sioux Center",
+    "city": "Grand Forks"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Troy Trojans",
+   "away": "Marshall Thundering Herd",
+   "kickoff": "2026-12-31T00:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Trojan Arena",
+    "city": "Troy"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Iowa State Cyclones",
+   "away": "TCU Horned Frogs",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Hilton Coliseum",
+    "city": "Ames"
+   },
+   "table": {
+    "away": {
+     "pos": 10,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Tulane Green Wave",
+   "away": "Wichita State Shockers",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Avron B. Fogelman Arena in the Devlin Fieldhouse",
+    "city": "New Orleans"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "North Texas Mean Green",
+   "away": "South Florida Bulls",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Super Pit",
+    "city": "Denton"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Omaha Mavericks",
+   "away": "Mount Marty Lancers",
+   "kickoff": "2026-12-31T00:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Baxter Arena",
+    "city": "Omaha"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Colorado Buffaloes",
+   "away": "Arizona State Sun Devils",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "CU Events Center",
+    "city": "Boulder"
+   },
+   "table": {
+    "away": {
+     "pos": 24,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Saint Louis Billikens",
+   "away": "Saint Joseph's Hawks",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Chaifetz Arena",
+    "city": "St. Louis"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Oral Roberts Golden Eagles",
+   "away": "Oklahoma Wesleyan Eagles",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Mabee Center",
+    "city": "Tulsa"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Arkansas State Red Wolves",
+   "away": "James Madison Dukes",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "First National Bank Arena",
+    "city": "Jonesboro"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Texas State Bobcats",
+   "away": "Brown Bears",
+   "kickoff": "2026-12-31T01:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Strahan Arena at the University Events Center",
+    "city": "San Marcos"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Air Force Falcons",
+   "away": "Wyoming Cowgirls",
+   "kickoff": "2026-12-31T01:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Clune Arena",
+    "city": "Colorado Springs"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "UCLA Bruins",
+   "away": "Northwestern Wildcats",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Pauley Pavilion",
+    "city": "Los Angeles"
+   },
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "ESPN poll rank (AP Top 25 / CFP)",
+     "short": "rank",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Gonzaga Bulldogs",
+   "away": "South Dakota State Jackrabbits",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "McCarthey Athletic Center",
+    "city": "Spokane"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "New Mexico Lobos",
+   "away": "UTEP Miners",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Pit",
+    "city": "Albuquerque"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "BYU Cougars",
+   "away": "Kansas State Wildcats",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Marriott Center",
+    "city": "Provo"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Washington State Cougars",
+   "away": "Cal State Los Angeles Golden Eagles",
+   "kickoff": "2026-12-31T02:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Beasley Coliseum",
+    "city": "Pullman"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "UNLV Lady Rebels",
+   "away": "UC Davis Aggies",
+   "kickoff": "2026-12-31T02:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "The Pavilion",
+    "city": "Las Vegas"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "San Jos\u00e9 State Spartans",
+   "away": "Grand Canyon Lopes",
+   "kickoff": "2026-12-31T03:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Provident Credit Union Event Center",
+    "city": "San Jose"
+   }
+  },
+  {
+   "sport": "ncaa",
+   "competition": "NCAA Women's Basketball",
+   "home": "Hawai'i Rainbow Wahine",
+   "away": "Nevada Wolf Pack",
+   "kickoff": "2026-12-31T04:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/womens-college-basketball/schedule/_/date/20261230"
+   ],
+   "models": [],
+   "venue": {
+    "name": "Stan Sheriff Center",
+    "city": "Honolulu"
+   }
+  }
+ ]
+}

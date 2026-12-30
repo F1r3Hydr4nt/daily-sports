@@ -71,6 +71,7 @@ footer h2{font-size:.95rem;color:var(--fg)}footer p{max-width:80ch}
 .scorebox{display:inline-block;padding:6px 12px;border-radius:8px;background:var(--chip);border:2px solid var(--home);margin-bottom:4px}
 .scorebox .score{font-size:1.5rem;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums;white-space:nowrap}
 .scorebox.derived{border-style:dashed}
+.marginline{font-size:1.1rem;margin:2px 0}
 .seccontrol{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin:0 0 10px;padding:10px 12px;background:var(--panel);border:2px solid var(--home);border-radius:8px;font-size:.95rem}
 .seccontrol label{display:flex;align-items:center;gap:8px;font-weight:700}
 .seccontrol input{width:5.5em;padding:5px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--fg);font:inherit}
@@ -434,13 +435,13 @@ def _score_cell(f):
     else:
         note = f'published by {escape(src.get("name", "the source"))}'
     fav = f.get("home", "") if ps["margin"] > 0 else f.get("away", "") if ps["margin"] < 0 else ""
-    lead = f' &middot; {escape(fav)} ahead' if fav else " &middot; level"
+    lead = "" if fav else " &middot; level"
     cls = "scorebox derived" if ps["derived"] else "scorebox"
     if f.get("sport") == "rugby":
         return (f'<div class="{cls}"><div class="score">{_pts(ps["home"])} - {_pts(ps["away"])}</div></div>'
-                f'<div><strong>margin {_pts(abs(ps["margin"]))}</strong>{lead}</div><div class="muted">{note}</div>')
+                f'<div class="marginline"><strong>MARGIN: {_pts(abs(ps["margin"]))}</strong>{lead}</div><div class="muted">{note}</div>')
     return (f'<div class="{cls}"><div class="score">{ps["home"]:.1f} - {ps["away"]:.1f}</div></div>'
-            f'<div><strong>margin {abs(ps["margin"]):.1f}</strong>{lead}</div><div class="muted">{note}</div>')
+            f'<div class="marginline"><strong>MARGIN: {abs(ps["margin"]):.1f}</strong>{lead}</div><div class="muted">{note}</div>')
 
 
 def _legend(rows):

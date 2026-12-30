@@ -108,13 +108,14 @@ details.acc .wrapt{border:0;border-radius:0 0 10px 10px}
 """
 
 
-DEFAULT_MIN = {"football": 2.0, "nhl": 0.75, "nfl": 6.5, "tennis": 50.0}
+DEFAULT_MIN = {"football": 2.0, "nhl": 0.75, "nfl": 6.5, "nba": 5.0, "tennis": 50.0}
 NUM = lambda v: f"{v:g}"
 
 SEC_CONTROL = {
     "football": ("min-football", "Football: only show games with a predicted margin of at least", "goals"),
     "nhl": ("min-nhl", "NHL: only show games with a predicted margin of at least", "goals"),
     "nfl": ("min-nfl", "NFL: only show games with a predicted margin of at least", "points"),
+    "nba": ("min-nba", "NBA: only show games with a predicted margin of at least", "points"),
     "tennis": ("min-tennis", "Tennis: only show matches where the difference between the two players' win probabilities is at least", "percentage points (75% v 25% = 50)"),
 }
 
@@ -143,11 +144,12 @@ CONTROLS = (
     '<label for="sort-by">Sort'
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
+    '<button id="show-all" type="button" title="Set every margin filter to 0 so every modelled game shows; click again to restore the defaults">Show all</button>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v18 (Flashscore NBA/NHL/NFL previews with injury-report absences, Dimers win % and projected scores on NBA, NHL and NFL (second model beside Odds Shark; a flag when the models favour different sides), Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v19 (NBA margin filter and Show all button, Flashscore NBA/NHL/NFL previews with injury-report absences, Dimers win % and projected scores on NBA, NHL and NFL (second model beside Odds Shark; a flag when the models favour different sides), Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
-    '(solid box). Other sports are not filtered.</span></div>')
+    '(solid box); NBA uses the Dimers projected score. Other sports are not filtered. Show all sets every filter to 0.</span></div>')
 
 SPORT_ICON = {"football": "\u26BD", "tennis": "\U0001F3BE", "nhl": "\U0001F3D2", "nfl": "\U0001F3C8", "nba": "\U0001F3C0",
               "wnba": "\U0001F3C0", "ncaa": "\U0001F3C0", "mlb": "\u26BE", "rugby": "\U0001F3C9", "mma": "\U0001F94A",
@@ -155,7 +157,7 @@ SPORT_ICON = {"football": "\u26BD", "tennis": "\U0001F3BE", "nhl": "\U0001F3D2",
 
 SCRIPT = (
     "<script>(function(){var inputs={football:document.getElementById('min-football'),"
-    "nhl:document.getElementById('min-nhl'),nfl:document.getElementById('min-nfl'),tennis:document.getElementById('min-tennis')},"
+    "nhl:document.getElementById('min-nhl'),nfl:document.getElementById('min-nfl'),nba:document.getElementById('min-nba'),tennis:document.getElementById('min-tennis')},"
     "sortBy=document.getElementById('sort-by');"
     "function key(tr,mode){var m=tr.getAttribute('data-margin'),t=tr.getAttribute('data-time')||'';"
     "return mode==='margin'?[m===null?1:0,m===null?0:-parseFloat(m),t]:[0,0,t];}"
@@ -188,6 +190,10 @@ SCRIPT = (
     "if(allBox){allBox.classList.toggle('off',!all);if(all)buildAll();}}"
     "if(viewSel){viewSel.addEventListener('change',setView);}"
     "function refreshAll(){if(viewSel&&viewSel.value==='all')setView();}"
+    "var sa=document.getElementById('show-all'),defs={},showing=false;"
+    "Object.keys(inputs).forEach(function(k){if(inputs[k])defs[k]=inputs[k].value;});"
+    "if(sa){sa.addEventListener('click',function(){showing=!showing;Object.keys(inputs).forEach(function(k){if(inputs[k])inputs[k].value=showing?'0':defs[k];});"
+    "if(ts&&inputs.tennis)ts.value=inputs.tennis.value;sa.textContent=showing?'Restore default filters':'Show all';apply();});}"
     "sortBy.addEventListener('change',apply);apply();})();</script>")
 
 

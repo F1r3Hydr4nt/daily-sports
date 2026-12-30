@@ -153,6 +153,41 @@ def attach_flashscore(fixtures: list, feed: list, fetch, fetched_at, workers: in
     return stats, raw
 
 
+def attach_flashscore_us(fixtures: list, feeds: dict, fetch, fetched_at, workers: int = 4):
+    """NBA/NHL/NFL: match modelled fixtures to the Flashscore day feed by exact team names (case-insensitive) within 30 min,
+    fetch the match page and attach its AI stats preview (form, key players, injury report) as fixture['preview'] with no pick.
+    Bookmaker-derived sections are dropped before anything is stored. Returns (stats per sport, raw by match id)."""
+    from concurrent.futures import ThreadPoolExecutor
+    pairs = []
+    for f in fixtures:
+        feed = feeds.get(f.get("sport"))
+        if not feed or not f.get("models") or not isinstance(f.get("kickoff"), datetime):
+            continue
+        h, a = f["home"].strip().lower(), f["away"].strip().lower()
+        for m in feed:
+            if (m["home"].strip().lower(), m["away"].strip().lower()) == (h, a) and abs(m["kickoff"] - f["kickoff"]) <= timedelta(minutes=30):
+                pairs.append((f, m))
+                break
+
+    def get_one(pair):
+        code, body = fetch(flashscore.MATCH_URL.format(id=pair[1]["id"]))
+        return flashscore.us_preview(flashscore.parse_preview(body)) if code == 200 and body else None
+    with ThreadPoolExecutor(workers) as ex:
+        parsed = list(ex.map(get_one, pairs))
+    stats, raw = {}, {}
+    for (f, m), pv in zip(pairs, parsed):
+        st = stats.setdefault(f["sport"], {"matched": 0, "previews": 0})
+        st["matched"] += 1
+        if not pv or not pv["sections"]:
+            continue
+        st["previews"] += 1
+        f["preview"] = {"source": "flashscore.com", "match_id": m["id"], "url": flashscore.MATCH_URL.format(id=m["id"]),
+                        "fetched_at": fetched_at, "author": pv["author"], "home": m["home"], "away": m["away"]}
+        raw[m["id"]] = {"home": m["home"], "away": m["away"], "competition": m["competition"], "sport": f["sport"],
+                        "kickoff": m["kickoff"].isoformat(), "url": f["preview"]["url"], "intro": pv["intro"], "sections": pv["sections"]}
+    return stats, raw
+
+
 def collect(now: datetime, hours: int = 24) -> dict:
     now = now.astimezone(DUB)
     utc_now = now.astimezone(timezone.utc)
@@ -253,6 +288,24 @@ def collect(now: datetime, hours: int = 24) -> dict:
         skipped.append(f"flashscore.com: {len(feed)} football matches in the feed; {stats['matched']} modelled fixtures matched, "
                        f"{stats['previews']} have a written preview, {stats['picks']} name a betting market "
                        f"(synopses are written in the daily run, see prompts/daily-research.md step 3b)")
+
+    # Flashscore US sports (NBA/NHL/NFL): AI stats previews incl. the injury report and key players, for modelled fixtures
+    us_feeds = {}
+    for sport, (sid, label) in flashscore.US_FEEDS.items():
+        rows = []
+        for day in range(len(days)):
+            code, body = curl(flashscore.US_FEED_URL.format(sport_id=sid, day=day), {"x-fsign": flashscore.FSIGN})
+            if code == 200 and body:
+                rows += [m for m in flashscore.parse_feed(body) if m["competition"].startswith(label)]
+            else:
+                skipped.append(f"flashscore.com {sport.upper()} feed (day {day}): HTTP {code or 'no response'}, no previews for that day")
+        us_feeds[sport] = rows
+    if any(us_feeds.values()):
+        us_stats, us_raw = attach_flashscore_us(fixtures, us_feeds, lambda u: curl(u, follow=True), utc_now)
+        previews_raw.update(us_raw)
+        for sport, st in us_stats.items():
+            skipped.append(f"flashscore.com {sport.upper()}: {len(us_feeds[sport])} games in the feed, {st['matched']} modelled fixtures matched, "
+                           f"{st['previews']} have a written preview (form, key players, injury report; synopses and absences are written in the daily run, step 3b)")
 
     # Planet Rugby: the writers' predictions (a pick or a scoreline) and previews for rugby fixtures; the article text goes to out/rugby_raw.json
     rugby_raw, notes = planetrugby.collect(fixtures, lambda u: curl(u, follow=True), utc_now, utc_now.isoformat())

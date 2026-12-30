@@ -89,6 +89,8 @@ span.star{color:#d99a00;font-size:1.55rem;line-height:1;vertical-align:-2px;marg
 .starstrip h2{font-size:1rem;margin:0 0 4px}.starstrip ul{margin:0;padding-left:18px}
 .fsprev{margin-top:8px;padding:8px 10px;border:1px solid var(--line);border-left:4px solid #d99a00;border-radius:8px;background:var(--chip);font-size:.85rem}
 .fsprev .fspick{margin:4px 0}
+.fsprev .fsabs{margin:4px 0;padding:4px 0}
+.fsprev .fsabs div{margin:2px 0}
 .fsprev details>summary{cursor:pointer;font-weight:600;margin-top:4px}
 .fsprev details p{margin:6px 0}
 details.acc{margin:14px 0 0;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
@@ -142,7 +144,7 @@ CONTROLS = (
     '<select id="sort-by"><option value="margin" selected>Largest margin first</option>'
     '<option value="time">Kick-off time</option></select></label>'
     '<span id="filter-status" class="muted" role="status">%STATUS%</span>'
-    '<span class="muted">Layout v17 (Dimers win % and projected scores on NBA, NHL and NFL (second model beside Odds Shark; a flag when the models favour different sides), Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
+    '<span class="muted">Layout v18 (Flashscore NBA/NHL/NFL previews with injury-report absences, Dimers win % and projected scores on NBA, NHL and NFL (second model beside Odds Shark; a flag when the models favour different sides), Vibrez Rugby Top 14 previews and leans, rugby star when two rugby sources agree, Rugby4Cast win probabilities and scores plus league-table places on rugby fixtures, Planet Rugby predictions and previews on rugby fixtures, special-venue badge for games not at the normal home ground (neutral site, played abroad, one-off finals), Scheduled-runs status line, League-table positions and tennis seeds and NHL/NFL playoff seeds in brackets beside team names, cup-tie squad-strength research, All-sports-by-kick-off view, country flag images on football leagues, cup-games and women&#x27;s accordions, Flashscore previews and STAR). Bold = the model favourite (no bold when there is no clear favourite or the models disagree): the predicted score is in the highlighted box in each row, and each table has its '
     'own margin filter just above it. Margin = predicted goals (NFL: points) for the favourite minus the other side; tennis: the favourite\'s win % minus the other player\'s, in percentage points. Football '
     'scores are derived from Predicd win probabilities (dashed box); NHL and NFL scores are published by Odds Shark '
     '(solid box). Other sports are not filtered.</span></div>')
@@ -292,7 +294,14 @@ def _preview_block(f):
         out.append(f'<div class="starbadge" title="Flashscore\'s pick includes Predicd\'s most likely result">&#9733; Flashscore pick matches Predicd '
                    f'(Predicd favours {escape(label)} {pct:.0f}%)</div>')
     pick = pv.get("pick") or {}
-    if pick.get("market"):
+    us = f.get("sport") in ("nba", "nhl", "nfl")        # AI stats previews: no writer's pick exists, so say nothing about one
+    ab = pv.get("absences") or {}
+    if ab:
+        rows = "".join(f'<div><strong>{escape(f[side])}:</strong> {escape(ab[side])}</div>' for side in ("home", "away") if ab.get(side))
+        out.append(f'<div class="fsabs"><span class="muted">Absences (Flashscore injury report, as summarised by Claude)</span>{rows}</div>')
+    if us:
+        pass
+    elif pick.get("market"):
         sel = f' &middot; {escape(pick["selection"])}' if pick.get("selection") else ""
         out.append(f'<div class="fspick"><strong>Flashscore pick:</strong> {escape(pick["market"])}{sel}</div>')
     else:

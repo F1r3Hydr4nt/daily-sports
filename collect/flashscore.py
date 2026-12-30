@@ -8,6 +8,12 @@ from datetime import datetime, timezone
 FEED = "https://www.flashscore.com/x/feed/f_1_{day}_0_en_1"       # day 0 = today (UTC), 1 = tomorrow
 FSIGN = "SW9D1eZo"                                                  # header the site's own page sends with the feed
 MATCH_URL = "https://www.flashscore.com/match/{id}/"
+# US sports (user request 2026-12-30): same day feed with another sport id; ESPN sport -> (feed sport id, competition label prefix).
+# The previews are AI stats previews (Current Form, Head-to-Head, Key Players, Injury Report, Key Numbers, Betting Insights, no author).
+US_FEEDS = {"nba": (3, "USA: NBA"), "nhl": (4, "USA: NHL"), "nfl": (5, "USA: NFL")}
+US_FEED_URL = "https://www.flashscore.com/x/feed/f_{sport_id}_{day}_0_en_1"
+# 'Betting Insights' quotes bookmaker-derived figures (totals, implied odds): never kept, so it cannot reach a synopsis or the page.
+DROP_SECTIONS = ("Betting Insights", "Betting Analysis")
 
 
 def parse_feed(text: str) -> list:
@@ -244,3 +250,11 @@ def parse_pick(text: str, home: str, away: str) -> dict:
             return {"market": "Match result", "selection": f"{home if side == 'home' else away} to win",
                     "covers": [side], "text": s[:400]}
     return {"market": None, "selection": "", "covers": None, "text": text[:400]}
+
+
+def us_preview(parsed: dict | None) -> dict | None:
+    """A US-sports preview for storage: the same parse, minus the bookmaker-derived sections, and no pick (there is no writer's market)."""
+    if not parsed:
+        return None
+    secs = {k: v for k, v in parsed["sections"].items() if not any(k.startswith(d) for d in DROP_SECTIONS)}
+    return {"intro": parsed["intro"], "sections": secs, "author": parsed.get("author", "")}

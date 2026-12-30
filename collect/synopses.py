@@ -1,6 +1,8 @@
 """Attach the day's written synopses (strengths + prediction, written by Claude from the Flashscore previews)
 to the fixtures that have a preview.  Usage: python3 -m collect.synopses fixtures.json previews/YYYY-MM-DD.json
-The synopsis file maps Flashscore match id -> {"strengths": {"home": str, "away": str}, "synopsis": str}."""
+The synopsis file maps Flashscore match id -> {"strengths": {"home": str, "away": str}, "synopsis": str,
+"absences": {"home": str, "away": str}}; absences (NBA/NHL/NFL previews, optional) = who is out/doubtful and how much that matters,
+written only from the preview's Injury Report and Key Players text."""
 import json
 import sys
 
@@ -21,12 +23,16 @@ def apply_synopses(fixtures: list, synopses: dict) -> int:
         syn = _clean(s.get("synopsis"))
         st = s.get("strengths") if isinstance(s.get("strengths"), dict) else {}
         strengths = {k: c for k in ("home", "away") if (c := _clean(st.get(k)))}
-        if not syn and not strengths:
+        ab = s.get("absences") if isinstance(s.get("absences"), dict) else {}
+        absences = {k: c for k in ("home", "away") if (c := _clean(ab.get(k)))}
+        if not syn and not strengths and not absences:
             continue
         if syn:
             pv["synopsis"] = syn
         if strengths:
             pv["strengths"] = strengths
+        if absences:
+            pv["absences"] = absences
         n += 1
     return n
 

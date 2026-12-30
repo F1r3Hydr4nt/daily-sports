@@ -97,7 +97,7 @@ def test_tennis_has_a_gap_filter_defaulting_to_50_points(tmp_path):
 def test_tennis_row_shows_favourite_and_gap_in_the_score_column(tmp_path):
     _, html = _page(tmp_path)
     row = html[html.index("Strong Fav"):html.index("Even One")]
-    assert "85%" in row and "gap 70" in row and "Strong Fav" in row
+    assert "85%" in row and "MARGIN: 70 pts" in row and "Strong Fav" in row
     assert "win probability" in row and "no score" in row.lower()
 
 

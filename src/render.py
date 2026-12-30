@@ -427,7 +427,7 @@ def _score_cell(f):
         fav_home = m["probs"]["home"] >= m["probs"]["away"]
         pct = max(m["probs"]["home"], m["probs"]["away"]) / (m["probs"]["home"] + m["probs"]["away"]) * 100
         return (f'<div class="scorebox"><div class="score">{pct:.0f}%</div></div>'
-                f'<div><strong>gap {gap:.0f} pts</strong> &middot; {escape(f["home"] if fav_home else f["away"])} favoured</div>'
+                f'<div class="marginline"><strong>MARGIN: {gap:.0f} pts</strong></div>'
                 f'<div class="muted">win probability published by {escape(m.get("name", "the source"))}; no score</div>')
     src = next((m for m in f.get("models", []) if m.get("score" if not ps["derived"] else "probs")), {})
     if ps["derived"]:

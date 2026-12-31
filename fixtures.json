@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-31T09:06:17.440360+00:00",
+ "generated_at": "2026-12-31T13:33:53.959328+00:00",
  "skipped": [
   "predicd.com: time zone could not be verified against listings; its times are assumed to be Irish time",
   "dimers.com NBA: 9 games listed, 9 inside the window, 9 attached to 9 ESPN NBA fixtures (9 with a projected score)",
   "dimers.com NHL: 8 games listed, 8 inside the window, 8 attached to 8 ESPN NHL fixtures (0 with a projected score)",
   "dimers.com NFL: 16 games listed, 1 inside the window, 1 attached to 1 ESPN NFL fixtures (1 with a projected score)",
   "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
-  "flashscore.com: 154 football matches in the feed; 1 modelled fixtures matched, 0 have a written preview, 0 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "flashscore.com: 155 football matches in the feed; 0 modelled fixtures matched, 0 have a written preview, 0 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
   "flashscore.com NHL: 18 games in the feed, 8 modelled fixtures matched, 0 have a written preview (form, key players, injury report; synopses and absences are written in the daily run, step 3b)",
   "flashscore.com NFL: 1 games in the feed, 1 modelled fixtures matched, 0 have a written preview (form, key players, injury report; synopses and absences are written in the daily run, step 3b)",
   "flashscore.com NBA: 32 games in the feed, 8 modelled fixtures matched, 8 have a written preview (form, key players, injury report; synopses and absences are written in the daily run, step 3b)",
@@ -23,54 +23,6 @@
  "fixtures": [
   {
    "sport": "football",
-   "competition": "A-League Men",
-   "home": "Central Coast Mariners",
-   "away": "Melbourne City",
-   "kickoff": "2026-12-31T08:00:00+00:00",
-   "sources": [
-    "https://www.live-footballontv.com/"
-   ],
-   "status": "live",
-   "models": []
-  },
-  {
-   "sport": "football",
-   "competition": "Ta\u00e7a de Portugal",
-   "home": "Felgueiras",
-   "away": "CF Estrela Amadora",
-   "kickoff": "2026-12-31T11:00:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://www.predicd.com/en/football/"
-   ],
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
-     "probs": {
-      "home": 31,
-      "draw": 29,
-      "away": 40
-     }
-    }
-   ],
-   "cup_research": {
-    "home": {
-     "strength": "unclear",
-     "note": "No announced XI or reliable team news found by 09:00 (kick-off 11:00)."
-    },
-    "away": {
-     "strength": "unclear",
-     "note": "No announced XI or reliable team news found by 09:00 (kick-off 11:00)."
-    },
-    "sources": []
-   }
-  },
-  {
-   "sport": "football",
    "competition": "Cymru Premier",
    "home": "Airbus UK Broughton",
    "away": "Connah's Quay Nomads",
@@ -78,7 +30,7 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "status": "scheduled",
+   "status": "live",
    "models": []
   },
   {
@@ -90,7 +42,7 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "status": "scheduled",
+   "status": "live",
    "models": []
   },
   {
@@ -102,7 +54,7 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "status": "scheduled",
+   "status": "live",
    "models": []
   },
   {
@@ -166,6 +118,30 @@
    "models": []
   },
   {
+   "sport": "football",
+   "competition": "Championship",
+   "home": "Millwall",
+   "away": "Wolves",
+   "kickoff": "2027-01-01T12:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Northern Irish Championship",
+   "home": "H&W Welders",
+   "away": "Glenavon",
+   "kickoff": "2027-01-01T13:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
    "sport": "nhl",
    "competition": "NHL",
    "home": "Ottawa Senators",
@@ -181,7 +157,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 3.53,
       "away": 2.65
@@ -192,10 +168,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_94_ott_pit",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 62.7,
-      "away": 37.3
+      "home": 62.5,
+      "away": 37.4
      }
     }
    ],
@@ -235,7 +211,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 2.48,
       "away": 3.85
@@ -246,10 +222,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_94_det_car",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 33.6,
-      "away": 66.4
+      "home": 33.0,
+      "away": 67.0
      }
     }
    ],
@@ -289,7 +265,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 3.09,
       "away": 2.82
@@ -300,10 +276,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_94_tb_mtl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 52.5,
-      "away": 47.5
+      "home": 51.2,
+      "away": 48.8
      }
     }
    ],
@@ -343,7 +319,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 3.15,
       "away": 3.24
@@ -354,10 +330,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_94_cbj_wsh",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 47.3,
-      "away": 52.7
+      "home": 46.9,
+      "away": 53.1
      }
     }
    ],
@@ -397,7 +373,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 3.47,
       "away": 2.91
@@ -408,10 +384,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_94_vgk_stl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 58.5,
-      "away": 41.5
+      "home": 58.7,
+      "away": 41.3
      }
     }
    ],
@@ -451,7 +427,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 2.92,
       "away": 3.2
@@ -462,10 +438,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_94_uta_col",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 44.8,
-      "away": 55.2
+      "home": 44.7,
+      "away": 55.3
      }
     }
    ],
@@ -505,7 +481,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 2.96,
       "away": 3.32
@@ -516,10 +492,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_94_cgy_wpg",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 45.8,
-      "away": 54.2
+      "home": 46.0,
+      "away": 54.0
      }
     }
    ],
@@ -559,7 +535,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 3.21,
       "away": 2.64
@@ -570,7 +546,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_94_dal_nyr",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
       "home": 58.3,
       "away": 41.7
@@ -613,7 +589,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "score": {
       "home": 28.5,
       "away": 20.66
@@ -624,7 +600,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_17_cin_bal",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
       "home": 81.0,
       "away": 19.0
@@ -671,7 +647,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_cha_sas",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
       "home": 25.2,
       "away": 74.8
@@ -704,7 +680,7 @@
     "source": "flashscore.com",
     "match_id": "0ftUCD7b",
     "url": "https://www.flashscore.com/match/0ftUCD7b/",
-    "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+    "fetched_at": "2026-12-31T13:33:53.959328+00:00",
     "author": "",
     "home": "Charlotte Hornets",
     "away": "San Antonio Spurs",
@@ -735,7 +711,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_atl_mil",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
       "home": 78.4,
       "away": 21.6
@@ -768,7 +744,7 @@
     "source": "flashscore.com",
     "match_id": "xIrF39Up",
     "url": "https://www.flashscore.com/match/xIrF39Up/",
-    "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+    "fetched_at": "2026-12-31T13:33:53.959328+00:00",
     "author": "",
     "home": "Atlanta Hawks",
     "away": "Milwaukee Bucks",
@@ -799,14 +775,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_cle_lac",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
       "home": 80.2,
       "away": 19.8
      },
      "score": {
-      "home": 119,
-      "away": 109
+      "home": 120,
+      "away": 110
      }
     }
    ],
@@ -845,7 +821,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_ind_orl",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
       "home": 59.0,
       "away": 41.0
@@ -878,7 +854,7 @@
     "source": "flashscore.com",
     "match_id": "8KqxBixB",
     "url": "https://www.flashscore.com/match/8KqxBixB/",
-    "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+    "fetched_at": "2026-12-31T13:33:53.959328+00:00",
     "author": "",
     "home": "Indiana Pacers",
     "away": "Orlando Magic",
@@ -909,10 +885,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_min_den",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 44.0,
-      "away": 56.0
+      "home": 42.5,
+      "away": 57.5
      },
      "score": {
       "home": 114,
@@ -942,7 +918,7 @@
     "source": "flashscore.com",
     "match_id": "4Oz1RCMi",
     "url": "https://www.flashscore.com/match/4Oz1RCMi/",
-    "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+    "fetched_at": "2026-12-31T13:33:53.959328+00:00",
     "author": "",
     "home": "Minnesota Timberwolves",
     "away": "Denver Nuggets",
@@ -973,10 +949,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_sac_bkn",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 30.0,
-      "away": 70.0
+      "home": 31.8,
+      "away": 68.2
      },
      "score": {
       "home": 110,
@@ -1006,7 +982,7 @@
     "source": "flashscore.com",
     "match_id": "xxZ8Pji4",
     "url": "https://www.flashscore.com/match/xxZ8Pji4/",
-    "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+    "fetched_at": "2026-12-31T13:33:53.959328+00:00",
     "author": "",
     "home": "Sacramento Kings",
     "away": "Brooklyn Nets",
@@ -1037,10 +1013,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_nop_lal",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 17.8,
-      "away": 82.2
+      "home": 18.5,
+      "away": 81.5
      },
      "score": {
       "home": 108,
@@ -1070,7 +1046,7 @@
     "source": "flashscore.com",
     "match_id": "jauPL8jT",
     "url": "https://www.flashscore.com/match/jauPL8jT/",
-    "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+    "fetched_at": "2026-12-31T13:33:53.959328+00:00",
     "author": "",
     "home": "New Orleans Pelicans",
     "away": "Los Angeles Lakers",
@@ -1101,10 +1077,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_okc_mia",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
-      "home": 58.0,
-      "away": 42.0
+      "home": 59.1,
+      "away": 40.9
      },
      "score": {
       "home": 116,
@@ -1134,7 +1110,7 @@
     "source": "flashscore.com",
     "match_id": "p2xHNULG",
     "url": "https://www.flashscore.com/match/p2xHNULG/",
-    "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+    "fetched_at": "2026-12-31T13:33:53.959328+00:00",
     "author": "",
     "home": "Oklahoma City Thunder",
     "away": "Miami Heat",
@@ -1165,14 +1141,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_73_phx_nyk",
-     "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+     "fetched_at": "2026-12-31T13:33:53.959328+00:00",
      "probs": {
       "home": 39.7,
       "away": 60.3
      },
      "score": {
       "home": 106,
-      "away": 109
+      "away": 108
      }
     }
    ],
@@ -1198,7 +1174,7 @@
     "source": "flashscore.com",
     "match_id": "nVQfGnEj",
     "url": "https://www.flashscore.com/match/nVQfGnEj/",
-    "fetched_at": "2026-12-31T09:06:17.440360+00:00",
+    "fetched_at": "2026-12-31T13:33:53.959328+00:00",
     "author": "",
     "home": "Phoenix Suns",
     "away": "New York Knicks",
@@ -3479,6 +3455,18 @@
    "home": "Maja Chwalinska",
    "away": "Belinda Bencic",
    "kickoff": "2027-01-01T09:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270101"
+   ],
+   "models": []
+  },
+  {
+   "sport": "tennis",
+   "competition": "United Cup - Mixed Doubles Group Stage - RAC Arena",
+   "home": "Hubert Hurkacz",
+   "away": "Jerome Kym",
+   "kickoff": "2027-01-01T10:30:00+00:00",
    "status": "scheduled",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270101"

@@ -490,7 +490,9 @@ def _render(fixtures, now, skipped, errors=(), hidden=0, runs=None, hours=24, ti
     flagcss = flag_css(competition_codes(x.get("competition") for x in fixtures if x.get("sport") == "football"))
     out = [f'<!doctype html><html lang="en"><head><meta charset="utf-8">'
            f'<meta name="viewport" content="width=device-width,initial-scale=1">'
-           f'<title>{escape(title or "Daily Sports Research")}</title><style>{CSS}{flagcss}</style></head><body><div class="wrap">'
+           f'<title>{escape(title or "Daily Sports Research")}</title>'
+           '<meta name="claude:search" content="Daily sports research page for the next 24 hours in Irish time. Lists fixtures with free model predictions, margins, previews and injury notes, with filters per sport and an all-sports-by-kick-off view. Looks like a sports fixtures and predictions table with dark mode.">'
+           f'<style>{CSS}{flagcss}</style></head><body><div class="wrap">'
            f'<h1>{escape(title or "Daily sports research")}</h1><p class="sub">Next {hours} hours from {now:%a %d %b %Y %H:%M} '
            f'(Europe/Dublin): {len(fixtures)} fixtures across {len(order)} sports. Free model predictions only, '
            f'no bookmaker odds. All times are Irish time.</p>']

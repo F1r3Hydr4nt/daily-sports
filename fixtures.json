@@ -1,18 +1,18 @@
 {
- "generated_at": "2027-01-02T09:06:50.579409+00:00",
+ "generated_at": "2027-01-02T13:33:25.335579+00:00",
  "skipped": [
   "dimers.com NBA: 10 games listed, 10 inside the window, 10 attached to 10 ESPN NBA fixtures (10 with a projected score)",
   "dimers.com NHL: 14 games listed, 14 inside the window, 14 attached to 14 ESPN NHL fixtures (0 with a projected score)",
   "dimers.com NFL: 16 games listed, 2 inside the window, 2 attached to 2 ESPN NFL fixtures (2 with a projected score)",
-  "setprobability.pages.dev: no tennis predictions parsed (feed or layout change?), no tennis model",
-  "flashscore.com: 596 football matches in the feed; 41 modelled fixtures matched, 31 have a written preview, 15 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
+  "setprobability.pages.dev: 36 tennis matches listed (ATP, WTA, Challengers): 36 matched ESPN fixtures, 0 added as SetProb-sourced fixtures (not on ESPN's list), the rest outside the 24 h window",
+  "flashscore.com: 602 football matches in the feed; 36 modelled fixtures matched, 27 have a written preview, 13 name a betting market (synopses are written in the daily run, see prompts/daily-research.md step 3b)",
   "flashscore.com NHL: 25 games in the feed, 14 modelled fixtures matched, 0 have a written preview (form, key players, injury report; synopses and absences are written in the daily run, step 3b)",
   "flashscore.com NFL: 13 games in the feed, 2 modelled fixtures matched, 0 have a written preview (form, key players, injury report; synopses and absences are written in the daily run, step 3b)",
   "flashscore.com NBA: 45 games in the feed, 10 modelled fixtures matched, 10 have a written preview (form, key players, injury report; synopses and absences are written in the daily run, step 3b)",
   "planetrugby.com: 2 prediction articles read (0 failed), 13 matches parsed, 10 attached to rugby fixtures; not matched to a fixture in the window: Gloucester v Bristol Bears, Northampton Saints v Sale Sharks, Stormers v Bulls",
   "vibrez-rugby.com: listing HTTP 406, no Vibrez previews",
   "rugby4cast.substack.com: post 'Weekend Predictions' (2027-01-01), 10 prediction images saved to out/rugby4cast (read them and write rugby4cast/YYYY-MM-DD.json, prompt step 3f)",
-  "league tables: 41 football fixtures carry a Predicd league place for at least one team",
+  "league tables: 36 football fixtures carry a Predicd league place for at least one team",
   "cricket (ESPN/Cricinfo): no collector yet, not covered in this run",
   "darts: no collector yet, not covered in this run",
   "snooker: no collector yet, not covered in this run",
@@ -24,81 +24,6 @@
  "fixtures": [
   {
    "sport": "football",
-   "competition": "A-League Men",
-   "home": "Sydney FC",
-   "away": "Brisbane Roar",
-   "kickoff": "2027-01-02T08:40:00+00:00",
-   "sources": [
-    "https://www.live-footballontv.com/"
-   ],
-   "status": "live",
-   "models": []
-  },
-  {
-   "sport": "football",
-   "competition": "Serie A",
-   "home": "Cagliari",
-   "away": "Genoa",
-   "kickoff": "2027-01-02T11:30:00+00:00",
-   "sources": [
-    "https://www.live-footballontv.com/"
-   ],
-   "positions": {
-    "home": 13,
-    "away": 14
-   },
-   "status": "scheduled",
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-     "probs": {
-      "home": 37,
-      "draw": 28,
-      "away": 35
-     }
-    }
-   ],
-   "preview": {
-    "source": "flashscore.com",
-    "match_id": "beL9jok1",
-    "url": "https://www.flashscore.com/match/beL9jok1/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-    "author": "Sridhar Bhamidi",
-    "home": "Cagliari",
-    "away": "Genoa",
-    "pick": {
-     "market": "Under 2.5 goals",
-     "selection": "",
-     "covers": null,
-     "text": "These two sides have struggled to score this season, making under 2.5 goals a logical selection here."
-    },
-    "synopsis": "Two low-scoring sides: Cagliari have the division's fewest goals over the last ten rounds. Writer's pick: under 2.5 goals. Mina may be out for Cagliari, Messias a doubt for Genoa.",
-    "strengths": {
-     "home": "13th; eight defeats in the last ten Serie A rounds, no goal in their last two home games; Maldini's five goals have all been the last of the game.",
-     "away": "14th; scored only four second-half goals all season; Osmajic's last three away goals came before half-time."
-    }
-   },
-   "table": {
-    "home": {
-     "pos": 13,
-     "league": "Serie A",
-     "short": "SA",
-     "labelled": false
-    },
-    "away": {
-     "pos": 14,
-     "league": "Serie A",
-     "short": "SA",
-     "labelled": false
-    }
-   }
-  },
-  {
-   "sport": "football",
    "competition": "Premier League",
    "home": "Brighton & Hove Albion",
    "away": "Manchester United",
@@ -106,59 +31,8 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "positions": {
-    "home": 3,
-    "away": 15
-   },
-   "status": "scheduled",
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-     "probs": {
-      "home": 52,
-      "draw": 26,
-      "away": 22
-     }
-    }
-   ],
-   "preview": {
-    "source": "flashscore.com",
-    "match_id": "AZjmPuEG",
-    "url": "https://www.flashscore.com/match/AZjmPuEG/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-    "author": "Ryan Fisher",
-    "home": "Brighton",
-    "away": "Manchester Utd",
-    "pick": {
-     "market": "Double chance",
-     "selection": "",
-     "covers": null,
-     "text": "Given their big outsiders\u2019 status, Manchester Utd\u2019 recent improvement makes Draw/United double chance an appealing option here."
-    },
-    "synopsis": "Brighton are strong at home but seven points behind the leaders; United are improving. Writer's pick: Draw/United double chance. Mount and Santos are out for United.",
-    "strengths": {
-     "home": "Unbeaten in eight (3W 5D), beaten at home once all season; won all six games against the bottom seven.",
-     "away": "Two 2-0 wins in a row; five of their last away games had over 2.5 goals; have won no points from losing positions away."
-    }
-   },
-   "table": {
-    "home": {
-     "pos": 3,
-     "league": "Premier League",
-     "short": "PL",
-     "labelled": false
-    },
-    "away": {
-     "pos": 15,
-     "league": "Premier League",
-     "short": "PL",
-     "labelled": false
-    }
-   }
+   "status": "live",
+   "models": []
   },
   {
    "sport": "football",
@@ -169,53 +43,8 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "positions": {
-    "home": 6,
-    "away": 4
-   },
-   "status": "scheduled",
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-     "probs": {
-      "home": 27,
-      "draw": 28,
-      "away": 45
-     }
-    }
-   ],
-   "preview": {
-    "source": "flashscore.com",
-    "match_id": "jofj8HmJ",
-    "url": "https://www.flashscore.com/match/jofj8HmJ/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-    "author": "",
-    "home": "Dundee FC",
-    "away": "Dundee Utd",
-    "synopsis": "AI stats preview, no writer's pick (bookmaker-implied figures ignored). Derby with the top scorers Westley (5) and Sapsford (6). Dundee are without Goodman (suspended), Harrison and Bevan (hamstring).",
-    "strengths": {
-     "home": "Sixth on 23 points (7W 2D 12L), lost 0-3 to Rangers; scoring one a game lately.",
-     "away": "Fourth on 29 points, lost 1-2 to Celtic; Sapsford leads with six goals."
-    }
-   },
-   "table": {
-    "home": {
-     "pos": 6,
-     "league": "Scottish Premiership",
-     "short": "SP",
-     "labelled": false
-    },
-    "away": {
-     "pos": 4,
-     "league": "Scottish Premiership",
-     "short": "SP",
-     "labelled": false
-    }
-   }
+   "status": "live",
+   "models": []
   },
   {
    "sport": "football",
@@ -226,7 +55,7 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "status": "scheduled",
+   "status": "live",
    "models": []
   },
   {
@@ -238,102 +67,8 @@
    "sources": [
     "https://www.live-footballontv.com/"
    ],
-   "positions": {
-    "home": 11,
-    "away": 3
-   },
-   "status": "scheduled",
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-     "probs": {
-      "home": 23,
-      "draw": 25,
-      "away": 52
-     }
-    }
-   ],
-   "preview": {
-    "source": "flashscore.com",
-    "match_id": "UTpWgGfT",
-    "url": "https://www.flashscore.com/match/UTpWgGfT/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-    "author": "Aaron Murphy",
-    "home": "Rayo Vallecano",
-    "away": "Atl. Madrid",
-    "pick": {
-     "market": null,
-     "selection": "",
-     "covers": null,
-     "text": "Rayo Vallecano have lost six of their seven league games against sides in the top eight pre-round, so an Atl\u00e9tico win seems a logical choice here."
-    },
-    "synopsis": "Rayo have lost six of seven against the top eight. Writer's pick: Atletico win. Hancko and Hjulmand may miss out for Atletico.",
-    "strengths": {
-     "home": "11th on 21 points, five of six wins at home; only side yet to score after the 75th minute.",
-     "away": "Llorente unbeaten in 23 league games when scoring; a league-high eight away goals after the 75th minute."
-    }
-   },
-   "table": {
-    "home": {
-     "pos": 11,
-     "league": "La Liga",
-     "short": "La Liga",
-     "labelled": false
-    },
-    "away": {
-     "pos": 3,
-     "league": "La Liga",
-     "short": "La Liga",
-     "labelled": false
-    }
-   }
-  },
-  {
-   "sport": "football",
-   "competition": "Segunda Divisi\u00f3n",
-   "home": "SD Eibar",
-   "away": "Real Sociedad B",
-   "kickoff": "2027-01-02T13:00:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://www.predicd.com/en/football/"
-   ],
-   "models": [
-    {
-     "name": "Predicd",
-     "kind": "statistical-model",
-     "source": "predicd.com",
-     "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
-     "probs": {
-      "home": 53,
-      "draw": 27,
-      "away": 20
-     }
-    }
-   ],
-   "positions": {
-    "home": 4,
-    "away": 19
-   },
-   "table": {
-    "home": {
-     "pos": 4,
-     "league": "Segunda Divisi\u00f3n",
-     "short": "SDN",
-     "labelled": false
-    },
-    "away": {
-     "pos": 19,
-     "league": "Segunda Divisi\u00f3n",
-     "short": "SDN",
-     "labelled": false
-    }
-   }
+   "status": "live",
+   "models": []
   },
   {
    "sport": "football",
@@ -351,11 +86,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 26,
-      "draw": 26,
-      "away": 48
+      "home": 25,
+      "draw": 28,
+      "away": 47
      }
     }
    ],
@@ -367,7 +102,7 @@
     "source": "flashscore.com",
     "match_id": "YR21dywK",
     "url": "https://www.flashscore.com/match/YR21dywK/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Chris Wilson",
     "home": "Fiorentina",
     "away": "Lazio",
@@ -416,7 +151,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 41,
       "draw": 28,
@@ -432,7 +167,7 @@
     "source": "flashscore.com",
     "match_id": "8rK5hSyn",
     "url": "https://www.flashscore.com/match/8rK5hSyn/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Tom\u00e1\u0161 Vlas\u00e1k",
     "home": "Torino",
     "away": "Venezia",
@@ -485,7 +220,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 41,
       "draw": 28,
@@ -497,7 +232,7 @@
     "source": "flashscore.com",
     "match_id": "IkFDsUlo",
     "url": "https://www.flashscore.com/match/IkFDsUlo/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Cambridge Utd",
     "away": "Mansfield",
@@ -542,11 +277,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 28,
-      "draw": 27,
-      "away": 45
+      "draw": 28,
+      "away": 44
      }
     }
    ],
@@ -554,7 +289,7 @@
     "source": "flashscore.com",
     "match_id": "hMA73BB4",
     "url": "https://www.flashscore.com/match/hMA73BB4/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Plymouth",
     "away": "Luton",
@@ -599,7 +334,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 72,
       "draw": 16,
@@ -611,7 +346,7 @@
     "source": "flashscore.com",
     "match_id": "rZcgf7Yj",
     "url": "https://www.flashscore.com/match/rZcgf7Yj/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Stockport County",
     "away": "Burton",
@@ -656,11 +391,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 40,
-      "draw": 29,
-      "away": 31
+      "draw": 28,
+      "away": 32
      }
     }
    ],
@@ -668,7 +403,7 @@
     "source": "flashscore.com",
     "match_id": "46ak4Qpf",
     "url": "https://www.flashscore.com/match/46ak4Qpf/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Gillingham",
     "away": "Exeter",
@@ -713,7 +448,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 34,
       "draw": 28,
@@ -725,7 +460,7 @@
     "source": "flashscore.com",
     "match_id": "pp150rpJ",
     "url": "https://www.flashscore.com/match/pp150rpJ/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Northampton",
     "away": "Bristol Rovers",
@@ -766,7 +501,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 86,
       "draw": 10,
@@ -782,7 +517,7 @@
     "source": "flashscore.com",
     "match_id": "GhkXSNEi",
     "url": "https://www.flashscore.com/match/GhkXSNEi/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Nathan Evans",
     "home": "Arsenal",
     "away": "Ipswich",
@@ -829,11 +564,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 58,
+      "home": 59,
       "draw": 23,
-      "away": 19
+      "away": 18
      }
     }
    ],
@@ -845,7 +580,7 @@
     "source": "flashscore.com",
     "match_id": "29muR1q4",
     "url": "https://www.flashscore.com/match/29muR1q4/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Chris Wilson",
     "home": "Brentford",
     "away": "Crystal Palace",
@@ -892,11 +627,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 78,
-      "draw": 14,
-      "away": 8
+      "home": 74,
+      "draw": 16,
+      "away": 10
      }
     }
    ],
@@ -908,7 +643,7 @@
     "source": "flashscore.com",
     "match_id": "v9XCu1bc",
     "url": "https://www.flashscore.com/match/v9XCu1bc/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Peter Stavrinou",
     "home": "Liverpool",
     "away": "Coventry",
@@ -957,7 +692,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 50,
       "draw": 27,
@@ -973,7 +708,7 @@
     "source": "flashscore.com",
     "match_id": "KnZSyJcM",
     "url": "https://www.flashscore.com/match/KnZSyJcM/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "John Pennington",
     "home": "Nottingham",
     "away": "Fulham",
@@ -1020,11 +755,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 44,
+      "home": 43,
       "draw": 28,
-      "away": 28
+      "away": 29
      }
     }
    ],
@@ -1036,7 +771,7 @@
     "source": "flashscore.com",
     "match_id": "jVPbWdLq",
     "url": "https://www.flashscore.com/match/jVPbWdLq/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Ben Olawumi",
     "home": "Sunderland",
     "away": "Hull",
@@ -1085,11 +820,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 33,
-      "draw": 29,
-      "away": 38
+      "home": 36,
+      "draw": 28,
+      "away": 36
      }
     }
    ],
@@ -1101,7 +836,7 @@
     "source": "flashscore.com",
     "match_id": "drsxWKuQ",
     "url": "https://www.flashscore.com/match/drsxWKuQ/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Falkirk",
     "away": "Hibernian",
@@ -1142,11 +877,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 70,
-      "draw": 17,
-      "away": 13
+      "home": 69,
+      "draw": 19,
+      "away": 12
      }
     }
    ],
@@ -1158,7 +893,7 @@
     "source": "flashscore.com",
     "match_id": "SQX7Qb3m",
     "url": "https://www.flashscore.com/match/SQX7Qb3m/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Hearts",
     "away": "Kilmarnock",
@@ -1199,11 +934,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 47,
-      "draw": 29,
-      "away": 24
+      "home": 46,
+      "draw": 28,
+      "away": 26
      }
     }
    ],
@@ -1215,7 +950,7 @@
     "source": "flashscore.com",
     "match_id": "0vWFOxYa",
     "url": "https://www.flashscore.com/match/0vWFOxYa/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Motherwell",
     "away": "St Johnstone",
@@ -1260,11 +995,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 36,
+      "home": 37,
       "draw": 28,
-      "away": 36
+      "away": 35
      }
     }
    ],
@@ -1272,7 +1007,7 @@
     "source": "flashscore.com",
     "match_id": "GOV8aKQi",
     "url": "https://www.flashscore.com/match/GOV8aKQi/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Peter Stavrinou",
     "home": "Levante",
     "away": "Valencia",
@@ -1319,7 +1054,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 45,
       "draw": 29,
@@ -1374,10 +1109,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 35,
-      "draw": 28,
+      "home": 34,
+      "draw": 29,
       "away": 37
      }
     }
@@ -1390,7 +1125,7 @@
     "source": "flashscore.com",
     "match_id": "S6i8QRcT",
     "url": "https://www.flashscore.com/match/S6i8QRcT/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Alex Bowmer",
     "home": "Brest",
     "away": "Marseille",
@@ -1441,11 +1176,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 61,
-      "draw": 22,
-      "away": 17
+      "draw": 23,
+      "away": 16
      }
     }
    ],
@@ -1453,7 +1188,7 @@
     "source": "flashscore.com",
     "match_id": "I1geoBUI",
     "url": "https://www.flashscore.com/match/I1geoBUI/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Tom Penn",
     "home": "AS Roma",
     "away": "Frosinone",
@@ -1504,11 +1239,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 51,
-      "draw": 28,
-      "away": 21
+      "draw": 27,
+      "away": 22
      }
     }
    ],
@@ -1516,7 +1251,7 @@
     "source": "flashscore.com",
     "match_id": "QkTmCcAc",
     "url": "https://www.flashscore.com/match/QkTmCcAc/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "John Pennington",
     "home": "Real Sociedad",
     "away": "Osasuna",
@@ -1569,7 +1304,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 39,
       "draw": 28,
@@ -1581,7 +1316,7 @@
     "source": "flashscore.com",
     "match_id": "MVFmLBeo",
     "url": "https://www.flashscore.com/match/MVFmLBeo/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Matthew Billlon",
     "home": "Bournemouth",
     "away": "Aston Villa",
@@ -1630,7 +1365,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 50,
       "draw": 27,
@@ -1685,11 +1420,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 39,
-      "draw": 29,
-      "away": 32
+      "home": 38,
+      "draw": 28,
+      "away": 34
      }
     }
    ],
@@ -1728,10 +1463,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 36,
-      "draw": 28,
+      "home": 35,
+      "draw": 29,
       "away": 36
      }
     }
@@ -1771,11 +1506,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 41,
+      "home": 39,
       "draw": 28,
-      "away": 31
+      "away": 33
      }
     }
    ],
@@ -1814,7 +1549,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 46,
       "draw": 29,
@@ -1857,7 +1592,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 34,
       "draw": 29,
@@ -1900,11 +1635,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 41,
+      "home": 39,
       "draw": 28,
-      "away": 31
+      "away": 33
      }
     }
    ],
@@ -1947,10 +1682,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 23,
-      "draw": 27,
+      "home": 24,
+      "draw": 26,
       "away": 50
      }
     }
@@ -1959,7 +1694,7 @@
     "source": "flashscore.com",
     "match_id": "xOiukgVg",
     "url": "https://www.flashscore.com/match/xOiukgVg/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Ryan Fisher",
     "home": "Monza",
     "away": "AC Milan",
@@ -2013,11 +1748,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 9,
-      "draw": 19,
-      "away": 72
+      "draw": 17,
+      "away": 74
      }
     }
    ],
@@ -2025,7 +1760,7 @@
     "source": "flashscore.com",
     "match_id": "OUrNyHYp",
     "url": "https://www.flashscore.com/match/OUrNyHYp/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "John Pennington",
     "home": "Espanyol",
     "away": "Barcelona",
@@ -2076,11 +1811,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 35,
+      "home": 36,
       "draw": 29,
-      "away": 36
+      "away": 35
      }
     }
    ],
@@ -2119,10 +1854,10 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 54,
-      "draw": 26,
+      "home": 55,
+      "draw": 25,
       "away": 20
      }
     }
@@ -2131,7 +1866,7 @@
     "source": "flashscore.com",
     "match_id": "rae5OvSr",
     "url": "https://www.flashscore.com/match/rae5OvSr/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Aaron Murphy",
     "home": "Lorient",
     "away": "Auxerre",
@@ -2184,11 +1919,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 45,
+      "home": 43,
       "draw": 28,
-      "away": 27
+      "away": 29
      }
     }
    ],
@@ -2196,7 +1931,7 @@
     "source": "flashscore.com",
     "match_id": "z7DCMIde",
     "url": "https://www.flashscore.com/match/z7DCMIde/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Matt Jones",
     "home": "Monaco",
     "away": "Nice",
@@ -2249,11 +1984,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 60,
-      "draw": 22,
-      "away": 18
+      "home": 59,
+      "draw": 24,
+      "away": 17
      }
     }
    ],
@@ -2261,7 +1996,7 @@
     "source": "flashscore.com",
     "match_id": "zR36r0JE",
     "url": "https://www.flashscore.com/match/zR36r0JE/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Matthew Billon",
     "home": "Toulouse",
     "away": "Angers",
@@ -2312,7 +2047,7 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 30,
       "draw": 27,
@@ -2324,7 +2059,7 @@
     "source": "flashscore.com",
     "match_id": "ri7EtvlR",
     "url": "https://www.flashscore.com/match/ri7EtvlR/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "Tom Penn",
     "home": "Troyes",
     "away": "Rennes",
@@ -2371,11 +2106,11 @@
      "kind": "statistical-model",
      "source": "predicd.com",
      "url": "https://www.predicd.com/en/football/",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 67,
-      "draw": 20,
-      "away": 13
+      "home": 68,
+      "draw": 18,
+      "away": 14
      }
     }
    ],
@@ -2387,7 +2122,7 @@
     "source": "flashscore.com",
     "match_id": "IwRpAi4L",
     "url": "https://www.flashscore.com/match/IwRpAi4L/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Sporting CP",
     "away": "Santa Clara",
@@ -2425,6 +2160,42 @@
    "models": []
   },
   {
+   "sport": "football",
+   "competition": "Serie A",
+   "home": "Inter Milan",
+   "away": "Sassuolo",
+   "kickoff": "2027-01-03T11:30:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "Scottish Premiership",
+   "home": "Rangers",
+   "away": "Celtic",
+   "kickoff": "2027-01-03T12:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
+   "sport": "football",
+   "competition": "La Liga",
+   "home": "Villarreal",
+   "away": "Sevilla",
+   "kickoff": "2027-01-03T13:00:00+00:00",
+   "sources": [
+    "https://www.live-footballontv.com/"
+   ],
+   "status": "scheduled",
+   "models": []
+  },
+  {
    "sport": "nhl",
    "competition": "NHL",
    "home": "Florida Panthers",
@@ -2440,7 +2211,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.26,
       "away": 2.96
@@ -2451,10 +2222,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_fla_mtl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 53.9,
-      "away": 46.1
+      "home": 55.2,
+      "away": 44.8
      }
     }
    ],
@@ -2494,7 +2265,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 2.85,
       "away": 3.23
@@ -2505,10 +2276,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_det_edm",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 44.4,
-      "away": 55.5
+      "home": 44.6,
+      "away": 55.4
      }
     }
    ],
@@ -2548,7 +2319,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.21,
       "away": 3.06
@@ -2559,10 +2330,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_tb_buf",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 52.9,
-      "away": 47.1
+      "home": 52.7,
+      "away": 47.3
      }
     }
    ],
@@ -2602,7 +2373,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.23,
       "away": 2.84
@@ -2613,10 +2384,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_wsh_ott",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 53.3,
-      "away": 46.7
+      "home": 53.5,
+      "away": 46.5
      }
     }
    ],
@@ -2656,7 +2427,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 4.1,
       "away": 2.35
@@ -2667,9 +2438,9 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_car_nsh",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 69.3,
+      "home": 69.4,
       "away": 30.6
      }
     }
@@ -2710,7 +2481,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.4,
       "away": 3.07
@@ -2721,10 +2492,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_cbj_bos",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 53.7,
-      "away": 46.3
+      "home": 53.0,
+      "away": 47.0
      }
     }
    ],
@@ -2764,7 +2535,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.41,
       "away": 2.9
@@ -2775,7 +2546,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_min_stl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 58.4,
       "away": 41.6
@@ -2818,7 +2589,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.45,
       "away": 2.79
@@ -2829,10 +2600,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_wpg_cgy",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 59.1,
-      "away": 40.9
+      "home": 59.3,
+      "away": 40.7
      }
     }
    ],
@@ -2872,7 +2643,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 2.92,
       "away": 3.43
@@ -2883,10 +2654,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_sj_tor",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 46.6,
-      "away": 53.4
+      "home": 46.4,
+      "away": 53.5
      }
     }
    ],
@@ -2926,7 +2697,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.65,
       "away": 2.28
@@ -2937,10 +2708,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_dal_chi",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 69.2,
-      "away": 30.7
+      "home": 68.6,
+      "away": 31.3
      }
     }
    ],
@@ -2980,7 +2751,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.21,
       "away": 3.16
@@ -2991,7 +2762,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_la_nj",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 49.7,
       "away": 50.3
@@ -3034,7 +2805,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.98,
       "away": 2.23
@@ -3045,7 +2816,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_uta_van",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 70.0,
       "away": 30.0
@@ -3088,7 +2859,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 2.9,
       "away": 3.36
@@ -3099,10 +2870,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_vgk_col",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 45.8,
-      "away": 54.2
+      "home": 46.1,
+      "away": 53.9
      }
     }
    ],
@@ -3142,7 +2913,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nhl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 3.04,
       "away": 3.32
@@ -3153,7 +2924,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nhl/predictions/2026_96_sea_nyi",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 48.3,
       "away": 51.7
@@ -3196,7 +2967,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 24.67,
       "away": 20.25
@@ -3207,7 +2978,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_17_jax_was",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 72.3,
       "away": 27.7
@@ -3254,7 +3025,7 @@
      "kind": "statistical-model",
      "source": "covers.com",
      "url": "https://www.covers.com/picks/nfl",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "score": {
       "home": 18.91,
       "away": 26.41
@@ -3265,7 +3036,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nfl/predictions/2026_17_lac_kc",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 26.0,
       "away": 74.0
@@ -3312,10 +3083,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_cha_cle",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 38.4,
-      "away": 61.6
+      "home": 40.1,
+      "away": 59.9
      },
      "score": {
       "home": 107,
@@ -3345,7 +3116,7 @@
     "source": "flashscore.com",
     "match_id": "nkyWyLtR",
     "url": "https://www.flashscore.com/match/nkyWyLtR/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Charlotte Hornets",
     "away": "Cleveland Cavaliers",
@@ -3376,10 +3147,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_den_nyk",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 64.6,
-      "away": 35.4
+      "home": 62.9,
+      "away": 37.1
      },
      "score": {
       "home": 115,
@@ -3409,7 +3180,7 @@
     "source": "flashscore.com",
     "match_id": "2Ft1Wb4l",
     "url": "https://www.flashscore.com/match/2Ft1Wb4l/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Denver Nuggets",
     "away": "New York Knicks",
@@ -3440,7 +3211,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_ind_min",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 38.1,
       "away": 61.9
@@ -3473,7 +3244,7 @@
     "source": "flashscore.com",
     "match_id": "zTv9UxZ0",
     "url": "https://www.flashscore.com/match/zTv9UxZ0/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Indiana Pacers",
     "away": "Minnesota Timberwolves",
@@ -3504,13 +3275,13 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_nop_mia",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 30.5,
-      "away": 69.5
+      "home": 29.9,
+      "away": 70.1
      },
      "score": {
-      "home": 113,
+      "home": 112,
       "away": 118
      }
     }
@@ -3537,7 +3308,7 @@
     "source": "flashscore.com",
     "match_id": "rgrHSG3D",
     "url": "https://www.flashscore.com/match/rgrHSG3D/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "New Orleans Pelicans",
     "away": "Miami Heat",
@@ -3568,7 +3339,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_atl_dal",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 72.3,
       "away": 27.7
@@ -3601,7 +3372,7 @@
     "source": "flashscore.com",
     "match_id": "Aaz3jKeK",
     "url": "https://www.flashscore.com/match/Aaz3jKeK/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Atlanta Hawks",
     "away": "Dallas Mavericks",
@@ -3632,7 +3403,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_chi_lal",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 26.7,
       "away": 73.3
@@ -3665,7 +3436,7 @@
     "source": "flashscore.com",
     "match_id": "6VLYpbJs",
     "url": "https://www.flashscore.com/match/6VLYpbJs/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Chicago Bulls",
     "away": "Los Angeles Lakers",
@@ -3696,7 +3467,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_okc_uta",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 81.2,
       "away": 18.8
@@ -3729,7 +3500,7 @@
     "source": "flashscore.com",
     "match_id": "hnKtqxlf",
     "url": "https://www.flashscore.com/match/hnKtqxlf/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Oklahoma City Thunder",
     "away": "Utah Jazz",
@@ -3760,10 +3531,10 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_gsw_bkn",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 73.6,
-      "away": 26.4
+      "home": 72.4,
+      "away": 27.6
      },
      "score": {
       "home": 117,
@@ -3793,7 +3564,7 @@
     "source": "flashscore.com",
     "match_id": "0CNlsGI6",
     "url": "https://www.flashscore.com/match/0CNlsGI6/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Golden State Warriors",
     "away": "Brooklyn Nets",
@@ -3824,7 +3595,7 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_phx_sac",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
       "home": 83.2,
       "away": 16.8
@@ -3857,7 +3628,7 @@
     "source": "flashscore.com",
     "match_id": "YPLdufmJ",
     "url": "https://www.flashscore.com/match/YPLdufmJ/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Phoenix Suns",
     "away": "Sacramento Kings",
@@ -3888,14 +3659,14 @@
      "kind": "statistical-model",
      "source": "dimers.com",
      "url": "https://www.dimers.com/nba/predictions/2026_75_por_bos",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "probs": {
-      "home": 43.5,
-      "away": 56.5
+      "home": 40.7,
+      "away": 59.3
      },
      "score": {
       "home": 110,
-      "away": 111
+      "away": 113
      }
     }
    ],
@@ -3921,7 +3692,7 @@
     "source": "flashscore.com",
     "match_id": "0WDr3cuQ",
     "url": "https://www.flashscore.com/match/0WDr3cuQ/",
-    "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+    "fetched_at": "2027-01-02T13:33:25.335579+00:00",
     "author": "",
     "home": "Portland Trail Blazers",
     "away": "Boston Celtics",
@@ -4041,7 +3812,7 @@
    "competition": "NCAA Football",
    "home": "LSU Tigers",
    "away": "Iowa State Cyclones",
-   "kickoff": "2027-01-03T00:30:00+00:00",
+   "kickoff": "2027-01-03T00:50:00+00:00",
    "status": "scheduled",
    "sources": [
     "https://www.espn.com/college-football/schedule/_/date/20270102"
@@ -8490,35 +8261,11 @@
   },
   {
    "sport": "tennis",
-   "competition": "United Cup - Mixed Doubles Group Stage - Ken Rosewall Arena",
-   "home": "Jiri Lehecka",
-   "away": "Stefanos Tsitsipas",
-   "kickoff": "2027-01-02T08:05:00+00:00",
-   "status": "live",
-   "sources": [
-    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
-   ],
-   "models": []
-  },
-  {
-   "sport": "tennis",
-   "competition": "United Cup - Mixed Doubles Group Stage - RAC Arena",
-   "home": "Coco Gauff",
-   "away": "Yulia Putintseva",
-   "kickoff": "2027-01-02T09:10:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
-   ],
-   "models": []
-  },
-  {
-   "sport": "tennis",
    "competition": "United Cup - Mixed Doubles Group Stage - RAC Arena",
    "home": "Ben Shelton",
    "away": "Aleksandr Shevchenko",
-   "kickoff": "2027-01-02T10:30:00+00:00",
-   "status": "scheduled",
+   "kickoff": "2027-01-02T11:05:00+00:00",
+   "status": "live",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
@@ -8534,7 +8281,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 59,
+      "away": 41
+     },
+     "factors": {
+      "elo": 56,
+      "h2h": 50,
+      "last10": 55,
+      "h2hSurf": 50,
+      "surface": 58,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 28,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 29,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8546,7 +8327,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 83,
+      "away": 17
+     },
+     "factors": {
+      "elo": 74,
+      "h2h": 50,
+      "last10": 59,
+      "h2hSurf": 50,
+      "surface": 64,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 14,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 104,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8558,19 +8373,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
-  },
-  {
-   "sport": "tennis",
-   "competition": "United Cup - Mixed Doubles Group Stage",
-   "home": "TBD",
-   "away": "TBD",
-   "kickoff": "2027-01-03T02:30:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 63,
+      "away": 37
+     },
+     "factors": {
+      "elo": 55,
+      "h2h": 50,
+      "last10": 50,
+      "h2hSurf": 50,
+      "surface": 51,
+      "last10surf": 46
+     }
+    }
    ],
-   "models": []
+   "table": {
+    "home": {
+     "pos": 37,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 107,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8582,7 +8419,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 50,
+      "away": 50
+     },
+     "factors": {
+      "elo": 47,
+      "h2h": 33,
+      "last10": 43,
+      "h2hSurf": 50,
+      "surface": 49,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 66,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 147,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8594,19 +8465,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
-  },
-  {
-   "sport": "tennis",
-   "competition": "United Cup - Mixed Doubles Group Stage",
-   "home": "TBD",
-   "away": "TBD",
-   "kickoff": "2027-01-03T05:00:00+00:00",
-   "status": "scheduled",
-   "sources": [
-    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 23,
+      "away": 77
+     },
+     "factors": {
+      "elo": 28,
+      "h2h": 50,
+      "last10": 49,
+      "h2hSurf": 50,
+      "surface": 36,
+      "last10surf": 50
+     }
+    }
    ],
-   "models": []
+   "table": {
+    "home": {
+     "pos": 72,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 20,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8618,7 +8511,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 28,
+      "away": 72
+     },
+     "factors": {
+      "elo": 36,
+      "h2h": 33,
+      "last10": 49,
+      "h2hSurf": 25,
+      "surface": 40,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 182,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 56,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8630,7 +8557,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 30,
+      "away": 70
+     },
+     "factors": {
+      "elo": 37,
+      "h2h": 33,
+      "last10": 50,
+      "h2hSurf": 50,
+      "surface": 45,
+      "last10surf": 54
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 153,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 42,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8642,7 +8603,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 57,
+      "away": 43
+     },
+     "factors": {
+      "elo": 55,
+      "h2h": 50,
+      "last10": 62,
+      "h2hSurf": 25,
+      "surface": 49,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 41,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 46,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8654,7 +8649,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 64,
+      "away": 36
+     },
+     "factors": {
+      "elo": 51,
+      "h2h": 50,
+      "last10": 49,
+      "h2hSurf": 50,
+      "surface": 45,
+      "last10surf": 48
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 28,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 118,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8666,7 +8695,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 73,
+      "away": 27
+     },
+     "factors": {
+      "elo": 65,
+      "h2h": 83,
+      "last10": 60,
+      "h2hSurf": 100,
+      "surface": 54,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 30,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 50,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8678,7 +8741,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 40,
+      "away": 60
+     },
+     "factors": {
+      "elo": 43,
+      "h2h": 33,
+      "last10": 47,
+      "h2hSurf": 50,
+      "surface": 42,
+      "last10surf": 48
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 89,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 88,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8690,7 +8787,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 55,
+      "away": 45
+     },
+     "factors": {
+      "elo": 60,
+      "h2h": 33,
+      "last10": 51,
+      "h2hSurf": 25,
+      "surface": 54,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 58,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 73,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8702,7 +8833,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 45,
+      "away": 55
+     },
+     "factors": {
+      "elo": 47,
+      "h2h": 33,
+      "last10": 52,
+      "h2hSurf": 25,
+      "surface": 48,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 57,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 67,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8714,7 +8879,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 32,
+      "away": 68
+     },
+     "factors": {
+      "elo": 43,
+      "h2h": 50,
+      "last10": 43,
+      "h2hSurf": 50,
+      "surface": 49,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 147,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 47,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8738,7 +8937,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 56,
+      "away": 44
+     },
+     "factors": {
+      "elo": 57,
+      "h2h": 67,
+      "last10": 45,
+      "h2hSurf": 75,
+      "surface": 50,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 211,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 192,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8750,7 +8983,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 50,
+      "away": 50
+     },
+     "factors": {
+      "elo": 51,
+      "h2h": 50,
+      "last10": 46,
+      "h2hSurf": 50,
+      "surface": 45,
+      "last10surf": 48
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 123,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 188,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8762,7 +9029,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 79,
+      "away": 21
+     },
+     "factors": {
+      "elo": 73,
+      "h2h": 50,
+      "last10": 52,
+      "h2hSurf": 50,
+      "surface": 62,
+      "last10surf": 51
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 108,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 675,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8786,7 +9087,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 63,
+      "away": 37
+     },
+     "factors": {
+      "elo": 61,
+      "h2h": 50,
+      "last10": 55,
+      "h2hSurf": 50,
+      "surface": 48,
+      "last10surf": 51
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 129,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 163,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8798,7 +9133,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 55,
+      "away": 45
+     },
+     "factors": {
+      "elo": 50,
+      "h2h": 67,
+      "last10": 50,
+      "h2hSurf": 50,
+      "surface": 55,
+      "last10surf": 48
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 135,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 160,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8810,7 +9179,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 47,
+      "away": 53
+     },
+     "factors": {
+      "elo": 48,
+      "h2h": 33,
+      "last10": 52,
+      "h2hSurf": 50,
+      "surface": 47,
+      "last10surf": 51
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 90,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 93,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8822,7 +9225,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 32,
+      "away": 68
+     },
+     "factors": {
+      "elo": 32,
+      "h2h": 50,
+      "last10": 43,
+      "h2hSurf": 50,
+      "surface": 36,
+      "last10surf": 51
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 137,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 105,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8834,7 +9271,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 39,
+      "away": 61
+     },
+     "factors": {
+      "elo": 45,
+      "h2h": 50,
+      "last10": 48,
+      "h2hSurf": 50,
+      "surface": 50,
+      "last10surf": 52
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 178,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 94,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8846,19 +9317,87 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 33,
+      "away": 67
+     },
+     "factors": {
+      "elo": 42,
+      "h2h": 50,
+      "last10": 55,
+      "h2hSurf": 50,
+      "surface": 51,
+      "last10surf": 51
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 501,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 116,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
    "competition": "Brisbane International presented by ANZ - Men's Singles Qualifying Final - Court 14",
-   "home": "TBD",
+   "home": "Titouan Droguet",
    "away": "Nishesh Basavareddy",
-   "kickoff": "2027-01-03T04:00:00+00:00",
+   "kickoff": "2027-01-03T04:30:00+00:00",
    "status": "scheduled",
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 55,
+      "away": 45
+     },
+     "factors": {
+      "elo": 54,
+      "h2h": 50,
+      "last10": 43,
+      "h2hSurf": 50,
+      "surface": 52,
+      "last10surf": 49
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 80,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 109,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -8870,7 +9409,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270102"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 56,
+      "away": 44
+     },
+     "factors": {
+      "elo": 47,
+      "h2h": 67,
+      "last10": 52,
+      "h2hSurf": 50,
+      "surface": 56,
+      "last10surf": 49
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 67,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 97,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -9065,6 +9638,374 @@
    "models": []
   },
   {
+   "sport": "tennis",
+   "competition": "Bank of China Hong Kong Tennis Open - Men's Singles Qualifying 1st Round - Court 1",
+   "home": "Rei Sakamoto",
+   "away": "Lorenzo Sonego",
+   "kickoff": "2027-01-03T07:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 41,
+      "away": 59
+     },
+     "factors": {
+      "elo": 51,
+      "h2h": 33,
+      "last10": 44,
+      "h2hSurf": 25,
+      "surface": 53,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 139,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 111,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Bank of China Hong Kong Tennis Open - Men's Singles Qualifying 1st Round - Center Court",
+   "home": "Jenson Brooksby",
+   "away": "Michael Mmoh",
+   "kickoff": "2027-01-03T07:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 61,
+      "away": 39
+     },
+     "factors": {
+      "elo": 57,
+      "h2h": 33,
+      "last10": 56,
+      "h2hSurf": 50,
+      "surface": 52,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 95,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 151,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Bank of China Hong Kong Tennis Open - Men's Singles Qualifying 1st Round - Court 1",
+   "home": "Roman Andres Burruchaga",
+   "away": "Dylan Dietrich",
+   "kickoff": "2027-01-03T04:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 32,
+      "away": 68
+     },
+     "factors": {
+      "elo": 23,
+      "h2h": 67,
+      "last10": 37,
+      "h2hSurf": 50,
+      "surface": 27,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 79,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 153,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Bank of China Hong Kong Tennis Open - Men's Singles Qualifying 1st Round - Court 2",
+   "home": "Christopher O'Connell",
+   "away": "Clement Chidekh",
+   "kickoff": "2027-01-03T04:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 38,
+      "away": 62
+     },
+     "factors": {
+      "elo": 37,
+      "h2h": 50,
+      "last10": 50,
+      "h2hSurf": 50,
+      "surface": 46,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 118,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 114,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Bank of China Hong Kong Tennis Open - Men's Singles Qualifying 1st Round - Court 1",
+   "home": "Kyrian Jacquet",
+   "away": "Francesco Passaro",
+   "kickoff": "2027-01-03T05:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 50,
+      "away": 50
+     },
+     "factors": {
+      "elo": 52,
+      "h2h": 50,
+      "last10": 40,
+      "h2hSurf": 75,
+      "surface": 46,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 86,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 125,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Bank of China Hong Kong Tennis Open - Men's Singles Qualifying 1st Round - Center Court",
+   "home": "Thijs Boogaard",
+   "away": "Marcos Giron",
+   "kickoff": "2027-01-03T05:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 18,
+      "away": 82
+     },
+     "factors": {
+      "elo": 39,
+      "h2h": 50,
+      "last10": 47,
+      "h2hSurf": 50,
+      "surface": 45,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 463,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 96,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Bank of China Hong Kong Tennis Open - Men's Singles Qualifying 1st Round - Court 2",
+   "home": "Aleksandar Kovacevic",
+   "away": "Stefanos Sakellaridis",
+   "kickoff": "2027-01-03T05:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 56,
+      "away": 44
+     },
+     "factors": {
+      "elo": 49,
+      "h2h": 50,
+      "last10": 51,
+      "h2hSurf": 50,
+      "surface": 50,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 84,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 134,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "Bank of China Hong Kong Tennis Open - Men's Singles Qualifying 1st Round - Center Court",
+   "home": "Kai Thompson",
+   "away": "Michael Zheng",
+   "kickoff": "2027-01-03T04:00:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270102"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 14,
+      "away": 86
+     },
+     "factors": {
+      "elo": 20,
+      "h2h": 50,
+      "last10": 49,
+      "h2hSurf": 50,
+      "surface": 40,
+      "last10surf": 50
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 1283,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 100,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
    "sport": "rugby",
    "competition": "Gallagher Prem",
    "home": "Saracens",
@@ -9080,7 +10021,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/prem-rugby-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "home",
       "margin": 10
@@ -9091,7 +10032,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 68.0,
       "away": 31.0
@@ -9155,7 +10096,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/prem-rugby-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "home",
       "margin": 12
@@ -9166,7 +10107,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 79.0,
       "away": 19.0
@@ -9230,7 +10171,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/prem-rugby-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments-2",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "away",
       "margin": 2
@@ -9241,7 +10182,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 32.0,
       "away": 66.0
@@ -9295,7 +10236,7 @@
    "home": "La Rochelle",
    "away": "Pau",
    "kickoff": "2027-01-02T13:30:00+00:00",
-   "status": "scheduled",
+   "status": "live",
    "sources": [
     "https://www.espn.com/rugby/scoreboard/_/date/20270102"
    ],
@@ -9305,7 +10246,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 49.0,
       "away": 49.0
@@ -9351,7 +10292,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 9.0,
       "away": 90.0
@@ -9417,7 +10358,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 83.0,
       "away": 15.0
@@ -9457,7 +10398,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 78.0,
       "away": 20.0
@@ -9503,7 +10444,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 85.0,
       "away": 13.0
@@ -9549,7 +10490,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 55.0,
       "away": 43.0
@@ -9595,7 +10536,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-2026-27-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "home",
       "margin": 15
@@ -9606,7 +10547,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 80.0,
       "away": 18.0
@@ -9670,7 +10611,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-2026-27-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "away",
       "margin": 14
@@ -9681,7 +10622,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 16.0,
       "away": 82.0
@@ -9745,7 +10686,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-2026-27-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "home",
       "margin": 3
@@ -9756,7 +10697,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 66.0,
       "away": 32.0
@@ -9820,7 +10761,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-2026-27-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "home",
       "margin": 2
@@ -9831,7 +10772,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 57.0,
       "away": 41.0
@@ -9895,7 +10836,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-2026-27-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "home",
       "margin": 5
@@ -9906,7 +10847,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 72.0,
       "away": 26.0
@@ -9970,7 +10911,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-2026-27-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "home",
       "margin": 12
@@ -9981,7 +10922,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 73.0,
       "away": 26.0
@@ -10045,7 +10986,7 @@
      "kind": "human-pick",
      "source": "planetrugby.com",
      "url": "https://www.planetrugby.com/news/urc-2026-27-round-nine-predictions-teams-kick-off-times-how-to-watch-and-referee-appointments",
-     "fetched_at": "2027-01-02T09:06:50.579409+00:00",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
      "pick": {
       "winner": "home",
       "margin": 8
@@ -10056,7 +10997,7 @@
      "kind": "statistical-model",
      "source": "rugby4cast.substack.com",
      "url": "https://rugby4cast.substack.com/",
-     "fetched_at": "2027-01-02T09:09:01.293643+00:00",
+     "fetched_at": "2027-01-02T13:34:19.587967+00:00",
      "probs": {
       "home": 86.0,
       "away": 13.0
@@ -10114,7 +11055,41 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270103"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 49,
+      "away": 51
+     },
+     "factors": {
+      "elo": 50,
+      "h2h": 33,
+      "last10": 60,
+      "h2hSurf": 50,
+      "surface": 49,
+      "last10surf": 48
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 64,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 34,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   },
   {
    "sport": "tennis",
@@ -10126,7 +11101,87 @@
    "sources": [
     "https://www.espn.com/tennis/scoreboard/_/date/20270103"
    ],
-   "models": []
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 78,
+      "away": 22
+     },
+     "factors": {
+      "elo": 73,
+      "h2h": 50,
+      "last10": 56,
+      "h2hSurf": 50,
+      "surface": 58,
+      "last10surf": 54
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 21,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 71,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
+  },
+  {
+   "sport": "tennis",
+   "competition": "United Cup - Mixed Doubles Group Stage - RAC Arena",
+   "home": "Felix Auger-Aliassime",
+   "away": "Flavio Cobolli",
+   "kickoff": "2027-01-03T10:30:00+00:00",
+   "status": "scheduled",
+   "sources": [
+    "https://www.espn.com/tennis/scoreboard/_/date/20270103"
+   ],
+   "models": [
+    {
+     "name": "SetProb",
+     "kind": "statistical-model",
+     "source": "setprobability.pages.dev",
+     "url": "https://setprobability.pages.dev/",
+     "fetched_at": "2027-01-02T13:33:25.335579+00:00",
+     "probs": {
+      "home": 37,
+      "away": 63
+     },
+     "factors": {
+      "elo": 64,
+      "h2h": 0,
+      "last10": 56,
+      "h2hSurf": 0,
+      "surface": 58,
+      "last10surf": 52
+     }
+    }
+   ],
+   "table": {
+    "home": {
+     "pos": 17,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    },
+    "away": {
+     "pos": 7,
+     "league": "World ranking",
+     "short": "WR",
+     "labelled": true
+    }
+   }
   }
  ]
 }
